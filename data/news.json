@@ -1,29 +1,29 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T04:10:24+00:00",
+  "updatedAt": "2026-11-30T04:10:17+00:00",
   "entries": {
     "BY6.DE": {
       "name": "BYD Company Limited",
       "symbol": "BY6.DE",
       "mode": "claude",
-      "asOf": "2026-11-29",
-      "summary": "BYD se v pátek 27. 11. 2026 po třech ztrátových dnech odrazil: v Německu zhruba +3,5 % na ~6,93 €, takže týden skončil jen −0,3 % (Börse Express); v Šen-čenu akcie A +3,4 % na 76,13 CNY (StockAnalysis). Za čtyři týdny je ale titul −30,6 % a 52týdenní pásmo v eurech je 6,75–12,20 € (Börse Express). Konkrétní spouštěč odrazu zdroje neuvádějí. Na autosalonu v Kantonu BYD představil vlajkové MPV Whale (start v Číně Q1 2027) a dál exkluzivně jedná o koupi bývalého závodu Ineos v Hambachu – zatím bez rozhodnutí. Analytici (BofA, Daiwa) snižují cíle, ale doporučení k nákupu drží.",
+      "asOf": "2026-11-30",
+      "summary": "BYD v pátek 27. 11. 2026 po třech ztrátových dnech posílil: na Tradegate +2,6 % na 6,92 €, za týden ale stále asi −4 % a od začátku roku −35 % (Börse Express). Hlavní tlak je slabý čínský trh a cenová válka (CPCA −13 % r/r v 1.–22. 11.), naopak export roste – za 10 měsíců ~1,5 mil. vozů, Börse Express teď čeká za rok 1,9–2 mil. O víkendu přibyly podrobnosti k Hambachu: podle Le Monde chce BYD v bývalém závodu Ineos vyrábět hybridní SUV, přidat 500 míst a dokončit koupi v Q1 2027 – stále jde jen o exkluzivní jednání. Analytici (BofA, Daiwa) snížili cíle, doporučení k nákupu ale drží.",
       "drivers": [
-        "27. 11.: Německo ~6,93 € (+3,5 %), týden −0,3 %, 4 týdny −30,6 %, 52týdenní pásmo 6,75–12,20 € (Börse Express, 28. 11.)",
+        "27. 11.: Tradegate 6,92 € (+2,6 %), týden −4 %, od začátku roku −35,4 %, 52týdenní pásmo 6,75–12,20 € (Börse Express, 30. 11.)",
+        "Hambach podle Le Monde (cituje Börse Express): hybridní SUV, ~20 tis. vozů v prvním roce, 120–150 tis. v roce 2028, +500 míst k dnešním ~900, investice několik set mil. €, dokončení cíleno na Q1 2027",
+        "Export: za 10 měsíců ~1,5 mil. vozů; Börse Express uvádí očekávání 1,9–2 mil. za rok (původně 1,3 mil.)",
         "27. 11.: Šen-čen 76,13 CNY (+3,41 %), nové 52týdenní pásmo 73,10–111,82 CNY (StockAnalysis)",
         "Auto Guangzhou 27. 11.: MPV Whale (900 km CLTC, nabíjení 10–97 % za 9 min), start v Číně Q1 2027 (CnEVPost, AutomotiveWorld)",
         "Hambach (Francie): exkluzivní jednání s Ineos, podmíněno konzultací se zaměstnaneckými radami; byl by to druhý evropský závod (stock-world, Automotive News – titulek)",
-        "Malajsie: montáž pickupu Shark 6 v Kulimu od Q1 2027 (stock-world)",
-        "CPCA 1.–22. 11.: maloobchod NEV −13 % r/r (CnEVPost, 25. 11.)",
-        "Export ~1,5 mil. vozů za 10 měsíců, roční cíl zahraničí ~1,8 mil. (Börse Express, aktiencheck.de)"
+        "CPCA 1.–22. 11.: maloobchod NEV −13 % r/r (CnEVPost, 25. 11.)"
       ],
       "outlook": [
         {
           "source": "Konsenzus Börse Express",
           "view": "26 analytiků, 15 hodnocení: 14× Kaufen, 0× Halten, 1× Verkaufen",
-          "target": "průměr 12,35 €",
-          "date": "2026-11-28",
-          "url": "https://www.boerse-express.com/news/articles/byd-aktie-an-sich-ein-kracher-967587"
+          "target": "průměr 12,33 €",
+          "date": "2026-11-30",
+          "url": "https://www.boerse-express.com/news/articles/byd-aktie-500-jobs-mehr-wenn-hambach-kommt-967950"
         },
         {
           "source": "Daiwa (cituje stock-world / Börse Global)",
@@ -31,13 +31,6 @@
           "target": "100 HKD (dříve 119 HKD)",
           "date": "2026-11-20",
           "url": "https://www.stock-world.de/byd-aktie-hambach-kauf-wartet-auf-die-betriebsraete/"
-        },
-        {
-          "source": "Konsenzus Börse Express",
-          "view": "26 analytiků, 14 hodnocení: 12× Buy, 1× Hold, 1× Sell",
-          "target": "průměr 12,30 €",
-          "date": "2026-11-26",
-          "url": "https://www.boerse-express.com/news/articles/byd-aktie-schnell-meldung-967006"
         },
         {
           "source": "Bank of America Securities",
@@ -63,6 +56,24 @@
         "Europoslanci vyzvali k posouzení bezpečnostních rizik vozů BYD (Reuters, cituje Börse Express)"
       ],
       "headlines": [
+        {
+          "title": "BYD Aktie: 500 Jobs mehr, wenn Hambach kommt",
+          "url": "https://www.boerse-express.com/news/articles/byd-aktie-500-jobs-mehr-wenn-hambach-kommt-967950",
+          "source": "Börse Express",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "BYD Aktie: Hybrid-SUVs für Hambach, falls Kauf klappt",
+          "url": "https://www.boerse-express.com/news/articles/byd-aktie-hybrid-suvs-fuer-hambach-falls-kauf-klappt-967827",
+          "source": "Börse Express",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "BYD-Aktie: Was für eine Überraschung!",
+          "url": "https://www.boerse-express.com/news/articles/byd-aktie-was-fuer-eine-ueberraschung-967851",
+          "source": "Börse Express",
+          "date": "2026-11-29"
+        },
         {
           "title": "BYD-Aktie: An sich ein Kracher!",
           "url": "https://www.boerse-express.com/news/articles/byd-aktie-an-sich-ein-kracher-967587",
@@ -92,24 +103,6 @@
           "url": "https://www.stock-world.de/byd-aktie-hambach-kauf-wartet-auf-die-betriebsraete/",
           "source": "stock-world",
           "date": "2026-11-25"
-        },
-        {
-          "title": "BYD verliert 4,42 % und fällt auf ein neues 52-Wochen-Tief",
-          "url": "https://www.wallstreet-online.de/nachricht/21750574-aktie-rampenlicht-byd-verliert-4-42-faellt-52-wochen-tief",
-          "source": "wallstreet-online",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "BYD-Aktie: Schnell-Meldung!",
-          "url": "https://www.boerse-express.com/news/articles/byd-aktie-schnell-meldung-967006",
-          "source": "Börse Express",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "China passenger NEV retail sales fall 13% year-on-year in November 1-22, penetration reaches 71.3%",
-          "url": "https://cnevpost.com/2026/11/25/china-passenger-nev-retail-sales-nov-1-22/",
-          "source": "CnEVPost",
-          "date": "2026-11-25"
         }
       ]
     },
@@ -117,27 +110,55 @@
       "name": "Bitcoin",
       "symbol": "bitcoin",
       "mode": "claude",
-      "asOf": "2026-11-29",
-      "summary": "Bitcoin se o víkendu drží těsně pod 60 000 USD: v neděli 29. 11. ráno kolem 59 300–59 400 USD, za 24 h asi −0,9 % (CoinGlass, CoinGecko). Pátek 27. 11. uzavřel na 59 857 USD, tedy −26 % od 28. 10. (crypto.news). Hlavním tlakem jsou dál odlivy ze spotových ETF – za listopad 5,78 mld. USD, v pátek dalších 389 mil. USD, z toho 327 mil. z IBIT (crypto.news). Nálada je v pásmu extrémního strachu (Fear & Greed 10, CoinLore). Týdně je BTC mírně v plusu, takže může ukončit sérii sedmi ztrátových týdnů; CoinDesk zároveň upozorňuje na blížící se „death cross“.",
+      "asOf": "2026-11-30",
+      "summary": "Bitcoin se přes víkend vrátil těsně nad 60 000 USD: v pondělí 30. 11. ráno (04:09 UTC) kolem 60 400 USD / 55 300 EUR, 24h pásmo 58 200–60 900 USD (Kraken). Listopad přesto končí hluboko v minusu – od 28. 10. do 27. 11. −26 % a ze spotových ETF odteklo 5,78 mld. USD, osm dní v řadě (crypto.news). Nálada zůstává v extrémním strachu (Fear & Greed 19, den předtím 11; alternative.me). Tento týden trh sleduje toky do ETF a zprávu o zaměstnanosti 4. 12., poté zasedání Fedu 8.–9. 12., kde se mluví i o riziku zvýšení sazeb.",
       "drivers": [
-        "29. 11. ráno ~59 375 USD, −0,86 % za 24 h (CoinGlass); 24h pásmo ~58 900–60 200 USD (CoinGecko)",
-        "Závěr 27. 11.: 59 857 USD, −26,3 % od 28. 10. (81 255 USD) (crypto.news, 28. 11.)",
-        "Spotová ETF: listopad −5,78 mld. USD, 27. 11. −389 mil. USD (IBIT −327,2 mil.) (crypto.news)",
+        "30. 11. 04:09 UTC: ~60 389 USD / ~55 325 EUR, 24h pásmo 58 200–60 933 USD (Kraken)",
+        "Fear & Greed 19 (30. 11.), den předtím 11 – extrémní strach (alternative.me)",
+        "Spotová ETF: 27. 11. −389 mil. USD, osmý den odlivů v řadě (IBIT −327 mil.); listopad −5,78 mld. USD (crypto.news, 28. 11.)",
+        "Kumulativní čisté přítoky do spotových ETF klesly z 57,6 mld. USD (29. 10.) na 52,0 mld. USD (24. 11.) (24/7 Wall St. přes Yahoo Finance)",
+        "Makro: PCE za říjen 3,8 % r/r, jádrová 3,3 %; desetiletý výnos USA 4,94 % (crypto.news, 28. 11.)",
+        "Kalendář: zaměstnanost 4. 12., Fed 8.–9. 12. (crypto.news)",
         "Odpory: 20denní průměr ~64 486 USD, 200týdenní průměr ~68 356 USD; listopadové dno 55 000 USD (21. 11.) (crypto.news)",
         "Shluky likvidací: long ~57 000 USD, short 62 500–64 000 USD (CoinGlass, cituje crypto.news)",
-        "Opční expirace ~7 mld. USD (112 tis. kontraktů) na Deribitu 27. 11. v 8:00 UTC; put/call poměr ~0,89 (Bitcoin.com, CoinDesk)",
-        "Likvidace: BTC přes 100 mil. USD třetí den v řadě, celý trh ~478 mil. USD za 24 h (Bitcoin.com, Coinglass)",
-        "Spotová BTC ETF: listopadové odlivy přes 5 mld. USD (Bitcoin.com, 27. 11.)",
         "Týden +0,6 % – možný konec sedmi ztrátových týdnů v řadě; listopad ~−20 %, nejhorší měsíc od června (CoinDesk, 27. 11.)",
         "Blížící se death cross: 50denní SMA ~3,45 % nad 200denní (před měsícem 12 %) (CoinDesk, 27. 11.)"
       ],
       "outlook": [
         {
+          "source": "24/7 Wall St. (Sam Daodu, přes Yahoo Finance)",
+          "view": "Nejpravděpodobnější konec roku 53 000–65 000 USD, 90 000 USD považuje za nepravděpodobné; BTC v prosinci klesl v 6 z posledních 8 let",
+          "target": "53 000–65 000 USD",
+          "date": "2026-11-25",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-prediction-december-2026-161709787.html"
+        },
+        {
+          "source": "Bitfinex Research (cituje 24/7 Wall St.)",
+          "view": "Každý minulý medvědí trh klesl pod realizovanou cenu",
+          "target": "~53 200 USD",
+          "date": "2026-11-24",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-prediction-december-2026-161709787.html"
+        },
+        {
+          "source": "Glassnode (cituje 24/7 Wall St.)",
+          "view": "Uzavření pod 62 000 USD otevírá cestu k 58 500 USD nebo k realizované ceně",
+          "target": "58 500 / 53 700 USD",
+          "date": "2026-11-17",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-prediction-december-2026-161709787.html"
+        },
+        {
+          "source": "Mike Novogratz, Galaxy Digital (cituje 24/7 Wall St.)",
+          "view": "90 000 USD do konce roku méně pravděpodobné kvůli rostoucím sazbám",
+          "target": "",
+          "date": "2026-11-17",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-prediction-december-2026-161709787.html"
+        },
+        {
           "source": "Bitfinex (cituje crypto.news)",
-          "view": "Realizovaná cena kolem 53 100 USD; odraz po 23. 11. se zastavil poblíž 64 673 USD",
+          "view": "Kladné financování během poklesu – obchodníci otevírali dlouhé pozice s pákou",
           "target": "",
           "date": "2026-11-28",
-          "url": "https://crypto.news/bitcoin-monthly-price-etf-outflows-november-2026"
+          "url": "https://crypto.news/what-the-dec-4-us-jobs-report-could-change-for-bitcoin/"
         },
         {
           "source": "Crypto Patel, analytik (cituje crypto.news)",
@@ -147,53 +168,11 @@
           "url": "https://crypto.news/bitcoin-monthly-price-etf-outflows-november-2026"
         },
         {
-          "source": "Jesse Olson, analytik (cituje crypto.news)",
-          "view": "Průměrná nákupní cena BTC klesla na ~52 407 USD; v minulých cyklech cena tuto hladinu vždy prolomila, klesající trend je typický pro medvědí trh",
-          "target": "",
-          "date": "2026-11-27",
-          "url": "https://crypto.news/bitcoin-monthly-price-etf-outflows-november-2026"
-        },
-        {
           "source": "CoinDesk (Omkar Godbole) – historie 13 death crossů",
           "view": "Po minulých signálech medián poklesu ~24 %, rozpětí od 0,3 % po 66 %; jde o zpožděný ukazatel a malý vzorek",
           "target": "",
           "date": "2026-11-27",
           "url": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13"
-        },
-        {
-          "source": "BIT Research (cituje Bitcoin.com)",
-          "view": "Rozpouštění zajištění dealerů po expiraci může dočasně ulevit prodejnímu tlaku, nejde ale o obrat trendu; roste poptávka po zajištění na prosincovou expiraci",
-          "target": "",
-          "date": "2026-11-27",
-          "url": "https://news.bitcoin.com/market-updates/bitcoins-thanksgiving-rally-unravels-as-7b-options-expiry-rocks-markets/"
-        },
-        {
-          "source": "Himanshu Sahay, Arch Lending (cituje Bitcoin.com)",
-          "view": "Sledovat obnovu hloubky trhu po svátku a toky do ETF příští týden; úvěrový stres a pokračující likvidace by signalizovaly širší stres",
-          "target": "",
-          "date": "2026-11-27",
-          "url": "https://news.bitcoin.com/market-updates/bitcoins-thanksgiving-rally-unravels-as-7b-options-expiry-rocks-markets/"
-        },
-        {
-          "source": "CoinDesk – opční trh",
-          "view": "Nejobchodovanější cally 62 000–64 000 USD (28.–29. 11.) a 68 000 USD (4. 12.); nejvíc otevřených pozic má put 50 000 USD na 25. 12.",
-          "target": "",
-          "date": "2026-11-27",
-          "url": "https://coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound"
-        },
-        {
-          "source": "KuCoin – denní tržní zpráva",
-          "view": "Podpora 57 000–58 000 USD, pod ní 55 000 a 53 000 USD; odpor 61 000–62 000 USD, pak 63 000–65 000 USD",
-          "target": "",
-          "date": "2026-11-26",
-          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-26-2026"
-        },
-        {
-          "source": "James Van Straten, CoinDesk (data Glassnode)",
-          "view": "Růst spící nabídky provázel minulé fáze tvorby dna, o načasování ale moc neříká",
-          "target": "",
-          "date": "2026-11-26",
-          "url": "https://www.coindesk.com/markets/2026/11/26/bitcoin-s-dormant-supply-rises-a-behavior-seen-during-previous-bear-market-bottoming-phases"
         },
         {
           "source": "Alex Thorn, Galaxy Digital (cituje CoinDesk)",
@@ -218,14 +197,26 @@
         }
       ],
       "risks": [
+        "Možné zvýšení sazeb Fedu 8.–9. 12. – v říjnu dva členové hlasovali pro zvýšení (crypto.news)",
         "Pokračující odlivy ze spotových ETF (přes 5 mld. USD v listopadu)",
         "Death cross by mohl přilákat další technické prodeje (CoinDesk, 27. 11.)",
-        "Možné zvýšení sazeb Fedu v prosinci po tvrdší PCE (KuCoin, CoinDesk)",
         "Silný dolar – BTC se podle BIT Research obchoduje inverzně k USD (Bitcoin.com)",
         "Galaxy: denní uzavření pod 58 525 USD by signalizovalo nižší dno (CoinDesk, 25. 11.)",
         "Vysoké likvidace a nízká likvidita kolem svátků"
       ],
       "headlines": [
+        {
+          "title": "What the Dec. 4 US jobs report could change for Bitcoin",
+          "url": "https://crypto.news/what-the-dec-4-us-jobs-report-could-change-for-bitcoin/",
+          "source": "crypto.news",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "Bitcoin Price Prediction for December 2026: What the Forecasts Say",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-prediction-december-2026-161709787.html",
+          "source": "Yahoo Finance / 24/7 Wall St.",
+          "date": "2026-11-25"
+        },
         {
           "title": "Bitcoin falls 26% in a month as ETF outflows hit $5.78B",
           "url": "https://crypto.news/bitcoin-monthly-price-etf-outflows-november-2026",
@@ -261,18 +252,6 @@
           "url": "https://www.coindesk.com/markets/2026/11/26/bitcoin-s-dormant-supply-rises-a-behavior-seen-during-previous-bear-market-bottoming-phases",
           "source": "CoinDesk",
           "date": "2026-11-26"
-        },
-        {
-          "title": "Crypto Daily Market Report – November 26, 2026",
-          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-26-2026",
-          "source": "KuCoin",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "Crypto Market Pulse: Thanksgiving breather arrives as $7 billion Bitcoin options expiry looms",
-          "url": "https://fxstreet.com/cryptocurrencies/news/crypto-market-pulse-thanksgiving-breather-arrives-as-7-billion-bitcoin-options-expiry-looms-202611261146",
-          "source": "FXStreet",
-          "date": "2026-11-26"
         }
       ]
     },
@@ -280,13 +259,14 @@
       "name": "Thales SA",
       "symbol": "HO.PA",
       "mode": "claude",
-      "asOf": "2026-11-29",
+      "asOf": "2026-11-30",
       "summary": "Thales v pátek 27. 11. 2026 oznámil exkluzivní jednání o koupi 51,6 % laserové firmy Lumibird za 30,10 € za akcii (prémie 22,6 % k čtvrtečnímu závěru, s možným doplatkem až 32,66 €); kupuje jen fotonickou divizi oceněnou na ~440 mil. €, zdravotnickou má Lumibird prodat IPG Photonics za 300 mil. € (XTB). Následovat má nabídka ostatním akcionářům, dokončení nejpozději v H2 2027. Trh to přijal kladně: Thales přidal kolem 2 % (XTB: 238,80 € dopoledne; Boursorama 239,20 €), Lumibird ~+18–19 %. Akcie se od září drží zhruba v pásmu 220–245 €, stále pod srpnovým vrcholem nad 270 € (XTB). Thales uvádí, že akvizice nemá mít v blízké době podstatný dopad na jeho finance.",
       "drivers": [
         "Lumibird prodá zdravotnickou divizi IPG Photonics za 300 mil. € (+ až 50 mil. €), na tom závisí doplatek pro akcionáře (XTB, 27. 11.)",
         "Od září obchodní pásmo ~220–245 €, srpnový vrchol nad 270 € (XTB, 27. 11.)",
         "Lumibird: 51,6 % od firem CEO Marca Le Flohica za 30,10 €/akcii (+ až 2,56 € doplatek), prémie ~24,7 % k měsíčnímu průměru; EV fotonické divize ~440 mil. € (~23× EBIT 2027) (ad-hoc-news, 27. 11.)",
         "Podmínka: Lumibird nejdřív prodá zdravotnickou divizi; pak povinná zjednodušená nabídka a případný squeeze-out, dokončení do H2 2027 (Boursorama, ad-hoc-news)",
+        "Thales v pátek mezi nejlepšími v CAC 40 (+2,31 %); Lumibird nový rekord 29,45 € (Idéal Investisseur, 27. 11.)",
         "Reakce 27. 11.: Thales ~+2 %, prolomení odporu 238,40 € (BFM Bourse, Idéal Investisseur – titulky); Lumibird +18 % (Boursorama)",
         "Po Exailu (námořní drony) další akvizice v obranných technologiích (Challenges – titulek)",
         "26. 11.: +3 % a návrat nad 20/50denní průměr (~228,5 €) (Idéal Investisseur)",
@@ -294,6 +274,13 @@
         "Ex-date zálohové dividendy 1,05 € dne 2. 12. 2026"
       ],
       "outlook": [
+        {
+          "source": "Portzamparc (Jérémy Sallée, cituje Boursorama/Reuters)",
+          "view": "„Průmyslová logika je silná“ – Thales získá přístup ke kritickým laserovým komponentám; hodnocení ani cíl článek neuvádí",
+          "target": "",
+          "date": "2026-11-27",
+          "url": "https://www.boursorama.com/bourse/actualites/thales-veut-prendre-une-participation-majoritaire-dans-lumibird-8cc05f6bef384ff9aa2bd871b72d5f4f"
+        },
         {
           "source": "Konsenzus Idéal Investisseur",
           "view": "2 pozitivní, 3 neutrální, 0 negativní hodnocení",
@@ -331,11 +318,23 @@
         }
       ],
       "risks": [
-        "Akvizice Lumibird zatím ve fázi exkluzivního jednání – podmíněná prodejem zdravotnické divize, konzultací se zaměstnanci a regulatorními schváleními (ad-hoc-news)",
+        "Akvizice Lumibird zatím ve fázi exkluzivního jednání bez podepsaných smluv – podmíněná prodejem zdravotnické divize, konzultací se zaměstnanci a schváleními; termín uzavření zdroje uvádějí různě (Idéal Investisseur Q2 2027, jiné H2 2027)",
         "Cena kolem 200denního průměru (~238,5 €) – technicky důležitá hladina (Idéal Investisseur)",
         "Dopad konfliktu na Blízkém východě na servis avioniky (výsledky 9M)"
       ],
       "headlines": [
+        {
+          "title": "Thales negotiates the acquisition of Lumibird at €30.10 per share, dividend included",
+          "url": "https://www.ideal-investisseur.fr/en/stock-news/thales-negotiates-the-acquisition-of-lumibird-at-eur30-10-per-share-dividend-included/30385.html",
+          "source": "Idéal Investisseur",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "Thales veut prendre une participation majoritaire dans Lumibird",
+          "url": "https://www.boursorama.com/bourse/actualites/thales-veut-prendre-une-participation-majoritaire-dans-lumibird-8cc05f6bef384ff9aa2bd871b72d5f4f",
+          "source": "Boursorama / Reuters",
+          "date": "2026-11-27"
+        },
         {
           "title": "Action Thales : 30,10 € par titre pour prendre le contrôle de Lumibird",
           "url": "https://www.xtb.com/fr/analyses-marches/action-thales-lumibird-offre-27-11-2026",
@@ -371,18 +370,6 @@
           "url": "https://actu.orange.fr/economie/la-bourse-de-paris-rattrape-le-sursaut-americain-CNT000002u3W7n.html",
           "source": "Orange Actu",
           "date": "2026-11-26"
-        },
-        {
-          "title": "Thales va livrer des radars d'approche primaires et secondaires à la force aérienne néerlandaise",
-          "url": "https://www.opex360.com/2026/11/23/thales-va-livrer-des-radars-dapproche-primaires-et-secondaires-a-la-force-aerienne-neerlandaise/",
-          "source": "Opex360",
-          "date": "2026-11-23"
-        },
-        {
-          "title": "Thales signe deux contrats dans le spatial et les radars militaires",
-          "url": "https://www.tradingsat.com/thales-FR0000121329/actualites/thales-thales-signe-deux-contrats-dans-le-spatial-et-les-radars-militaires-1174244.html",
-          "source": "BFM Bourse",
-          "date": "2026-11-23"
         }
       ]
     },
@@ -390,10 +377,11 @@
       "name": "Rheinmetall AG",
       "symbol": "RHM.DE",
       "mode": "claude",
-      "asOf": "2026-11-29",
-      "summary": "Rheinmetall na kapitálovém dni v pátek 27. 11. 2026 snížil cíl tržeb pro rok 2030 na 33–37 mld. € (dříve zhruba 45 mld. € organicky) a provozní marži na zhruba 20 %; výhled 2026 (tržby ~13,2 mld. €, marže ~18,5 %) potvrdil (CNBC, ad-hoc-news/Reuters). Nový cíl odpovídá konsenzu před akcí (36,8 mld. €, marže 20,1 %; aktiencheck.de), takže ho trh čekal: akcie na Xetře uzavřela na 791,10 € (+3,3 %), pátý rostoucí den v řadě. Důvodem snížení je ztráta fregat F126, zdržení zakázky Boxer „Arminius“ a problémy u munice; týž den přišla zakázka z Rumunska na 66 vozidel Lynx za 738 mil. € (Rheinmetall). Od rekordu nad 2 000 € (říjen 2025) je titul stále zhruba o 60 % níž.",
+      "asOf": "2026-11-30",
+      "summary": "Rheinmetall na kapitálovém dni 27. 11. 2026 snížil cíl tržeb 2030 na 33–37 mld. € (dříve ~45 mld. €) s marží ~20 % a potvrdil výhled 2026 (tržby ~13,2 mld. €, marže ~18,5 %). Trh to čekal: akcie uzavřela na Xetře na 791,10 € (+3,3 %) a týden skončila +14 % od 52týdenního dna 679,90 € z 20. 11. (ad-hoc-news); v sobotu na Lang & Schwarz kolem 786 €. Důvodem snížení jsou zrušené fregaty F126, zdržení zakázky Boxer „Arminius“ a problémy u munice; za čtyři týdny je titul stále asi −25 % a od začátku roku zhruba −50 % (Börse Express). Klíčové teď bude, zda se podepíše Arminius – podle Pappergera až v roce 2027 – a výhled na rok 2027, který firma zatím nedala.",
       "drivers": [
-        "Závěr 27. 11.: 791,10 € na Xetře (+3,32 %), pátý rostoucí den v řadě; odpor 800 €, podpora 765 € (aktiencheck.de)",
+        "Týden 23.–27. 11.: +14,09 % (z 693,40 € na 791,10 €); sobota 28. 11. L&S 785,95 € (ad-hoc-news, 28. 11.)",
+        "Za 4 týdny −24,6 %, od začátku roku ~−50 %, technicky stále klesající trend (Börse Express, 30. 11.)",
         "Konsenzus před kapitálovým dnem čekal tržby 2030 36,8 mld. € a marži 20,1 % – nový cíl 33–37 mld. € je blízko (aktiencheck.de)",
         "Nový cíl 2030: tržby 33–37 mld. € (dříve ~45 mld. € organicky), provozní marže ~20 % (ad-hoc-news / Reuters, 27. 11.)",
         "Výhled 2026 potvrzen: tržby ~13,2 mld. €, provozní marže ~18,5 % (ad-hoc-news, 27. 11.)",
@@ -401,9 +389,17 @@
         "Papperger: Arminius podepíše jen při rozumné ekonomice, podpis čeká v roce 2027 (ad-hoc-news, 27. 11.)",
         "Rumunsko: 66 dalších Lynx za 738 mil. €, dodávky 2028–2030, uzavírá rámcovou smlouvu na 298 vozidel z května (Rheinmetall, 27. 11.)",
         "Bundeswehr: satelitní síť ~600 družic, rozpočtový výbor má rozhodnout v Q1 2027 (Der Aktionär, 25. 11.)",
-        "Další výsledky: 11. 3. 2027 (ad-hoc-news)"
+        "Možná společná nabídka s Deutsche Telekom (WirtschaftsWoche, cituje finanzen.net)",
+        "Výhled na rok 2027 zatím nezveřejněn (ad-hoc-news, 28. 11.)"
       ],
       "outlook": [
+        {
+          "source": "Konsenzus Börse Express",
+          "view": "13 hodnocení: 9× Kaufen, 4× Halten, 0× Verkaufen",
+          "target": "průměr 22 analytiků 1 326 €",
+          "date": "2026-11-30",
+          "url": "https://www.boerse-express.com/news/articles/rheinmetall-aktie-schnell-meldung-967598"
+        },
         {
           "source": "Jefferies (Chloe Lemarie, cituje ad-hoc-news)",
           "view": "Buy; nové cíle „stále ambiciózní, ale dosažitelnější“, klíčové bude provedení a podpis zakázky Arminius",
@@ -471,6 +467,24 @@
       ],
       "headlines": [
         {
+          "title": "Rheinmetall-Aktie: Konzern senkt Mittelfristziele für 2030",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/rheinmetall-aktie-konzern-senkt-mittelfristziele-fuer-2030/70564487",
+          "source": "ad-hoc-news",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "Rheinmetall-Aktie: Schnell-Meldung!",
+          "url": "https://www.boerse-express.com/news/articles/rheinmetall-aktie-schnell-meldung-967598",
+          "source": "Börse Express",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Rheinmetall-Aktie setzt Erholung fort: Konzern kappt Mittelfristziele, Großauftrag aus Rumänien",
+          "url": "https://www.finanzen.net/nachricht/aktien/analystenkonferenz-rheinmetall-aktie-erholt-mittelfristziele-gekappt-rumaenien-auftrag-auch-renk-co-hoeher-16089742",
+          "source": "finanzen.net",
+          "date": "2026-11-27"
+        },
+        {
           "title": "Rheinmetall Aktie: DAX Gewinner am Abend – Papperger kappt die 2030-Ziele",
           "url": "https://aktiencheck.de/artikel/rheinmetall-aktie-dax-gewinner-am-abend-papperger-kappt-die-2030-ziele-die-aktie",
           "source": "aktiencheck.de",
@@ -499,24 +513,6 @@
           "url": "https://www.rheinmetall.com/en/media/news-watch/news/2026/11/2026-11-27-rheinmetall-receives-major-contract-for-the-lynx-in-romania",
           "source": "Rheinmetall",
           "date": "2026-11-27"
-        },
-        {
-          "title": "The Rheinmetall Group is in deep mourning",
-          "url": "https://www.rheinmetall.com/en/media/news-watch/news/2026/11/2026-11-26-statement-on-this-sad-occasion",
-          "source": "Rheinmetall",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Rheinmetall embraces a \"new normal\" of caution as it cuts 2030 targets",
-          "url": "https://www.bairdmaritime.com/security/naval/naval-ships/rheinmetall-embraces-a-new-normal-of-caution-as-it-cuts-2030-targets",
-          "source": "Baird Maritime",
-          "date": "2026-11-27"
-        },
-        {
-          "title": "Rheinmetall Aktie: Plus 4,5 Prozent zum Kapitalmarkttag",
-          "url": "https://aktiencheck.de/artikel/rheinmetall-aktie-plus-4-5-prozent-kapitalmarkttag-50-milliarden-2026-11-26",
-          "source": "aktiencheck.de",
-          "date": "2026-11-26"
         }
       ]
     }
