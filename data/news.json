@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T04:09:40+00:00",
+  "updatedAt": "2026-12-06T04:09:02+00:00",
   "entries": {
     "BY6.DE": {
       "name": "BYD Company Limited",
       "symbol": "BY6.DE",
       "mode": "claude",
-      "asOf": "2026-12-05",
-      "summary": "BYD v pátek 4. 12. 2026 dál oslabil: Stuttgart 6,47 € (−1,4 %), Börse Express 6,49 € (−1,1 %) – nejníž za pět let a na 52týdenním minimu; za týden ~−6,4 %, za měsíc ~−22 % (boerse.de, Börse Express). Nová zásadní zpráva nepřišla; trh podle Börse Express přehlíží rekordní listopadový export (+31 %) a hledí na 19. meziroční pokles domácích prodejů v Číně v řadě (−6 %). boerse.de popisuje jen technický obraz – akcie je od května v klesajícím trendu a pod všemi klouzavými průměry. Analytici dál drží cíle kolem 12 €.",
+      "asOf": "2026-12-06",
+      "summary": "BYD ukončil týden na pětiletém minimu: v Hongkongu 54,25 HKD (za týden −8,05 %), v Německu ~6,47 € (Tradegate, 4. 12.) – zhruba dvě třetiny pod maximem 159,30 HKD (sharedeals přes finanznachrichten.de). Novou zásadní zprávu o víkendu firma nevydala; trh dál řeší 19. meziroční pokles domácích prodejů v Číně, zatímco export roste (+31 % v listopadu). Technická analýza sharedeals vidí test podpory 54,00–56,50 HKD; při jejím prolomení by se do hry vrátilo dřívější minimum 46,10 HKD, RSI je v přeprodané zóně. Analytici drží průměrný cíl kolem 12,5 €.",
       "drivers": [
-        "4. 12.: 6,47 € Stuttgart (−1,4 %), nové pětileté minimum (boerse.de); za týden −6,4 %, letos −38,6 % (Börse Express)",
+        "Hongkong: 54,25 HKD, za týden −8,05 %; Tradegate 6,47 € (sharedeals / finanznachrichten.de, 4. 12.)",
+        "Technicky: test podpory 54,00–56,50 HKD, další minimum 46,10 HKD, RSI přeprodané, MACD medvědí (sharedeals, 4. 12.)",
         "Technicky: od 4. 5. klesající trend (−41,9 %), 10,6 % pod 20denním a 31,9 % pod 200denním průměrem; obrat signalizoval až návrat nad 7,33 € (boerse.de)",
         "Listopad: 500 170 vozů (+4,2 %), export 172 834 (+31 %), domácí trh −6 % (StockAnalysis / výkaz HKEX, 1. 12.)",
         "Hongkong 3. 12.: −6,93 % po listopadových prodejích (Börse Global)",
         "Francie: exkluzivní jednání s INEOS o závodu Hambach, dohoda možná v lednu (Reuters přes Börse Global)",
-        "Maďarsko: start Segedína 2027 (CarNewsChina, CnEVPost, 3. 12.)",
-        "Leden–listopad 4 121 914 vozů (−1,4 %) (StockAnalysis, 1. 12.)"
+        "Maďarsko: start Segedína 2027 (CarNewsChina, CnEVPost, 3. 12.)"
       ],
       "outlook": [
         {
@@ -60,6 +60,12 @@
       ],
       "headlines": [
         {
+          "title": "BYD-Aktie mit -66% - Ausverkauf nutzen oder Absturz-Risiko meiden?",
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70305461-byd-aktie-mit-66-ausverkauf-nutzen-oder-absturz-risiko-meiden-486.htm",
+          "source": "sharedeals / finanznachrichten.de",
+          "date": "2026-12-04"
+        },
+        {
           "title": "BYD-Aktie: Das glaubt keiner mehr!",
           "url": "https://www.boerse-express.com/news/articles/byd-aktie-das-glaubt-keiner-mehr-969225",
           "source": "Börse Express",
@@ -100,12 +106,6 @@
           "url": "https://cnevpost.com/2026/12/03/byd-ev-plant-hungary-begin-operations-2027/",
           "source": "CnEVPost",
           "date": "2026-12-03"
-        },
-        {
-          "title": "BYD NEV sales top 500,000 in November for first time this year as BEV sales hit record",
-          "url": "https://cnevpost.com/2026/12/01/byd-nev-sales-nov-2026/",
-          "source": "CnEVPost",
-          "date": "2026-12-01"
         }
       ]
     },
@@ -113,19 +113,26 @@
       "name": "Bitcoin",
       "symbol": "bitcoin",
       "mode": "claude",
-      "asOf": "2026-12-05",
-      "summary": "Bitcoin v pátek 4. 12. propad prohloubil: ráno se držel kolem 51 800 USD (minimum 50 018 USD), večer spadl pod 43 000 a krátce i pod 42 000 USD – nejníž od začátku roku 2024, zhruba −14 % za 24 h a ~−67 % od rekordu z října 2025 (Bitcoin Magazine, Yahoo Finance). Kromě dozvuků varování NSA k post‑kvantové kryptografii trh zasáhla nepotvrzená zpráva Martina Shkreliho na X, že OpenAI údajně řekl zpravodajským službám o průlomu (P = BQP); vědec OpenAI Dan Roberts uvedl, že firma tohoto výsledku nedosáhla. Spolu padaly akcie kvantových firem (IonQ, Rigetti, D‑Wave přes −10 %), Strategy a Coinbase na 52týdenních minimech a Nasdaq‑100 přes −2 %. V sobotu 5. 12. ráno (04:08 UTC) kolem 44 200 USD / 40 900 EUR (Kraken); příští středu 9. 12. rozhoduje Fed, trh podle futures čeká zvýšení sazeb.",
+      "asOf": "2026-12-06",
+      "summary": "Bitcoin v sobotu 5. 12. propad ještě prohloubil: brzy ráno krátce klesl na ~40 907 USD (Coin Metrics) – nejníž od ledna 2024 a zhruba o 50 % níž než 4. 11. – a pak se vrátil nad 42 000 USD (CNBC, Yahoo Finance). Hlavní příčinou zůstávají obavy, že AI a kvantové počítače oslabí kryptografii: NSA vyzvala k upgradu šifrování a velké technologické firmy (mj. Cloudflare) varování podpořily; CNBC upozorňuje, že decentralizovaný bitcoin se na upgrade dohoduje obtížně (minulý trval tři roky). Standard Chartered v pátek snížil cíl na konec roku 2026 na 60 000 USD a na 2027 na 100 000 USD. V neděli 6. 12. ráno (04:08 UTC) kolem 44 160 USD / 40 940 EUR (Kraken); ve středu 9. 12. rozhoduje Fed.",
       "drivers": [
-        "4. 12.: pád pod 42 000 USD, nejníž od začátku 2024; −14 % za 24 h (Yahoo Finance)",
-        "Nepotvrzená zpráva (Shkreli na X) o údajném průlomu OpenAI; OpenAI (Dan Roberts): výsledku nedosáhli; žádná studie nevyšla (Yahoo Finance)",
-        "Dozvuky varování NSA/CISA/ONCD z 2. 12. k přechodu na post‑kvantovou kryptografii; veřejně nebyl předveden útok na kryptografii bitcoinu",
-        "Čtvrtek 3. 12.: „největší kapitulační den“ – realizované ztráty 4 mld. USD, likvidace přes 2,7 mld. USD; odliv ze spotových ETF 715,6 mil. USD (Bitcoin Magazine)",
-        "Kvantové akcie IonQ, Rigetti, D‑Wave přes −10 %; Strategy a Coinbase na 52týdenních minimech; Nasdaq‑100 přes −2 % (Yahoo Finance)",
-        "Bitcoin Core: návrhy post‑kvantových podpisů do konce ledna 2027 (Matt Corallo, Yahoo Finance)",
-        "Futures na fed funds: ~92% šance na zvýšení sazeb 9. 12. (Bitcoin Magazine)",
-        "5. 12. 04:08 UTC: ~44 240 USD / ~40 950 EUR, 24h pásmo 42 500–52 618 USD (Kraken)"
+        "5. 12.: minimum ~40 907 USD (Coin Metrics), nejníž od ledna 2024, ~−50 % za měsíc; pak zpět nad 42 000 USD (CNBC, Yahoo Finance)",
+        "NSA: frontier AI modely řeší dosud nevyřešené matematické problémy, firmy mají přejít na post‑kvantové šifrování; Cloudflare (M. Prince): přechod je „naléhavý“ (CNBC, 5. 12.)",
+        "4. 12.: nepotvrzená zpráva (Shkreli na X) o údajném průlomu OpenAI; OpenAI (Dan Roberts): výsledku nedosáhli (Yahoo Finance)",
+        "Standard Chartered (G. Kendrick) snížil cíle: konec 2026 60 000 USD, 2027 100 000 USD (CNBC, Decrypt přes Yahoo Finance, 5. 12.)",
+        "Strategy (MSTR) −50 % za měsíc, −21 % za týden; v pátek Coinbase −6 %, MARA −13 % (Yahoo Finance, 5. 12.)",
+        "Sobota 5. 12.: Ethereum −7,5 %, Solana −4,5 %, XRP −3 % (Yahoo Finance)",
+        "Bitcoin Core: návrhy post‑kvantových podpisů do konce ledna 2027 (Yahoo Finance)",
+        "6. 12. 04:08 UTC: ~44 160 USD / ~40 940 EUR, 24h pásmo 40 703–45 363 USD (Kraken)"
       ],
       "outlook": [
+        {
+          "source": "Geoff Kendrick, Standard Chartered (cituje CNBC / Yahoo Finance)",
+          "view": "decentralizované řízení ztěžuje koordinaci opravy víc než u jiných blockchainů; dokud nebude bitcoin vnímán jako schopný zvládnout AI/kvantová rizika, jeho podíl na kryptotrhu bude spíš klesat",
+          "target": "konec 2026: 60 000 USD (dříve 100 000); 2027: 100 000 USD (dříve 200 000)",
+          "date": "2026-12-05",
+          "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+        },
         {
           "source": "Gus Galá, Monness, Crespi & Hardt (cituje Yahoo Finance)",
           "view": "pochybnost se týká samotné základní vrstvy, ne protistrany; srovnává s krachem FTX 2022 a varuje před spirálou nucených prodejů. Při ztrátě důvěry v recesi analýza firmy uvádí ~37 000 USD",
@@ -237,17 +244,11 @@
           "target": "53 000–65 000 USD",
           "date": "2026-11-25",
           "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-prediction-december-2026-161709787.html"
-        },
-        {
-          "source": "Bitfinex Research (cituje 24/7 Wall St.)",
-          "view": "Každý minulý medvědí trh klesl pod realizovanou cenu",
-          "target": "~53 200 USD",
-          "date": "2026-11-24",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-prediction-december-2026-161709787.html"
         }
       ],
       "risks": [
-        "Kvantové/AI riziko pro podpisy bitcoinu – upgrade vyžaduje shodu sítě a migraci mincí, historicky to trvalo roky (Yahoo Finance)",
+        "Upgrade na post‑kvantové podpisy vyžaduje shodu sítě; minulý velký upgrade trval tři roky (CNBC, 5. 12.)",
+        "Část dlouhodobých držitelů přehodnocuje pozice (CNBC, 5. 12.)",
         "Trh reaguje i na nepotvrzené zprávy ze sociálních sítí – vysoká volatilita (Yahoo Finance, 4. 12.)",
         "Spirála nucených prodejů při poklesu hodnoty zástav (Monness, Crespi & Hardt, 4. 12.)",
         "Realizovaná cena ~52 800 USD je prolomená (Bitcoin Magazine)",
@@ -256,6 +257,18 @@
         "Pokračující odliv z ETF (Bitcoin Magazine, Decrypt)"
       ],
       "headlines": [
+        {
+          "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+          "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+          "source": "CNBC",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Bitcoin Briefly Falls Below $41,000, Down About 50% in a Month on AI Encryption Fears",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-briefly-falls-below-41-181600450.html",
+          "source": "Yahoo Finance",
+          "date": "2026-12-05"
+        },
         {
           "title": "Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor",
           "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
@@ -290,18 +303,6 @@
           "title": "Bitcoin plunges to two-year low after NSA warns AI discoveries threaten cryptography",
           "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-two-low-nsa-113831924.html",
           "source": "Euronews / Yahoo Finance",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Bitcoin's quantum fears get ahead of the evidence, Casa's Jameson Lopp says",
-          "url": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
-          "source": "CoinDesk",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Bitcoin hits two-year low after NSA warns AI threatens encryption",
-          "url": "https://qz.com/bitcoin-two-year-low-nsa-ai-encryption-warning-120326",
-          "source": "Quartz",
           "date": "2026-12-03"
         }
       ]
@@ -412,19 +413,33 @@
       "name": "Rheinmetall AG",
       "symbol": "RHM.DE",
       "mode": "claude",
-      "asOf": "2026-12-05",
-      "summary": "Rheinmetall v pátek 4. 12. 2026 posílil zhruba o 4 % na ~801 € (denní rozpětí 764,90–809,40 €) a patřil k nejsilnějším titulům DAXu (Börse Express, Goldesel). Impulsem byla zakázka Bundeswehru na 30mm cvičnou munici v řádu desítek milionů eur a lepší nálada v celém zbrojním sektoru (Renk +2,3 %); Börse Express ale zakázku vzhledem k obratu firmy nepovažuje za zlom. Akcie dál zůstává v klesajícím trendu – přes 30 % pod 200denním průměrem, letos zhruba −48 % – a analytici po kapitálovém dni (26. 11.) dál krátí cíle, nově MPCM na 1 100 € (Buy). Ve čtvrtek předtím trh zatěžovala zpráva dpa‑AFX, že muniční závod na Ukrajině možná nebude.",
+      "asOf": "2026-12-06",
+      "summary": "Rheinmetall v pátek 4. 12. 2026 posílil o ~4,5 % a uzavřel kolem 800 € (Börse Express uvádí 802,80 €, wallstreet-online 798,60 €), jako nejlepší titul DAXu. Impulsem byla rámcová zakázka Bundeswehru na 30mm cvičnou munici (šestimístný počet kusů, objem ve vyšších desítkách milionů €, dodávky 2026–2028) a podle Börse Express i výrok ministra Rubia, že Rusko nemá vážný zájem o mír na Ukrajině. Autoři Börse Express i wallstreet-online ale zakázku nepovažují za obrat: akcie je letos zhruba −50 %, oblast 800 € je podle wallstreet-online sporná a technik v Börse Express vidí nákupní signál až nad 900 €. Za týden ~+1,4 % až +2,3 % (zdroje se liší). O víkendu nová firemní zpráva nepřišla.",
       "drivers": [
-        "4. 12.: ~801 € (+3,9 %), rozpětí 764,90–809,40 €; za týden ~+1,3 % (Börse Express)",
-        "Zakázka Bundeswehru na 30mm cvičnou munici, objem v desítkách milionů € (Goldesel, Börse Express)",
-        "Lepší sentiment v evropské obraně – Renk +2,3 % (Börse Express, 4. 12.)",
-        "Technicky dál klesající trend: −9,4 % pod 100denním a −30,9 % pod 200denním průměrem (Börse Express)",
-        "3. 12.: Xetra 765,40 € (−0,48 %); muniční závod na Ukrajině možná nebude (dpa‑AFX)",
-        "Vyřazení ze soutěže US Army na nákladní vozy; Boxer Arminius až Q1 2027 (Börse Express, 2. 12.)",
-        "Kapitálový den (26. 11.): cíl obratu 2030 snížen na 33–37 mld. €",
-        "52týdenní minimum ~680–692 € (20. 11.; zdroje se liší)"
+        "4. 12.: +4,5 % na ~800 € (802,80 € Börse Express; 798,60 € wallstreet-online), nejlepší v DAXu; týdenní rozpětí 755,80–809,60 €",
+        "Rámcová zakázka Bundeswehru na 30mm cvičnou munici: šestimístný počet kusů, vyšší desítky milionů €, dodávky 2026–2028 (Börse Express, 5. 12.)",
+        "Podpora sektoru: M. Rubio – Rusko nemá vážný zájem o mírové úsilí (Börse Express, 5. 12.)",
+        "Letos ~−50 %; Renk ~−30 %, Hensoldt ~+28 % (Börse Express, 5. 12.)",
+        "Technicky: nákupní signál až nad 900 € (chartista cit. Börse Express); 800 € je sporná zóna (wallstreet-online, 5. 12.)",
+        "Muniční závod na Ukrajině: zrušení projektu zatím nepotvrzeno (wallstreet-online, 5. 12.; dpa‑AFX 3. 12.)",
+        "Kapitálový den (26. 11.): cíl obratu 2030 33–37 mld. €, marže ze ~18,5 % střednědobě na 20 %",
+        "Výroční zpráva 2026: 11. 3. 2027 (wallstreet-online)"
       ],
       "outlook": [
+        {
+          "source": "Konsenzus Börse Express",
+          "view": "22 analytiků: 16× Kaufen, 6× Halten, 0× Verkaufen",
+          "target": "průměr 1 326 €",
+          "date": "2026-12-05",
+          "url": "https://www.boerse-express.com/news/articles/rheinmetall-aktie-die-boerse-zockt-969484"
+        },
+        {
+          "source": "Dr. Robert Sasse, Börse Express",
+          "view": "zakázka akcii krátkodobě podpoří, trvalé zotavení by ale chtělo větší zakázky než cvičnou munici",
+          "target": "",
+          "date": "2026-12-05",
+          "url": "https://www.boerse-express.com/news/articles/rheinmetall-aktie-zwischen-zockerei-und-vertrauensbasis-969370"
+        },
         {
           "source": "MPCM (cituje Börse Express)",
           "view": "Buy ponechán, cílová cena snížena",
@@ -459,13 +474,6 @@
           "target": "férová hodnota 1 066 € (dříve 1 205 €)",
           "date": "2026-12-02",
           "url": "https://www.boerse-express.com/news/articles/rheinmetall-aktie-erwartungsreset-zum-jahresende-968616"
-        },
-        {
-          "source": "Konsenzus Börse Express",
-          "view": "12 hodnocení: 8× Kaufen, 4× Halten, 0× Verkaufen; článek uvádí průměrný cíl ~1 280 €",
-          "target": "průměr 22 analytiků 1 326 €",
-          "date": "2026-12-01",
-          "url": "https://www.boerse-express.com/news/articles/rheinmetall-aktie-donnerschlag-968062"
         },
         {
           "source": "UBS, DZ Bank, Deutsche Bank, RBC, JPMorgan (výpis finanzen.ch)",
@@ -513,6 +521,24 @@
       ],
       "headlines": [
         {
+          "title": "Rheinmetall-Aktie: Die Börse zockt!",
+          "url": "https://www.boerse-express.com/news/articles/rheinmetall-aktie-die-boerse-zockt-969484",
+          "source": "Börse Express",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Rheinmetall Aktie: Zwischen Zockerei und Vertrauensbasis",
+          "url": "https://www.boerse-express.com/news/articles/rheinmetall-aktie-zwischen-zockerei-und-vertrauensbasis-969370",
+          "source": "Börse Express",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Neue Hoffnung bei Rheinmetall: Darum werden Anleger wieder optimistischer",
+          "url": "https://www.wallstreet-online.de/nachricht/21796505-bullen-melden-zurueck-hoffnung-rheinmetall-anleger-optimistischer",
+          "source": "wallstreet-online (automaticky generováno)",
+          "date": "2026-12-05"
+        },
+        {
           "title": "Rheinmetall-Aktie: Wie ein Wunder!",
           "url": "https://www.boerse-express.com/news/articles/rheinmetall-aktie-wie-ein-wunder-969319",
           "source": "Börse Express",
@@ -541,24 +567,6 @@
           "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70293248-rheinmetall-aktie-worauf-wartet-der-markt-424.htm",
           "source": "4investors / finanznachrichten.de",
           "date": "2026-12-03"
-        },
-        {
-          "title": "Rheinmetall-Aktie -62%: US-Armee sagt Nein zum Rheinmetall-Truck!",
-          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70295158-rheinmetall-aktie-62-us-armee-sagt-nein-zum-rheinmetall-truck-486.htm",
-          "source": "finanznachrichten.de",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Rheinmetall Stock: JPMorgan Cuts Target to EUR 930",
-          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/rheinmetall-stock-jpmorgan-cuts-target-to-eur-930/70569983",
-          "source": "ad-hoc-news",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "Rheinmetall Aktie: US Army winkt beim Lkw-Auftrag ab",
-          "url": "https://www.boerse-express.com/news/articles/rheinmetall-aktie-us-army-winkt-beim-lkw-auftrag-ab-968805",
-          "source": "Börse Express",
-          "date": "2026-12-02"
         }
       ]
     }
