@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T04:09:02+00:00",
+  "updatedAt": "2026-12-06T14:28:26+00:00",
   "entries": {
     "BY6.DE": {
       "name": "BYD Company Limited",
@@ -310,8 +310,8 @@
     "HO.PA": {
       "name": "Thales SA",
       "symbol": "HO.PA",
-      "mode": "claude",
-      "asOf": "2026-12-05",
+      "mode": "auto",
+      "asOf": "2026-12-06",
       "summary": "Thales v pátek 4. 12. 2026 po čtvrtečním skoku (+4,91 % na 258,70 €) jen mírně přidal a uzavřel kolem 260,3 € (+0,6 %); za týden zhruba +8,8 % (Zonebourse, Boursorama). Nová firemní zpráva v pátek nepřišla, ve stejný den se vyplácela záloha na dividendu 1,05 €. Technická analýza TEC (Boursorama, 4. 12.) vidí trend dál vzhůru, ale po prudkém růstu upozorňuje na překoupenost a možnou krátkou korekci; nejbližší odpor 266 €, letošní maximum ~274 €. BofA 1. 12. zvýšila cíl na 320 €.",
       "drivers": [
         "4. 12.: ~260,3 € (+0,6 %), za týden ~+8,8 % (Zonebourse; Boursorama 260,55 €)",
@@ -360,52 +360,52 @@
       ],
       "headlines": [
         {
-          "title": "THALES : Les résistances sont proches",
-          "url": "https://www.boursorama.com/bourse/actualites/thales-les-resistances-sont-proches-2f2cbf700da7b2296b3530a31a550d08",
-          "source": "TEC / Boursorama",
+          "title": "Gunshot Detection System - Global Strategic Business Report 2026: Capitalize on 13.7% CAGR to $3.1B by 2032 as SoundThinking, RTX, Thales, Rheinmetall and Rafael reshape public safety",
+          "url": "https://finance.yahoo.com/technology/ai/articles/gunshot-detection-system-global-strategic-151100513.html?.tsrc=rss",
+          "source": "Yahoo Finance",
           "date": "2026-12-04"
         },
         {
-          "title": "Action Thales – cours (clôture 4/12)",
-          "url": "https://www.zonebourse.com/cours/action/THALES-4715/",
-          "source": "Zonebourse",
+          "title": "Battlefield Management System (BMS) - Global Strategic Business Report 2026: Secure Share of a $15 Billion Market by 2032 as BAE Systems, Elbit Systems, General Dynamics, and Thales Accelerate",
+          "url": "https://finance.yahoo.com/technology/articles/battlefield-management-system-bms-global-151000767.html?.tsrc=rss",
+          "source": "Yahoo Finance",
           "date": "2026-12-04"
         },
         {
-          "title": "Thales Tops the CAC 40 as RSI Climbs to 73 in Overbought Territory",
-          "url": "https://www.ideal-investisseur.fr/en/stock-news/thales-tops-the-cac-40-as-rsi-climbs-to-73-in-overbought-territory/30886.html",
-          "source": "Idéal Investisseur",
+          "title": "Combat System Integration - Global Strategic Business Report 2026: Capitalize on an 11.6% CAGR to Secure US$56.9 Billion by 2032 as BAE Systems, Lockheed Martin, RTX, Thales, and Leonardo Compete",
+          "url": "https://finance.yahoo.com/technology/articles/combat-system-integration-global-strategic-150600118.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Command and Control Systems - Global Strategic Business Report 2026: Secure Share of a US$48.8 Billion Market by 2032 as Lockheed Martin, BAE Systems, Northrop Grumman and Thales Accelerate AI-Led C2",
+          "url": "https://finance.yahoo.com/technology/ai/articles/command-control-systems-global-strategic-150500410.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Is Space Data Centres Altering The Investment Case For Thales Stock (ENXTPA:HO)?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/space-data-centres-altering-investment-081747527.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "EU project to link battlefield sensors advances after 8-nation live test - Defense News",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTXVZRjVCZVpwSy1aX1FNMDlsckJFN3Nnc1ZxbVVFQ3cwbmx0OXhQUmgyODZBT240UWlULWhOVTJyXzFNYlgtc0xUQmhORWpIRkpnVzRJdzBEaUhlQ1UwQ2FIUFJ4SlNsMTl0NUdoaUNkWEZyYU1HOUNlODlaV2ZSdGhVYWQtcUZvYW1JVTd1Y0tpYzl4a05iM01jQkxSU2lpRUNxazFLWE9OanZYYVZrWGw1WWpLNVhLVFVqQ0Z5YU9LT2pS?oc=5",
+          "source": "Defense News",
           "date": "2026-12-03"
         },
         {
-          "title": "Thales : cours de l'action (clôture 3/12)",
-          "url": "https://www.abcbourse.com/cotation/HOp",
-          "source": "AbcBourse",
+          "title": "Mission Management Systems - Global Strategic Business Report 2026: Secure Share of a $110.4 Billion Market by 2032 as Lockheed Martin, Northrop Grumman, Honeywell and Thales Accelerate AI Defense",
+          "url": "https://finance.yahoo.com/technology/ai/articles/mission-management-systems-global-strategic-151700736.html?.tsrc=rss",
+          "source": "Yahoo Finance",
           "date": "2026-12-03"
         },
         {
-          "title": "THALES – cours et actualités (clôture 2/12)",
-          "url": "https://www.boursorama.com/cours/1rPHO/",
-          "source": "Boursorama",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Thales livre à la Marine nationale un centre dédié à la lutte contre les mines",
-          "url": "https://www.boursorama.com/bourse/actualites/thales-livre-a-la-marine-nationale-un-centre-dedie-a-la-lutte-contre-les-mines-e76b0480dc82e44d72e797b7ff68657e",
-          "source": "Zonebourse / Boursorama",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Thales Alenia Space et Cisco lancent un partenariat sur le traitement de données en orbite",
-          "url": "https://www.boursorama.com/bourse/actualites/thales-alenia-space-et-cisco-lancent-un-partenariat-sur-le-traitement-de-donnees-en-orbite-0206f3413190251ec4d0ed7c1eb90312",
-          "source": "Reuters / Boursorama",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "European shares end at two-week high on defence boost",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVDJiajhoalpFLS1rbjdHRHd4SlB2dkhTNlowOHU3U0hVb3F3MDl4b21mRWtsY3ZKbkxpRW4tb1lhUy1kN0RDRldzQ0dteXdSak83bVUxeWtwWEZGWU9BUXlxM0VjM2hJMHFvUGVMaUV1b3VOMm5pMmtENjM3cEkwY2stOUt3ZWp0SzhTZG5VcXA1NlVWeFVPbzh4dHJuSklBWEwxaUhMYVIzWFFfbVYwNA?oc=5",
-          "source": "Reuters / Investing.com",
-          "date": "2026-12-02"
+          "title": "Electronic Warfare Market to Reach USD 40.56 Billion by 2030, Growing at 9.2% CAGR, Says MarketsandMarkets™",
+          "url": "https://finance.yahoo.com/markets/articles/electronic-warfare-market-reach-usd-143000095.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "date": "2026-12-03"
         }
       ]
     },
