@@ -1,15 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T14:28:26+00:00",
+  "updatedAt": "2026-12-07T04:10:23+00:00",
   "entries": {
     "BY6.DE": {
       "name": "BYD Company Limited",
       "symbol": "BY6.DE",
       "mode": "claude",
-      "asOf": "2026-12-06",
-      "summary": "BYD ukončil týden na pětiletém minimu: v Hongkongu 54,25 HKD (za týden −8,05 %), v Německu ~6,47 € (Tradegate, 4. 12.) – zhruba dvě třetiny pod maximem 159,30 HKD (sharedeals přes finanznachrichten.de). Novou zásadní zprávu o víkendu firma nevydala; trh dál řeší 19. meziroční pokles domácích prodejů v Číně, zatímco export roste (+31 % v listopadu). Technická analýza sharedeals vidí test podpory 54,00–56,50 HKD; při jejím prolomení by se do hry vrátilo dřívější minimum 46,10 HKD, RSI je v přeprodané zóně. Analytici drží průměrný cíl kolem 12,5 €.",
+      "asOf": "2026-12-07",
+      "summary": "BYD v pondělí 7. 12. v Hongkongu dopoledne mírně odrazil: 56,15 HKD proti pátečnímu závěru 54,75 HKD (+2,6 %, Yahoo Finance, 03:53 UTC) – zatím jen v rámci pásma podpory 54,00–56,50 HKD, kterou zmiňuje technická analýza sharedeals. Předchozí týden akcie ztratila ~8 % a uzavřela na pětiletém minimu, v Německu ~6,47 € (Tradegate, 4. 12.). Novou zásadní zprávu firma o víkendu nevydala; trh dál řeší pokles domácích prodejů v Číně, zatímco export roste (+31 % v listopadu). Konkrétní důvod pondělního odrazu zdroje neuvádějí. Analytici drží průměrný cíl kolem 12,5 €.",
       "drivers": [
-        "Hongkong: 54,25 HKD, za týden −8,05 %; Tradegate 6,47 € (sharedeals / finanznachrichten.de, 4. 12.)",
+        "7. 12. dopoledne Hongkong 56,15 HKD (+2,6 % proti pátku, Yahoo Finance); důvod zdroje neuvádějí",
+        "Hongkong: páteční závěr 54,75 HKD (Yahoo Finance; sharedeals uvádí 54,25), za týden ~−8 %; Tradegate 6,47 € (4. 12.)",
         "Technicky: test podpory 54,00–56,50 HKD, další minimum 46,10 HKD, RSI přeprodané, MACD medvědí (sharedeals, 4. 12.)",
         "Technicky: od 4. 5. klesající trend (−41,9 %), 10,6 % pod 20denním a 31,9 % pod 200denním průměrem; obrat signalizoval až návrat nad 7,33 € (boerse.de)",
         "Listopad: 500 170 vozů (+4,2 %), export 172 834 (+31 %), domácí trh −6 % (StockAnalysis / výkaz HKEX, 1. 12.)",
@@ -113,25 +114,39 @@
       "name": "Bitcoin",
       "symbol": "bitcoin",
       "mode": "claude",
-      "asOf": "2026-12-06",
-      "summary": "Bitcoin v sobotu 5. 12. propad ještě prohloubil: brzy ráno krátce klesl na ~40 907 USD (Coin Metrics) – nejníž od ledna 2024 a zhruba o 50 % níž než 4. 11. – a pak se vrátil nad 42 000 USD (CNBC, Yahoo Finance). Hlavní příčinou zůstávají obavy, že AI a kvantové počítače oslabí kryptografii: NSA vyzvala k upgradu šifrování a velké technologické firmy (mj. Cloudflare) varování podpořily; CNBC upozorňuje, že decentralizovaný bitcoin se na upgrade dohoduje obtížně (minulý trval tři roky). Standard Chartered v pátek snížil cíl na konec roku 2026 na 60 000 USD a na 2027 na 100 000 USD. V neděli 6. 12. ráno (04:08 UTC) kolem 44 160 USD / 40 940 EUR (Kraken); ve středu 9. 12. rozhoduje Fed.",
+      "asOf": "2026-12-07",
+      "summary": "Po sobotním dnu (5. 12. minimum ~40 900 USD, nejníž za téměř tři roky) se bitcoin v neděli 6. 12. odrazil asi o 7–8 % zpět nad 46 000 USD (CNBC; Investing.com přes Yahoo Finance: 46 564 USD v 19:14 ET). Náladu uklidnilo sobotní společné prohlášení Anthropic a OpenAI, že slabiny ve starší internetové kryptografii nalezené jejich nevydanými modely nepředstavují bezprostřední hrozbu a standardy NIST pro post‑kvantové šifrování nejsou dotčené; podle Reuters (cit. CNBC, Yahoo Finance) NSA navíc zvažuje omezit výzkum kryptografie pomocí AI. Michael Saylor (Strategy) v neděli uvedl, že kryptografie bitcoinu zůstává bezpečná a dnes není třeba měnit protokol (The Block). Analytici čekají krátkodobé odlehčení, ale trhané obchodování se stropem kolem 60 000 USD (CNBC). V pondělí 7. 12. ráno (04:08 UTC) kolem 47 180 USD / 43 600 EUR (Kraken); ve středu 9. 12. rozhoduje Fed, trh čeká spíš zvýšení sazeb.",
       "drivers": [
-        "5. 12.: minimum ~40 907 USD (Coin Metrics), nejníž od ledna 2024, ~−50 % za měsíc; pak zpět nad 42 000 USD (CNBC, Yahoo Finance)",
-        "NSA: frontier AI modely řeší dosud nevyřešené matematické problémy, firmy mají přejít na post‑kvantové šifrování; Cloudflare (M. Prince): přechod je „naléhavý“ (CNBC, 5. 12.)",
-        "4. 12.: nepotvrzená zpráva (Shkreli na X) o údajném průlomu OpenAI; OpenAI (Dan Roberts): výsledku nedosáhli (Yahoo Finance)",
-        "Standard Chartered (G. Kendrick) snížil cíle: konec 2026 60 000 USD, 2027 100 000 USD (CNBC, Decrypt přes Yahoo Finance, 5. 12.)",
-        "Strategy (MSTR) −50 % za měsíc, −21 % za týden; v pátek Coinbase −6 %, MARA −13 % (Yahoo Finance, 5. 12.)",
-        "Sobota 5. 12.: Ethereum −7,5 %, Solana −4,5 %, XRP −3 % (Yahoo Finance)",
-        "Bitcoin Core: návrhy post‑kvantových podpisů do konce ledna 2027 (Yahoo Finance)",
-        "6. 12. 04:08 UTC: ~44 160 USD / ~40 940 EUR, 24h pásmo 40 703–45 363 USD (Kraken)"
+        "6. 12.: odraz ~+7–8 % zpět nad 46 000 USD po sobotním minimu ~40 900 USD (CNBC; Investing.com přes Yahoo Finance)",
+        "Anthropic + OpenAI (5. 12.): nalezené slabiny ve starší kryptografii nejsou bezprostřední hrozbou, NIST post‑kvantové standardy nedotčené; vlastní přechod na post‑kvantové šifrování urychlují do 1. pol. 2027 (CNBC, 6. 12.)",
+        "Reuters (cit. CNBC, Yahoo Finance): NSA zvažuje rozsáhlá omezení výzkumu kryptografie pomocí AI",
+        "Páteční varování NSA spustilo likvidace pákových pozic za víc než 4,5 mld. USD (CNBC, 6. 12.)",
+        "M. Saylor (6. 12.): kryptografie bitcoinu je bezpečná, změna protokolu dnes není nutná; naznačil další týdenní nákup Strategy (nepotvrzeno) (The Block)",
+        "Bitcoin Core: 9 vývojářů dalo post‑kvantovým podpisům nejvyšší prioritu, návrhy do konce ledna 2027 (The Block, 6. 12.)",
+        "Technicky: denní RSI pod 14 – nejvíc přeprodaný stav v historii (M. Maley, Miller Tabak, cit. CNBC); cena 3 směrodatné odchylky pod 20týdenním průměrem (CNBC)",
+        "7. 12. 04:08 UTC: ~47 180 USD / ~43 600 EUR (Kraken)"
       ],
       "outlook": [
         {
-          "source": "Geoff Kendrick, Standard Chartered (cituje CNBC / Yahoo Finance)",
-          "view": "decentralizované řízení ztěžuje koordinaci opravy víc než u jiných blockchainů; dokud nebude bitcoin vnímán jako schopný zvládnout AI/kvantová rizika, jeho podíl na kryptotrhu bude spíš klesat",
-          "target": "konec 2026: 60 000 USD (dříve 100 000); 2027: 100 000 USD (dříve 200 000)",
-          "date": "2026-12-05",
-          "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+          "source": "Jonathan Krinsky, BTIG (cituje CNBC)",
+          "view": "minimum 40 875 USD vidí jako vyčerpání poklesu a čeká pohyb zpět k 60 000 USD; širší trend ale zůstává medvědí",
+          "target": "~60 000 USD",
+          "date": "2026-12-06",
+          "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
+        },
+        {
+          "source": "Matthew Maley, Miller Tabak + Co. (cituje CNBC)",
+          "view": "denní RSI pod 14 – nejvíc přeprodaný stav v historii",
+          "target": "",
+          "date": "2026-12-06",
+          "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
+        },
+        {
+          "source": "Geoff Kendrick, Standard Chartered (cituje CNBC)",
+          "view": "blockchain sám je bezpečný, ale ~2 mil. BTC na starých adresách nejde vynuceně převést; čeká převis na 2–3 roky",
+          "target": "konec 2026: 60 000 USD (dříve 100 000); cíle 2027–2030 snížené na polovinu",
+          "date": "2026-12-06",
+          "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
         },
         {
           "source": "Gus Galá, Monness, Crespi & Hardt (cituje Yahoo Finance)",
@@ -247,16 +262,45 @@
         }
       ],
       "risks": [
+        "Odhadem ~2 mil. BTC na starých adresách s odhaleným veřejným klíčem nejde v decentralizované síti vynuceně převést – převis na 2–3 roky (G. Kendrick, Standard Chartered, cit. CNBC, 6. 12.)",
         "Upgrade na post‑kvantové podpisy vyžaduje shodu sítě; minulý velký upgrade trval tři roky (CNBC, 5. 12.)",
-        "Část dlouhodobých držitelů přehodnocuje pozice (CNBC, 5. 12.)",
-        "Trh reaguje i na nepotvrzené zprávy ze sociálních sítí – vysoká volatilita (Yahoo Finance, 4. 12.)",
-        "Spirála nucených prodejů při poklesu hodnoty zástav (Monness, Crespi & Hardt, 4. 12.)",
-        "Realizovaná cena ~52 800 USD je prolomená (Bitcoin Magazine)",
-        "9. 12. Fed – trh sází na zvýšení sazeb",
-        "Silný dolar a výnosy nad 5 % (Decrypt, 2. 12.)",
+        "Širší trend zůstává medvědí (J. Krinsky, BTIG, cit. CNBC, 6. 12.)",
+        "9. 12. Fed – trh čeká zvýšení sazeb, což bitcoinu historicky nesvědčí (Investing.com přes Yahoo Finance, 6. 12.)",
+        "Trh reaguje i na nepotvrzené zprávy ze sociálních sítí – vysoká volatilita (Yahoo Finance, 4. 12.; CNBC, 6. 12.)",
+        "Strategy: akcie za týden téměř −20 %, nerealizovaná ztráta na bitcoinu ~23 mld. USD (The Block, 6. 12.)",
         "Pokračující odliv z ETF (Bitcoin Magazine, Decrypt)"
       ],
       "headlines": [
+        {
+          "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+          "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+          "source": "CNBC",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Bitcoin rises to $46.5k after encryption fears spark crypto crash",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html",
+          "source": "Investing.com přes Yahoo Finance",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+          "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+          "source": "The Block",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+          "url": "https://coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+          "source": "CoinDesk",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
+          "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+          "source": "CoinDesk",
+          "date": "2026-12-05"
+        },
         {
           "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
           "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
@@ -274,36 +318,6 @@
           "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
           "source": "Yahoo Finance",
           "date": "2026-12-04"
-        },
-        {
-          "title": "Bitcoin plunges below $43,000 as quantum computing fears mount",
-          "url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html",
-          "source": "Yahoo Finance",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Bitcoin Price Holds Near $52,000 After Overnight Test of $50,000",
-          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-50000-test-jobs-report",
-          "source": "Bitcoin Magazine",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Live updates: Bitcoin pulls off worst levels as Bitcoin Core developers promise imminent quantum fix",
-          "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-          "source": "CoinDesk",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Bitcoin is tanking amid rising quantum computing risks. Here's why.",
-          "url": "https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/",
-          "source": "CBS News",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Bitcoin plunges to two-year low after NSA warns AI discoveries threaten cryptography",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-two-low-nsa-113831924.html",
-          "source": "Euronews / Yahoo Finance",
-          "date": "2026-12-03"
         }
       ]
     },
@@ -413,16 +427,17 @@
       "name": "Rheinmetall AG",
       "symbol": "RHM.DE",
       "mode": "claude",
-      "asOf": "2026-12-06",
-      "summary": "Rheinmetall v pátek 4. 12. 2026 posílil o ~4,5 % a uzavřel kolem 800 € (Börse Express uvádí 802,80 €, wallstreet-online 798,60 €), jako nejlepší titul DAXu. Impulsem byla rámcová zakázka Bundeswehru na 30mm cvičnou munici (šestimístný počet kusů, objem ve vyšších desítkách milionů €, dodávky 2026–2028) a podle Börse Express i výrok ministra Rubia, že Rusko nemá vážný zájem o mír na Ukrajině. Autoři Börse Express i wallstreet-online ale zakázku nepovažují za obrat: akcie je letos zhruba −50 %, oblast 800 € je podle wallstreet-online sporná a technik v Börse Express vidí nákupní signál až nad 900 €. Za týden ~+1,4 % až +2,3 % (zdroje se liší). O víkendu nová firemní zpráva nepřišla.",
+      "asOf": "2026-12-07",
+      "summary": "Rheinmetall v pátek 4. 12. 2026 posílil o ~4,5 % a uzavřel kolem 800 € (Yahoo Finance: 800,20 € na XETRA) jako nejlepší titul DAXu po rámcové zakázce Bundeswehru na 30mm cvičnou munici. V pondělí 7. 12. zveřejnil SIPRI žebříček Top 100 zbrojařů za rok 2025: Rheinmetall se posunul z 20. na 16. místo, zbrojní tržby mu vzrostly o 28 % a podle SIPRI už pocházejí výhradně ze zbrojní výroby; evropské firmy (bez Ruska) celkem +13 % na 182 mld. USD. Jde o data za loňský rok, na aktuální výhled (snížené cíle z kapitálového dne, zpoždění zakázky Boxer Arminius do 2027) nemají vliv. Autoři Börse Express i wallstreet-online páteční růst nepovažují za obrat: akcie je letos zhruba −50 %, oblast 800 € je sporná, chartista v Börse Express vidí nákupní signál až nad 900 €.",
       "drivers": [
+        "SIPRI Top 100 (7. 12.): Rheinmetall z 20. na 16. místo, zbrojní tržby 2025 +28 % (dpa přes ad-hoc-news); tržby 2025 podle SIPRI výhradně ze zbrojní výroby",
+        "SIPRI: celé Top 100 rekordních 766 mld. USD (+7,7 %), všech 27 evropských firem rostlo, dohromady +13 % na 182 mld. USD",
         "4. 12.: +4,5 % na ~800 € (802,80 € Börse Express; 798,60 € wallstreet-online), nejlepší v DAXu; týdenní rozpětí 755,80–809,60 €",
         "Rámcová zakázka Bundeswehru na 30mm cvičnou munici: šestimístný počet kusů, vyšší desítky milionů €, dodávky 2026–2028 (Börse Express, 5. 12.)",
         "Podpora sektoru: M. Rubio – Rusko nemá vážný zájem o mírové úsilí (Börse Express, 5. 12.)",
         "Letos ~−50 %; Renk ~−30 %, Hensoldt ~+28 % (Börse Express, 5. 12.)",
         "Technicky: nákupní signál až nad 900 € (chartista cit. Börse Express); 800 € je sporná zóna (wallstreet-online, 5. 12.)",
         "Muniční závod na Ukrajině: zrušení projektu zatím nepotvrzeno (wallstreet-online, 5. 12.; dpa‑AFX 3. 12.)",
-        "Kapitálový den (26. 11.): cíl obratu 2030 33–37 mld. €, marže ze ~18,5 % střednědobě na 20 %",
         "Výroční zpráva 2026: 11. 3. 2027 (wallstreet-online)"
       ],
       "outlook": [
@@ -521,6 +536,18 @@
       ],
       "headlines": [
         {
+          "title": "Global arms industry revenues reach record high, as 85 of the Top 100 arms companies report growth",
+          "url": "https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth",
+          "source": "SIPRI",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Rüstungsumsätze erreichen 766 Milliarden Dollar – Rheinmetall steigt",
+          "url": "https://ad-hoc-news.de/ausland/ruestungsumsaetze-erreichen-766-milliarden-dollar-rheinmetall-steigt/70651255",
+          "source": "dpa přes ad-hoc-news",
+          "date": "2026-12-07"
+        },
+        {
           "title": "Rheinmetall-Aktie: Die Börse zockt!",
           "url": "https://www.boerse-express.com/news/articles/rheinmetall-aktie-die-boerse-zockt-969484",
           "source": "Börse Express",
@@ -555,18 +582,6 @@
           "url": "https://ms-aktuell.de/welt/rheinmetall-aktie-bundeswehrauftrag-04-12-2026/",
           "source": "ms-aktuell (jen titulek)",
           "date": "2026-12-04"
-        },
-        {
-          "title": "Ukraine stellt Granaten selbst her - Rheinmetall-Fabrikprojekt wackelt",
-          "url": "https://de.investing.com/news/world-news/ukraine-stellt-granaten-selbst-her--rheinmetallfabrikprojekt-wackelt-3797184",
-          "source": "dpa-AFX / Investing.com",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Rheinmetall Aktie: Worauf wartet der Markt?",
-          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70293248-rheinmetall-aktie-worauf-wartet-der-markt-424.htm",
-          "source": "4investors / finanznachrichten.de",
-          "date": "2026-12-03"
         }
       ]
     }
