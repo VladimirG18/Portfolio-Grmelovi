@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T04:10:23+00:00",
+  "updatedAt": "2026-12-07T17:07:41+00:00",
   "entries": {
     "BY6.DE": {
       "name": "BYD Company Limited",
@@ -325,7 +325,7 @@
       "name": "Thales SA",
       "symbol": "HO.PA",
       "mode": "auto",
-      "asOf": "2026-12-06",
+      "asOf": "2026-12-07",
       "summary": "Thales v pátek 4. 12. 2026 po čtvrtečním skoku (+4,91 % na 258,70 €) jen mírně přidal a uzavřel kolem 260,3 € (+0,6 %); za týden zhruba +8,8 % (Zonebourse, Boursorama). Nová firemní zpráva v pátek nepřišla, ve stejný den se vyplácela záloha na dividendu 1,05 €. Technická analýza TEC (Boursorama, 4. 12.) vidí trend dál vzhůru, ale po prudkém růstu upozorňuje na překoupenost a možnou krátkou korekci; nejbližší odpor 266 €, letošní maximum ~274 €. BofA 1. 12. zvýšila cíl na 320 €.",
       "drivers": [
         "4. 12.: ~260,3 € (+0,6 %), za týden ~+8,8 % (Zonebourse; Boursorama 260,55 €)",
