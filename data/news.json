@@ -1,30 +1,37 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T04:12:02+00:00",
+  "updatedAt": "2026-12-12T04:12:38+00:00",
   "entries": {
     "BY6.DE": {
       "name": "BYD Company Limited",
       "symbol": "BY6.DE",
       "mode": "claude",
-      "asOf": "2026-12-11",
-      "summary": "BYD se ve čtvrtek 10. 12. 2026 po pětiletém minimu (6,30 € dne 9. 12.) mírně odrazil: v Německu večer 6,39 € (+1,44 %, rozpětí 6,34–6,49 €, Börse Express), na Tradegate 6,42 €. Od začátku roku je akcie −43,9 % a drží se asi 27 % pod 100denním a přes 33 % pod 200denním průměrem (Börse Express). Firma oznámila, že asistenční systém God's Eye má už přes 4 mil. vozů (IT-Times). Autor Börse Express soudí, že trh teď řídí spíš nálada než ocenění.",
+      "asOf": "2026-12-12",
+      "summary": "BYD se v pátek 11. 12. 2026 dál odrážel od pětiletého minima (6,30 € 9. 12.): večer 6,66–6,69 € (+4,4 až +5,2 %), za týden ~+2,8 % (Börse Express). Podle Börse Express pomohl čtvrteční plošný růst čínských automobilek a výrobců elektroaut; během dne akcii zvedla i dohoda s norským provozovatelem nabíjení Kople o zavádění rychlonabíjení BYD FLASH (Tradegate ~+2,5 %). Daiwa snížila cílovou cenu na 90 HKD, nákupní doporučení ponechala. Za měsíc je akcie stále ~−16 %, za rok ~−38 %.",
       "drivers": [
-        "10. 12.: Německo 6,39 € (+1,44 %), rozpětí 6,34–6,49 €; Tradegate 21:59 6,42 € (Börse Express; FinanzNachrichten)",
-        "Od začátku roku −43,9 %, 4 týdny ~−21 %; 52týdenní rozpětí 6,30–12,20 € (Börse Express)",
-        "10. 12.: systém God's Eye ve více než 4 mil. vozů (IT-Times přes FinanzNachrichten)",
-        "Zprávy o expanzi do zahraničí (Brazílie – baterie, v lednu; Maďarsko příští rok) akcii zatím nepomohly (Börse Express)",
-        "9. 12.: Hongkong 53,45 HKD (−2,8 %), nejníž od května 2021; tržně ~−2/3 od vrcholu 160 HKD (FinanzNachrichten)",
-        "9. 12.: Německo ~6,30 € (−1,91 %), 25,7 % pod 100denním a 32,4 % pod 200denním průměrem (Börse Express)",
-        "Uváděné příčiny: slabá domácí poptávka, tlak na marže, napětí Čína–EU v autosektoru (FinanzNachrichten, 9. 12.)",
-        "Čtvrtletní čistý zisk +28 % meziročně – pokles podle autora odráží změnu očekávání, ne aktuální výsledky (FinanzNachrichten)"
+        "11. 12.: večer 6,66–6,69 € (+4,4 až +5,2 %), předchozí závěr 6,39 €; týden +2,8 %, měsíc −15,7 %, rok −37,7 % (Börse Express)",
+        "Impuls: čtvrteční plošný růst čínských automobilek a výrobců elektroaut (Börse Express)",
+        "Norsko: dohoda s Kople o rychlonabíjení BYD FLASH, první stanice v Innlandsporten za pár týdnů; Tradegate ~+2,5 % (Börse Express)",
+        "BYD Energy Storage nasadil v přístavu Čching-tao autonomní vozidlo na sodíkové baterie (Börse Express)",
+        "Brazílie: podle Reuters možný podpis memoranda k továrně na baterie v Minas Gerais v lednu – BYD nepotvrdil (Börse Express)",
+        "Listopad ~500 tis. prodaných vozů, +4,2 % r/r (Börse Express)",
+        "10. 12.: systém God's Eye už ve více než 4 mil. vozů (IT-Times)",
+        "9. 12.: pětileté minimum 6,30 €; Hongkong 53,45 HKD (FinanzNachrichten, Börse Express)"
       ],
       "outlook": [
         {
+          "source": "Daiwa Securities (cituje Börse Express)",
+          "view": "nákup ponechán, cíl snížen ze 100 HKD; odhady čistého zisku 2026–2028 sníženy o 5–12 %",
+          "target": "90 HKD",
+          "date": "2026-12-12",
+          "url": "https://www.boerse-express.com/news/articles/byd-aktie-elektrowerte-rally-laesst-kurs-steigen-971071"
+        },
+        {
           "source": "Průměr 26 analytiků (Börse Express)",
-          "view": "průměrný cíl ~96 % nad kurzem; 12× kupovat, 1× držet, 1× prodat (ze 14 hodnocení)",
+          "view": "14 hodnocení: 12× koupit, 1× držet, 1× prodat",
           "target": "12,41 €",
-          "date": "2026-12-10",
-          "url": "https://www.boerse-express.com/news/articles/byd-aktie-wie-tief-kann-es-gehen-970567"
+          "date": "2026-12-12",
+          "url": "https://www.boerse-express.com/news/articles/byd-aktie-elektrowerte-rally-laesst-kurs-steigen-971071"
         },
         {
           "source": "BOC International (cituje Börse Express)",
@@ -32,41 +39,6 @@
           "target": "40 HKD (dříve 50 HKD)",
           "date": "2026-12-09",
           "url": "https://www.boerse-express.com/news/articles/byd-aktie-schnell-meldung-970362"
-        },
-        {
-          "source": "Průměr 26 analytiků (Börse Express)",
-          "view": "12 hodnocení: 10× koupit, 1× držet, 1× prodat",
-          "target": "12,41 €",
-          "date": "2026-12-09",
-          "url": "https://www.boerse-express.com/news/articles/byd-aktie-schnell-meldung-970362"
-        },
-        {
-          "source": "Průměr 26 analytiků (Börse Express)",
-          "view": "10× koupit, 1× držet, 1× prodat",
-          "target": "12,41 €",
-          "date": "2026-12-08",
-          "url": "https://www.boerse-express.com/news/articles/byd-aktie-ein-schier-unheimliches-potenzial1-969692"
-        },
-        {
-          "source": "Průměr 26 analytiků (Börse Express)",
-          "view": "11× koupit, 1× držet, 1× prodat",
-          "target": "12,49 €",
-          "date": "2026-12-07",
-          "url": "https://www.boerse-express.com/news/articles/byd-aktie-das-ist-ein-signal-969790"
-        },
-        {
-          "source": "Konsenzus Börse Express",
-          "view": "13 hodnocení: 11× Kaufen, 1× Halten, 1× Verkaufen",
-          "target": "průměr 12,49 €",
-          "date": "2026-12-05",
-          "url": "https://www.boerse-express.com/news/articles/byd-aktie-das-glaubt-keiner-mehr-969225"
-        },
-        {
-          "source": "Konsenzus Börse Express",
-          "view": "průměr 26 analytiků; ve výpisu 9× Kaufen, 0× Halten, 1× Verkaufen (10 hodnocení)",
-          "target": "12,44 €",
-          "date": "2026-12-03",
-          "url": "https://www.boerse-express.com/news/articles/byd-aktie-sackte-bei-chinas-autobauern-am-tiefsten-ab-968908"
         },
         {
           "source": "Daiwa (cituje ad-hoc-news)",
@@ -95,6 +67,18 @@
         "Slabé tuzemské prodeje a cenová válka v Číně (CPCA, Börse Express)"
       ],
       "headlines": [
+        {
+          "title": "BYD Aktie: Elektrowerte-Rally lässt Kurs steigen",
+          "url": "https://www.boerse-express.com/news/articles/byd-aktie-elektrowerte-rally-laesst-kurs-steigen-971071",
+          "source": "Börse Express",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "BYD Aktie: Ladedeal in Norwegen ist eingetütet",
+          "url": "https://www.boerse-express.com/news/articles/byd-aktie-ladedeal-in-norwegen-ist-eingetuetet-970945",
+          "source": "Börse Express",
+          "date": "2026-12-11"
+        },
         {
           "title": "BYD-Aktie: Wie tief kann es gehen!",
           "url": "https://www.boerse-express.com/news/articles/byd-aktie-wie-tief-kann-es-gehen-970567",
@@ -130,18 +114,6 @@
           "url": "https://www.kitco.com/news/off-the-wire/2026-12-08/byd-sign-protocol-brazil-battery-plant-minas-gerais-incoming-secretary",
           "source": "Reuters (přes Kitco)",
           "date": "2026-12-08"
-        },
-        {
-          "title": "Gentari, BYD launch Malaysia's largest-capacity EV charging hub at Petronas KLIA2",
-          "url": "https://technode.global/2026/12/08/gentari-byd-launch-malaysias-largest-capacity-ev-charging-hub-at-petronas-klia2/",
-          "source": "TNGlobal",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "BYD-Aktie: Ein schier unheimliches Potenzial",
-          "url": "https://www.boerse-express.com/news/articles/byd-aktie-ein-schier-unheimliches-potenzial1-969692",
-          "source": "Börse Express",
-          "date": "2026-12-06"
         }
       ]
     },
@@ -149,17 +121,17 @@
       "name": "Bitcoin",
       "symbol": "bitcoin",
       "mode": "claude",
-      "asOf": "2026-12-11",
-      "summary": "Bitcoin ve čtvrtek 10. 12. 2026 klesl pod 48 000 USD: kolem 18:20 SEČ ~47 600 USD, zhruba −6 % za den, a tržní kapitalizace spadla pod 1 bil. USD (Bitcoin.com News). Inflace CPI za listopad vyšla podle očekávání – 3,7 % meziročně, jádrová 2,9 %, měsíčně −0,1 % díky levnějším energiím; bitcoin po zveřejnění krátce vyskočil na 48 823 USD a pak zisk smazal (TipRanks). Trh dál tíží středeční zvýšení sazeb Fedu a výhled dalších dvou až tří zvýšení v roce 2027 (CoinDesk).",
+      "asOf": "2026-12-12",
+      "summary": "Bitcoin v pátek 11. 12. 2026 klesal dál: ráno ~46 600–46 700 USD (Fortune 8:00 ET 46 685 USD, −3,2 % za den; Coinbase −3,1 %), minimum ~46 160 USD. Podle The Company Chronicle se do krypta přelil výprodej akcií spojených s umělou inteligencí – Nasdaq ve čtvrtek −3 %, v Asii propad SK Hynix a Samsungu – a dál tíží středeční zvýšení sazeb Fedu. Spotová bitcoinová ETF ve čtvrtek ztratila 41 mil. USD po třech dnech přílivů. Index strachu a chamtivosti je na 5 ze 100 (extrémní strach; Cryptoticker). Za měsíc je BTC ~−36 % (Fortune).",
       "drivers": [
-        "10. 12.: BTC ~47 600 USD (−6 % za den), minimum seance ~47 000 USD; kapitalizace < 1 bil. USD (Bitcoin.com News)",
-        "CPI listopad: 3,7 % r/r, jádrová 2,9 % r/r, −0,1 % m/m – v souladu s odhady (Bitcoin.com News; CoinDesk/FactSet)",
-        "Po CPI krátce 48 823 USD, pak −1,7 % na 48 010 USD; za 3 měsíce −34 % (TipRanks)",
-        "Likvidace: BTC ~217 mil. USD long a ~87 mil. USD short; celý trh ~528 mil. USD (Bitcoin.com News)",
-        "Glassnode: 431. den medvědího trhu, BTC ~61 % pod historickým maximem (cituje Bitcoin.com News)",
-        "9. 12.: Fed +0,25 b. na 4,00–4,25 %, hlasování 12–0; medián projekce pro konec 2027 4,6 % (The Block; Bitcoinworld/Bitcoin Magazine)",
-        "9. 12.: BTC ráno nad 50 000 USD, po Fedu ~−3 % na 49 400 USD (The Block); večer ~48 870 USD (CryptoSlate)",
-        "Opce do pátečního expirace naznačují užší pásmo 44 000–50 500 USD (Bitfinex, cituje The Block)"
+        "11. 12.: 46 685 USD v 8:00 ET (−3,21 % za den, −36 % za měsíc, −50 % za rok) (Fortune)",
+        "11. 12.: Coinbase 46 635 USD, −3,1 % za 24 h, minimum 46 160 USD (The Company Chronicle)",
+        "Příčina: výprodej AI akcií – Nasdaq 10. 12. −3 %, SK Hynix −8,1 %, Samsung −5,9 % (The Company Chronicle)",
+        "Spotová BTC ETF 10. 12.: odliv 41 mil. USD po třech dnech přílivů (>809 mil. USD) (The Company Chronicle)",
+        "Fear & Greed index 5/100; ~8 % pod úrovní v době rozhodnutí Fedu (50 894 USD) (Cryptoticker)",
+        "9. 12.: Fed +0,25 b. na 4,00–4,25 %, výhled dalších zvýšení v 2027 (The Block)",
+        "10. 12.: CPI listopad 3,7 % r/r podle očekávání; BTC pod 48 000 USD (Bitcoin.com News)",
+        "Ledger potvrdil chybu ve starších verzích bitcoinové aplikace u adres Taproot (The Company Chronicle)"
       ],
       "outlook": [
         {
@@ -234,17 +206,35 @@
         }
       ],
       "risks": [
+        "Další riziková událost: rozhodnutí ECB 17. 12. (Cryptoticker)",
+        "Krátkodobě kopíruje náladu u technologických/AI akcií (The Company Chronicle; Bitcoin Inspired)",
         "Vyšší než čekaná inflace CPI (10. 12.) může prolomit support 48 000 USD (Bitget / 21Shares, cituje The Block)",
         "Fed signalizuje další zvyšování v roce 2027 (The Block)",
         "Fed 9. 12.: očekávané zvýšení sazeb – kryptu ve vysokých sazbách historicky nesvědčí (Investing.com, 8. 12.)",
         "Odliv z ETF pokračuje (~1,8 mld. USD za týden do 4. 12.)",
         "Odhadem ~2 mil. BTC na starých adresách s odhaleným veřejným klíčem nejde v decentralizované síti vynuceně převést – převis na 2–3 roky (G. Kendrick, Standard Chartered, cit. CNBC, 6. 12.)",
         "Upgrade na post‑kvantové podpisy vyžaduje shodu sítě; minulý velký upgrade trval tři roky (CNBC, 5. 12.)",
-        "Širší trend zůstává medvědí (J. Krinsky, BTIG, cit. CNBC, 6. 12.)",
-        "Trh reaguje i na nepotvrzené zprávy ze sociálních sítí – vysoká volatilita (Yahoo Finance, 4. 12.; CNBC, 6. 12.)",
-        "Strategy: akcie za týden téměř −20 %, nerealizovaná ztráta na bitcoinu ~23 mld. USD (The Block, 6. 12.)"
+        "Širší trend zůstává medvědí (J. Krinsky, BTIG, cit. CNBC, 6. 12.)"
       ],
       "headlines": [
+        {
+          "title": "Current price of Bitcoin for December 11, 2026",
+          "url": "https://fortune.com/article/price-of-bitcoin-12-11-2026/",
+          "source": "Fortune",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Bitcoin at $46,635, Ether at $1,449 after AI stock rout: crypto prices today, December 11, 2026",
+          "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026",
+          "source": "The Company Chronicle",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Crypto market December 11, 2026: Bitcoin after the Fed hike",
+          "url": "https://cryptoticker.io/en/crypto-market-december-11-2026/",
+          "source": "Cryptoticker",
+          "date": "2026-12-11"
+        },
         {
           "title": "Bitcoin Price Falls Below $48K as Fed Rate Hike and 3.7% CPI Weigh on Markets",
           "url": "https://news.bitcoin.com/market-updates/bitcoin-price-falls-below-48k-fed-rate-hike-cpi-weigh-markets/",
@@ -274,24 +264,6 @@
           "url": "https://cryptoslate.com/the-fed-raised-25-bps-as-expected-what-now/",
           "source": "CryptoSlate",
           "date": "2026-12-09"
-        },
-        {
-          "title": "Fed Raises Rates to 4.00 as Bitcoin Slips Below $50,000",
-          "url": "https://bitcoinworld.co.in/fed-rate-hike-bitcoin-50000-dot-plot-2027/",
-          "source": "Bitcoinworld",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Markets see a 97% chance of a Fed hike, what about Bitcoin?",
-          "url": "https://crypto.news/bitcoin-fed-rate-hike-preview/",
-          "source": "crypto.news",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Fed meeting begins: Bitcoin price slips before rate call",
-          "url": "https://cryptoticker.io/en/fed-meeting-begins-bitcoin-price-slips-to-47000/",
-          "source": "Cryptoticker",
-          "date": "2026-12-08"
         }
       ]
     },
@@ -299,32 +271,30 @@
       "name": "Thales SA",
       "symbol": "HO.PA",
       "mode": "claude",
-      "asOf": "2026-12-11",
-      "summary": "Thales ve čtvrtek 10. 12. 2026 dál rostl: odpoledne kolem 271–273 € (Euronext 15:03 271,40 €, +1,95 %; Idéal Investisseur 15:57 272,70 €, +2,44 %) a vedl CAC 40, který mírně ztrácel. Za měsíc je akcie zhruba +19 %. Idéal Investisseur uvádí, že ten den nepřišla žádná nová zpráva – růst táhnou dřívější události (jednání o převzetí výrobce laserů Lumibird z 27. 11., dodávka centra pro boj s minami francouzskému námořnictvu 3. 12.). RSI 81 podle stejného zdroje signalizuje překoupenost. Závěrečnou cenu za 10. 12. jsem neověřil.",
+      "asOf": "2026-12-12",
+      "summary": "Thales v pátek 11. 12. 2026 dál mírně rostl a uzavřel na 273,50 € (+0,55 %, Euronext, rozpětí 268,50–273,90 €, objem ~320 tis. kusů; Boursorama). Je to těsně pod ročním maximem 274,20 €. Novou firemní zprávu z pátku jsem nenašel – pokračuje růst posledních týdnů (měsíc ~+19 %), který Idéal Investisseur už 10. 12. připisoval dřívějším impulzům (Lumibird, zakázky pro námořnictvo) a označil RSI 81 za překoupenost. Konsenzus FactSet má cíl 285,70 €, jen ~4,5 % nad cenou.",
       "drivers": [
-        "10. 12.: odpoledne 271,40 € (+1,95 %, Euronext 15:03) až 272,70 € (+2,44 %, Idéal Investisseur 15:57); nejlepší titul CAC 40",
-        "Týden +10,6 %, měsíc ~+19 %; RSI 81 (překoupenost), 200denní průměr 238,45 € (Idéal Investisseur)",
-        "Bez nové zprávy v den růstu; zmiňované dřívější impulzy: Lumibird (27. 11.), protiminové centrum pro námořnictvo (3. 12.) (Idéal Investisseur)",
-        "Technické úrovně podle Idéal Investisseur: support 271,90 €, další hranice 280 €",
-        "9. 12.: závěr 266,20 € (+1,53 %), objem ~370 tis. kusů (MarketScreener přes vyhledávání; ABC Bourse)",
-        "9. 12.: ASI – Thales Alenia Space hlavním dodavatelem dvou družic na nízké oběžné dráze, hodnota neuvedena (ad-hoc-news)",
-        "3. 12.: nový kontrakt na provoz centrifugy High G pro RAF Cranwell (Thales, 6ix)",
-        "8. 12.: závěr 262,20 € (+0,77 %), rozpětí 257,05–263,70 € (Euronext)"
+        "11. 12.: závěr 273,50 € (+0,55 %), otevření 269,30 €, max 273,90 €, předchozí závěr 272,00 € (Boursorama / Euronext)",
+        "10. 12.: +2,4 % kolem 272,70 €, nejlepší v CAC 40, bez nové zprávy; RSI 81 (Idéal Investisseur)",
+        "Týden ~+10 %, měsíc ~+19 % (Idéal Investisseur, 10. 12.)",
+        "8. 12.: CEO Patrice Caine – konsolidaci evropských obranných firem si těžko představit, národní kontrola je „extrémně silná“ (Reuters přes Boursorama)",
+        "9. 12.: ASI – Thales Alenia Space hlavním dodavatelem dvou družic (ad-hoc-news)",
+        "Technické úrovně podle Idéal Investisseur: support 271,90 €, další hranice 280 €"
       ],
       "outlook": [
+        {
+          "source": "Konsenzus FactSet (Boursorama)",
+          "view": "průměrné skóre 2,09 na škále 1 = koupit … 5 = prodat; ~4,5 % nad závěrem 11. 12.",
+          "target": "285,70 € (3 měsíce)",
+          "date": "2026-12-11",
+          "url": "https://www.boursorama.com/cours/1rPHO/"
+        },
         {
           "source": "JP Morgan (cituje Idéal Investisseur)",
           "view": "neutral, cíl zvýšen z 265 €",
           "target": "290 €",
           "date": "2026-12-07",
           "url": "https://www.ideal-investisseur.fr/en/stock-news/thales-shares-rise-above-eur260-30-and-gain-10-8-over-one-week/31135.html"
-        },
-        {
-          "source": "Konsenzus Boursorama",
-          "view": "medián doporučení „koupit“",
-          "target": "284 € (3 měsíce)",
-          "date": "2026-12-07",
-          "url": "https://www.boursorama.com/cours/consensus/1rPHO/"
         },
         {
           "source": "TEC (technická analýza, šíří Boursorama)",
@@ -339,20 +309,6 @@
           "target": "320 € (dříve 315 €)",
           "date": "2026-12-01",
           "url": "https://www.ideal-investisseur.fr/en/stock-news/thales-tops-the-cac-40-as-rsi-climbs-to-73-in-overbought-territory/30886.html"
-        },
-        {
-          "source": "Portzamparc (Jérémy Sallée, cituje Boursorama/Reuters)",
-          "view": "„Průmyslová logika je silná“ – Thales získá přístup ke kritickým laserovým komponentám; hodnocení ani cíl článek neuvádí",
-          "target": "",
-          "date": "2026-11-27",
-          "url": "https://www.boursorama.com/bourse/actualites/thales-veut-prendre-une-participation-majoritaire-dans-lumibird-8cc05f6bef384ff9aa2bd871b72d5f4f"
-        },
-        {
-          "source": "All Invest Securities (cituje XTB)",
-          "view": "Obrana a vesmír by mohly ve střednědobém horizontu tvořit přes 60 % aktivity Lumibird",
-          "target": "",
-          "date": "2026-11-27",
-          "url": "https://www.xtb.com/fr/analyses-marches/action-thales-lumibird-offre-27-11-2026"
         }
       ],
       "risks": [
@@ -363,6 +319,18 @@
         "Dopad konfliktu na Blízkém východě na servis avioniky (výsledky 9M)"
       ],
       "headlines": [
+        {
+          "title": "Thales – cotation Euronext Paris (Boursorama)",
+          "url": "https://www.boursorama.com/cours/1rPHO/",
+          "source": "Boursorama",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Thales: Difficile de concevoir une consolidation entre groupes de défense en Europe selon son PDG",
+          "url": "https://www.boursorama.com/bourse/actualites/thales-difficile-de-concevoir-une-consolidation-entre-groupes-de-defense-en-europe-selon-son-pdg-b1c188094b727ef443154c8bea40510f",
+          "source": "Reuters (přes Boursorama)",
+          "date": "2026-12-08"
+        },
         {
           "title": "Thales Shares Clear €266.20 and Post the Best Performance on the CAC 40",
           "url": "https://www.ideal-investisseur.fr/en/stock-news/thales-shares-clear-eur266-20-and-post-the-best-performance-on-the-cac-40/31455.html",
@@ -388,12 +356,6 @@
           "date": "2026-12-08"
         },
         {
-          "title": "Thales – cotation Euronext Paris",
-          "url": "https://live.euronext.com/fr/product/equities/FR0000121329-XPAR",
-          "source": "Euronext",
-          "date": "2026-12-08"
-        },
-        {
           "title": "Thales shares rise above €260.30 and gain 10.8% over one week",
           "url": "https://www.ideal-investisseur.fr/en/stock-news/thales-shares-rise-above-eur260-30-and-gain-10-8-over-one-week/31135.html",
           "source": "Idéal Investisseur",
@@ -404,12 +366,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/space-data-centres-altering-investment-081747527.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "date": "2026-12-04"
-        },
-        {
-          "title": "EU project to link battlefield sensors advances after 8-nation live test - Defense News",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTXVZRjVCZVpwSy1aX1FNMDlsckJFN3Nnc1ZxbVVFQ3cwbmx0OXhQUmgyODZBT240UWlULWhOVTJyXzFNYlgtc0xUQmhORWpIRkpnVzRJdzBEaUhlQ1UwQ2FIUFJ4SlNsMTl0NUdoaUNkWEZyYU1HOUNlODlaV2ZSdGhVYWQtcUZvYW1JVTd1Y0tpYzl4a05iM01jQkxSU2lpRUNxazFLWE9OanZYYVZrWGw1WWpLNVhLVFVqQ0Z5YU9LT2pS?oc=5",
-          "source": "Defense News",
-          "date": "2026-12-03"
         }
       ]
     },
@@ -417,17 +373,17 @@
       "name": "Rheinmetall AG",
       "symbol": "RHM.DE",
       "mode": "claude",
-      "asOf": "2026-12-11",
-      "summary": "Rheinmetall ve čtvrtek 10. 12. 2026 přidal 3,1 % na 814,00 € (XETRA závěr) a byl nejsilnějším titulem DAXu, který přitom ztratil 1,45 % (aktiencheck). Za dva dny je to asi +5,6 %. Jako možný impuls se uvádí Putinovo oznámení o vojenském posílení Kaliningradu; aktiencheck ale upozorňuje, že výroky byly známé už dopoledne, kdy se akcie skoro nehýbala – jasný spouštěč odpoledního růstu tedy potvrzený není. Akcie je od začátku roku stále zhruba na polovině (boerse.de).",
+      "asOf": "2026-12-12",
+      "summary": "Rheinmetall v pátek 11. 12. 2026 po čtvrtečním růstu (+3,1 % na 814,00 €, XETRA) mírně ztrácel: před otevřením 804,40 € (−1,18 %, ad-hoc-news), v poledne 809,80 € (Lang & Schwarz) a odpoledne podle titulku finanzen.ch 803,30 € (−1,3 %, XETRA). Firma oznámila mezinárodní zakázku na 155mm dělostřeleckou munici v řádu nízkých stovek milionů eur – zakázka už je zaúčtovaná ve Q3, takže výhled nemění (ad-hoc-news). Závěrečnou cenu za pátek jsem neověřil.",
       "drivers": [
-        "10. 12.: XETRA závěr 814,00 € (+3,09 %), nejlepší v DAXu; DAX −1,45 % na 25 598 b. (aktiencheck)",
-        "10. 12.: kolem 12:45 jen ~793,50 €, odpoledne nad 800 €; finanzen.ch odpoledne hlásil až 824,10 € (+4,4 %)",
-        "Uváděný kontext: Putin ohlásil vojenské posílení Kaliningradu, bez konkrétních zbraní; posilovaly i Hensoldt a Renk (aktiencheck)",
-        "Prognóza tržeb 2026 snížená na ~13,2 mld. € kvůli pomalejší přeměně zakázek na tržby (aktiencheck)",
-        "Další termín: rozhodnutí ECB o sazbách 17. 12. (aktiencheck)",
-        "9. 12.: XETRA závěr ~789,60 € (+2,4 %); Lang & Schwarz 17:04 789,15 € (aktiencheck; ad-hoc-news)",
-        "9. 12.: zakázka – vojenský tábor v Litvě pro 2 000 vojáků, 250 mil. €, provoz od pol. srpna 2027, pak servis ~40 mil. €/rok (ad-hoc-news)",
-        "Arminius: projednání v Bundestagu 9. 12. odpadlo, schválení čekáno v Q1 2027 (aktiencheck)"
+        "11. 12.: zakázka od nejmenovaného mezinárodního zákazníka – nízký pětimístný počet 155mm granátů, nízké stovky mil. €; výroba běží, dokončení 2027; zaúčtováno ve Q3, výhled beze změny (ad-hoc-news)",
+        "11. 12.: předobchod 804,40 € (−1,18 %), poledne 809,80 € (L&S); odpoledne 803,30 € (−1,3 %, XETRA, titulek finanzen.ch); denní minimum ~796,80 €",
+        "10. 12.: XETRA závěr 814,00 € (+3,09 %), nejlepší v DAXu; DAX −1,45 % (aktiencheck)",
+        "10. 12.: jako kontext uváděno Putinovo oznámení o posílení Kaliningradu – spouštěč odpoledního růstu ale nepotvrzený (aktiencheck)",
+        "9. 12.: zakázka na vojenský tábor v Litvě, 250 mil. € (ad-hoc-news)",
+        "Arminius: schválení v Bundestagu čekáno v Q1 2027 (aktiencheck, 9. 12.)",
+        "Prognóza tržeb 2026 snížená na ~13,2 mld. € (aktiencheck)",
+        "Další termín: rozhodnutí ECB o sazbách 17. 12. (aktiencheck)"
       ],
       "outlook": [
         {
@@ -513,6 +469,24 @@
       ],
       "headlines": [
         {
+          "title": "Rheinmetall-Aktie erhält internationalen Munitionsauftrag im Millionenbereich",
+          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/rheinmetall-aktie-erhaelt-internationalen-munitionsauftrag-im-millionenbereich/70665378",
+          "source": "ad-hoc-news",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Rheinmetall Aktie News: Rheinmetall am Freitagnachmittag mit Kurseinbussen",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/rheinmetall-aktie-kursbewegung-11-12-2026-1035061928",
+          "source": "finanzen.ch",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Rheinmetall-Aktie vorbörslich 804,40 Euro: 1,18 Prozent tiefer",
+          "url": "https://www.ad-hoc-news.de/boerse/news/vorboerse/rheinmetall-aktie-vorboerslich-804-40-euro-1-18-prozent-tiefer/70664845",
+          "source": "ad-hoc-news",
+          "date": "2026-12-11"
+        },
+        {
           "title": "Rheinmetall Aktie knackt die 800 Euro: Ein starker Nachmittag nach Putins Kaliningrad-Ansage",
           "url": "https://aktiencheck.de/artikel/rheinmetall-aktie-dax-gewinner-des-tages-2026-12-10",
           "source": "aktiencheck",
@@ -541,24 +515,6 @@
           "url": "https://aktiencheck.de/artikel/rheinmetall-aktie-arminius-rutscht-ins-jahr-2027-was-traegt-die-aktie-bis-dahin",
           "source": "aktiencheck",
           "date": "2026-12-09"
-        },
-        {
-          "title": "Rheinmetall Aktie: JPMorgan bleibt vorsichtig",
-          "url": "https://aktiencheck.de/artikel/rheinmetall-aktie-eurostoxx50-verlierer-des-tages-2026-12-08",
-          "source": "aktiencheck",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Rheinmetall am Mittag mit negativen Vorzeichen",
-          "url": "https://www.finanzen.ch/nachrichten/aktien/rheinmetall-aktie-kursbewegung-08-12-2026-1035060931",
-          "source": "finanzen.ch",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Großer Rüstungsdeal: Bundeswehr beschert Rheinmetall einen Rekordauftrag",
-          "url": "https://www.wallstreet-online.de/nachricht/21802658-grosser-ruestungsdeal-bundeswehr-beschert-rheinmetall-rekordauftrag",
-          "source": "wallstreet-online",
-          "date": "2026-12-07"
         }
       ]
     }
