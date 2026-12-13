@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T04:12:21+00:00",
+  "updatedAt": "2026-12-13T19:59:20+00:00",
   "entries": {
     "BY6.DE": {
       "name": "BYD Company Limited",
@@ -269,8 +269,8 @@
     "HO.PA": {
       "name": "Thales SA",
       "symbol": "HO.PA",
-      "mode": "claude",
-      "asOf": "2026-12-12",
+      "mode": "auto",
+      "asOf": "2026-12-13",
       "summary": "Thales v pátek 11. 12. 2026 dál mírně rostl a uzavřel na 273,50 € (+0,55 %, Euronext, rozpětí 268,50–273,90 €, objem ~320 tis. kusů; Boursorama). Je to těsně pod ročním maximem 274,20 €. Novou firemní zprávu z pátku jsem nenašel – pokračuje růst posledních týdnů (měsíc ~+19 %), který Idéal Investisseur už 10. 12. připisoval dřívějším impulzům (Lumibird, zakázky pro námořnictvo) a označil RSI 81 za překoupenost. Konsenzus FactSet má cíl 285,70 €, jen ~4,5 % nad cenou.",
       "drivers": [
         "11. 12.: závěr 273,50 € (+0,55 %), otevření 269,30 €, max 273,90 €, předchozí závěr 272,00 € (Boursorama / Euronext)",
@@ -319,52 +319,52 @@
       ],
       "headlines": [
         {
-          "title": "Thales – cotation Euronext Paris (Boursorama)",
-          "url": "https://www.boursorama.com/cours/1rPHO/",
-          "source": "Boursorama",
+          "title": "Thales S.A. (HO.PA) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4NkhFRGIyYTB2bnFNbFY4T19kUkNfX2hzN1JHbHBhcEwxU3RkU2lzcnJJZFotcnZIQi1oNVBsTFZhVVluV0dxcXZMNjZPYjY1TXhj?oc=5",
+          "source": "Yahoo Finance UK",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Military Autonomous Robot Market Forecast to Grow from $2.45 Billion (2026) to $4.51 Billion by 2030, Profiling General Dynamics, Northrop Grumman, BAE Systems, Thales & 21 Other Key Players",
+          "url": "https://finance.yahoo.com/technology/ai/articles/military-autonomous-robot-market-forecast-143300886.html?.tsrc=rss",
+          "source": "Yahoo Finance",
           "date": "2026-12-11"
         },
         {
-          "title": "Thales: Difficile de concevoir une consolidation entre groupes de défense en Europe selon son PDG",
-          "url": "https://www.boursorama.com/bourse/actualites/thales-difficile-de-concevoir-une-consolidation-entre-groupes-de-defense-en-europe-selon-son-pdg-b1c188094b727ef443154c8bea40510f",
-          "source": "Reuters (přes Boursorama)",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Thales Shares Clear €266.20 and Post the Best Performance on the CAC 40",
-          "url": "https://www.ideal-investisseur.fr/en/stock-news/thales-shares-clear-eur266-20-and-post-the-best-performance-on-the-cac-40/31455.html",
-          "source": "Idéal Investisseur",
+          "title": "Military Communication Management Systems Market Forecast to Grow from $7.2 Billion (2023) to $9.3 Billion by 2030, Profiling Lockheed Martin, Northrop Grumman, Thales, BAE Systems & 33 Other Key Players",
+          "url": "https://finance.yahoo.com/technology/articles/military-communication-management-systems-market-150500181.html?.tsrc=rss",
+          "source": "Yahoo Finance",
           "date": "2026-12-10"
         },
         {
-          "title": "Thales stock: Italian agency contract covers two satellites",
-          "url": "https://ad-hoc-news.de/boerse/news/corporate-news/thales-stock-italian-agency-contract-covers-two-satellites/70660640",
-          "source": "ad-hoc-news",
+          "title": "Thales : \"We need to combine long-term systems expertise with technological agility\" - www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWU5tS29RazdSWGRlZ1B1Q3AyRUlObzRwb3VvbUUyQlRjSWpfNS1oSGFqbW9uZ2NDQkFtMUR1Njh3RTd0NmFKODhxRjFSRi1vMlRCS3hkMUZKLVlxcGdWRmd6UzJ6TjNFZ1lzZ3d0dHloYVJlZWpWb2dyOVpycEZKY3Fxb29jWUFwc2d1QnVmSFB4WXkxeXRPQy0yTDZNcVNIQUJpeEpmMnkwX184WnZPOVJKd2dMM2EzcDJwN2R0TFJ0SFVnZGp3dERQdk5ndw?oc=5",
+          "source": "www.marketscreener.com",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Defense Tactical Radio Market Forecast to Grow from $14.3 Billion (2024) to $24.4 Billion by 2030, Profiling L3Harris, BAE Systems, Thales, Leonardo & 44 Other Key Players",
+          "url": "https://finance.yahoo.com/technology/articles/defense-tactical-radio-market-forecast-145800267.html?.tsrc=rss",
+          "source": "Yahoo Finance",
           "date": "2026-12-09"
         },
         {
-          "title": "Thales wins new High G contract to keep RAF fast jet aircrew ready to fly and fight",
-          "url": "https://6ix.com/news/thales-wins-new-high-g-contract-to-keep-raf-fast-jet-aircrew-ready-to-fly-and-fight",
-          "source": "Thales (přes 6ix)",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "CAC 40 à 8 310 points, Fed, dot plot... Le journal de la Bourse du mardi 8 décembre 2026",
-          "url": "https://www.moneyvox.fr/bourse/actualites/111620/cac-40-a-8-310-points-fed-dot-plot-le-journal-de-la-bourse-du-mardi-8-decembre-2026",
-          "source": "MoneyVox",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Thales shares rise above €260.30 and gain 10.8% over one week",
-          "url": "https://www.ideal-investisseur.fr/en/stock-news/thales-shares-rise-above-eur260-30-and-gain-10-8-over-one-week/31135.html",
-          "source": "Idéal Investisseur",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "Is Space Data Centres Altering The Investment Case For Thales Stock (ENXTPA:HO)?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/space-data-centres-altering-investment-081747527.html?.tsrc=rss",
+          "title": "Infrared Search and Track (IRST) Systems - Capture the US$3.7B Revenue Surge to 2032 as Lockheed Martin, Leonardo, Thales and Elbit Systems Race for Share",
+          "url": "https://finance.yahoo.com/technology/articles/infrared-search-track-irst-systems-145500634.html?.tsrc=rss",
           "source": "Yahoo Finance",
-          "date": "2026-12-04"
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Military Communications Market Forecast to Grow from $29.3 Billion (2025) to $47.7 Billion by 2032, Profiling BAE Systems, General Dynamics, L3Harris, Lockheed Martin, Thales & 12 Other Key Players",
+          "url": "https://finance.yahoo.com/technology/articles/military-communications-market-forecast-grow-145400881.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Remote Weapon Systems Market Forecast to Grow from $14.77 Billion (2026) to $20.4 Billion by 2030, Profiling BAE Systems, Leonardo, Thales, Rheinmetall & 19 Other Key Players",
+          "url": "https://finance.yahoo.com/technology/ai/articles/remote-weapon-systems-market-forecast-142500205.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "date": "2026-12-09"
         }
       ]
     },
