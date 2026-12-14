@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T19:59:20+00:00",
+  "updatedAt": "2026-12-14T04:11:54+00:00",
   "entries": {
     "BY6.DE": {
       "name": "BYD Company Limited",
@@ -120,19 +120,26 @@
       "name": "Bitcoin",
       "symbol": "bitcoin",
       "mode": "claude",
-      "asOf": "2026-12-13",
-      "summary": "Bitcoin se v sobotu 12. 12. 2026 odrazil k ~47 500–47 700 USD (+2,3 % za 24 h; CoinDesk, Cryptoticker) z pátečního minima ~45 000–45 600 USD. Podle CoinDesk růst táhly hlavně deriváty (nákupy perpetuals na Binance), zatímco spotový trh byl v čisté prodejní pozici a spotová BTC ETF měla v pátek odliv 197 mil. USD. Rozhoduje nedělní týdenní uzávěrka: pod ~46 400–46 500 USD by šlo o rekordní 10. ztrátový týden v řadě. Index strachu a chamtivosti je na 7/100 (extrémní strach). Tlak dál vytváří zvyšování sazeb Fedu, výprodej AI/technologických akcií a debata o bezpečnosti šifrování.",
+      "asOf": "2026-12-14",
+      "summary": "Bitcoin v neděli 13. 12. 2026 uzavřel týden na ~47 590–47 600 USD (+2,5 % proti otevření 46 409 USD; Cointelegraph přes Bloomingbit, QuantMirror) a ukončil tak sérii 9 ztrátových týdnů – rekordní 10. ztrátový týden (hranice ~46 490 USD podle CoinGlass) nenastal. Je to první kladný týden od začátku října; za předchozích 9 týdnů ztratil ~46 %. V pondělí ráno 14. 12. kolem 04:10 UTC je ~47 300 USD / ~43 900 EUR (−1,2 % za 24 h; CoinGecko). Podle Ryana McMillina (Merkle Tree Capital) prodejní tlak polevil jen dočasně; odraz tažený krytím shortů a deriváty nemusí vydržet bez návratu spotové poptávky a přítoků do ETF. Na pozadí dál zůstává zvýšení sazeb Fedu, slabost AI/technologických akcií a debata o bezpečnosti šifrování.",
       "drivers": [
-        "12. 12.: ~47 700 USD, +2,3 % za 24 h; CD20 +1,33 % (CoinDesk)",
-        "12. 12. 7:44 UTC: 47 550 USD (Coinbase), ~44 100 EUR; týdenní open 46 390 USD, páteční minimum 45 617 USD (Cryptoticker)",
-        "Růst táhly deriváty: Binance perpetuals čisté nákupy 176,5 mil. USD vs. spot čisté prodeje 40 mil. USD (CoinGlass, cit. CoinDesk)",
-        "Spotová BTC ETF 11. 12.: odliv 197,2 mil. USD, druhý den v řadě; listopad rekordní odliv 6,2 mld. USD (CoinDesk)",
-        "Série 9 ztrátových týdnů od 5. 10. (vyrovnaný rekord z 2022); 10. týden padne při uzávěrce pod 46 390 USD (Cryptoticker) / 46 492 USD (CoinDesk)",
-        "Fear & Greed 7/100 v sobotu, 5 ve čtvrtek a pátek (Cryptoticker)",
-        "Nasdaq 100 ~17 % pod říjnovým vrcholem; Fed 9. 12. +0,25 b. na 4,00–4,25 % (CoinDesk, The Block)",
-        "Další termíny: PPI 16. 12., ECB 17. 12. (Cryptoticker)"
+        "13. 12.: týdenní uzávěrka 47 587 USD (+2,54 %, open 46 409 USD) – konec série 9 ztrátových týdnů (Cointelegraph/CoinMarketCap přes Bloomingbit); QuantMirror uvádí 47 601 USD",
+        "Rekordní 10. ztrátový týden by nastal při uzávěrce pod ~46 492 USD (CoinGlass přes CoinDesk) – nenastal",
+        "Za předchozích 9 týdnů ~−46 %; v obdobné sérii 2022 cena po ukončení série dál klesala (Bloomingbit)",
+        "14. 12. ~04:10 UTC: ~47 300 USD / ~43 900 EUR, −1,2 % za 24 h (CoinGecko)",
+        "Růst v sobotu táhly deriváty: Binance perpetuals čisté nákupy 176,5 mil. USD vs. spot čisté prodeje 40 mil. USD (CoinGlass, cit. CoinDesk, 12. 12.)",
+        "Spotová BTC ETF: 11. 12. odliv 197,2 mil. USD; listopad rekordní odliv 6,2 mld. USD (CoinDesk, Bloomingbit); za týden podle Farside čistě +571 mil. USD (cit. Gotrade)",
+        "Fear & Greed 7/100 v sobotu (Cryptoticker); páka na Binance na čtyřletém minimu, Coinbase premium po 81 dnech záporu u nuly (Gotrade, 14. 12.)",
+        "Fed 9. 12. +0,25 b. na 4,00–4,25 % (CoinDesk, Bloomingbit); další termíny PPI 16. 12., ECB 17. 12. (Cryptoticker)"
       ],
       "outlook": [
+        {
+          "source": "Ryan McMillin, Merkle Tree Capital (cituje Bloomingbit/Cointelegraph)",
+          "view": "na dno je brzy; prodejní tlak jen dočasně polevil, riziko propadu jako v roce 2022 považuje za omezené; další vývoj podle něj závisí na spotové poptávce a přítocích do ETF, odraz z krytí shortů nemusí vydržet",
+          "target": "",
+          "date": "2026-12-13",
+          "url": "https://en.bloomingbit.io/feed/news/126503"
+        },
         {
           "source": "QCP Capital (cituje CoinDesk)",
           "view": "klíčové úrovně 45 000 a 50 000 USD; první odraz „kupuje čas“, ale neřeší zpřísňování Fedu ani bezpečnostní debatu; poptávka po putech 45 000 USD před expirací 25. 12.",
@@ -205,7 +212,7 @@
         }
       ],
       "risks": [
-        "Rekordní 10. ztrátový týden při nedělní uzávěrce pod ~46 400 USD (Cryptoticker, CoinDesk)",
+        "Konec ztrátové série nemusí znamenat dno – v roce 2022 po obdobné sérii cena během dvou týdnů klesla o dalších ~40 % (Bloomingbit, 13. 12.)",
         "Odraz stojí na derivátech, spotová poptávka a ETF toky zůstávají záporné (CoinDesk, 12. 12.)",
         "Další rizikové události: PPI 16. 12., ECB 17. 12. (Cryptoticker)",
         "Krátkodobě kopíruje náladu u technologických/AI akcií (The Company Chronicle; Bitcoin Inspired)",
@@ -216,6 +223,24 @@
         "Odhadem ~2 mil. BTC na starých adresách s odhaleným veřejným klíčem nejde v decentralizované síti vynuceně převést – převis na 2–3 roky (G. Kendrick, Standard Chartered, cit. CNBC, 6. 12.)"
       ],
       "headlines": [
+        {
+          "title": "Bitcoin Ends 9-Week Losing Streak, but Expert Says It's Too Early to Call a Bottom",
+          "url": "https://en.bloomingbit.io/feed/news/126503",
+          "source": "Bloomingbit (Cointelegraph)",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Bitcoin Crash Pauses as 9-Week Losing Streak Ends",
+          "url": "https://www.heygotrade.com/en/news/bitcoin-crash-nine-week-losing-streak-ends/",
+          "source": "Gotrade",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Bitcoin Closed a Nine-Week Slide at $47,601. The Only Matching Case Kept Falling",
+          "url": "https://quantmirror.org/news/bitcoin-closed-a-nine-week-slide-at-47-601-the-only-matching-case-kept-f-46de56cc",
+          "source": "QuantMirror",
+          "date": "2026-12-13"
+        },
         {
           "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
           "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
@@ -245,24 +270,6 @@
           "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026",
           "source": "The Company Chronicle",
           "date": "2026-12-11"
-        },
-        {
-          "title": "Crypto market December 11, 2026: Bitcoin after the Fed hike",
-          "url": "https://cryptoticker.io/en/crypto-market-december-11-2026/",
-          "source": "Cryptoticker",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "Bitcoin Price Falls Below $48K as Fed Rate Hike and 3.7% CPI Weigh on Markets",
-          "url": "https://news.bitcoin.com/market-updates/bitcoin-price-falls-below-48k-fed-rate-hike-cpi-weigh-markets/",
-          "source": "Bitcoin.com News",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "BTC news: Prices drop to $48K ahead of U.S. inflation report",
-          "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report",
-          "source": "CoinDesk",
-          "date": "2026-12-10"
         }
       ]
     },
