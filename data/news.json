@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T04:11:54+00:00",
+  "updatedAt": "2026-12-14T22:48:32+00:00",
   "entries": {
     "BY6.DE": {
       "name": "BYD Company Limited",
       "symbol": "BY6.DE",
-      "mode": "claude",
-      "asOf": "2026-12-13",
+      "mode": "auto",
+      "asOf": "2026-12-14",
       "summary": "BYD v pátek 11. 12. 2026 posílil o ~4,5 % (Tradegate 6,65 €, rozpětí 6,52–6,70 €; Finanztrends) a odrazil se od pětiletého minima 6,30 € z 9. 12. Podle Börse Express a Börse Global šlo hlavně o plošný růst čínských automobilek v Hongkongu; konkrétní firemní spouštěč nebyl. Na pozadí jsou zprávy o investicích v zahraničí (Maďarsko, Brazílie, jednání v Aragonii). Za měsíc je akcie stále ~−16 %, za rok ~−38 % (Börse Express); prodeje leden–listopad −1,44 % r/r.",
       "drivers": [
         "11. 12.: +4,5 %, Tradegate 6,65 € (6,52–6,70 €) – plošný růst automobilek v Hongkongu (Finanztrends, Börse Global)",
@@ -67,51 +67,51 @@
       ],
       "headlines": [
         {
-          "title": "BYD Aktie: Am Freitag ging es kräftig bergauf",
-          "url": "https://www.boerse-global.de/byd-aktie-am-freitag-ging-es-kraeftig-bergauf/850406",
-          "source": "Börse Global",
-          "date": "2026-12-12"
+          "title": "BYD’s Longtime California Bus Plant Threatened by China Car Ban - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWlZyekNIQmFoNzZkUVpUTXA0cVhXeWRmVUdXaWFGLVBCOTdLSnpfLWFaZ1V4MnJsUU96WXpHbVNqVXFBWW5iLTZyOUg3QzhMSnMzdmM3U2dQLVhHekhRQnBpYUo4NTRReHFFd19JSTJ0RUczU1FDZDRodHJOazcwYTEzMmNteF9LeE9pSWNaMWVmV0Yxa2JxOG9TUlR1amxjbmhGT3pGY2hJWVZBaTEtQmZJTnA?oc=5",
+          "source": "Bloomberg.com",
+          "date": "2026-12-14"
         },
         {
-          "title": "BYD Aktie: Der Konzern will in Ungarn mehr investieren",
-          "url": "https://www.finanztrends.de/news/byd-aktie-konzern-will-in-ungarn-mehr-investieren/",
-          "source": "Finanztrends",
-          "date": "2026-12-12"
+          "title": "Michael Burry Hails Tesla Rival BYD As World’s ‘Most Advantaged’ Carmaker — Sees ‘Tremendous Upside’ In His Top HK Bet - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkhkRDJHSklWaG1CRUpRNk5sa041Nml5OHNiWGVUUnE4SENUX1NCRFRjMWpzc0NQaTVRV0pRN2hydGtDeFN2T2dsNlZYT01kNmFnNTB3S2dRNXdReF9vNzBEMHBKWVczOG5FWVFCMHVvbVZRQ29vNG9oU1IzVF9xeVQwUGdFTXRPd2ozRC1XTWFVRXk5X01wTGp0ZXY?oc=5",
+          "source": "Yahoo Finance",
+          "date": "2026-12-14"
         },
         {
-          "title": "BYD Aktie: Elektrowerte-Rally lässt Kurs steigen",
-          "url": "https://www.boerse-express.com/news/articles/byd-aktie-elektrowerte-rally-laesst-kurs-steigen-971071",
-          "source": "Börse Express",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "BYD Aktie: Ladedeal in Norwegen ist eingetütet",
-          "url": "https://www.boerse-express.com/news/articles/byd-aktie-ladedeal-in-norwegen-ist-eingetuetet-970945",
-          "source": "Börse Express",
+          "title": "BYD to launch third-gen Qin Plus EV on December 16 - CnEVPost",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpbUlVdXpDaFlXMDAzUWVLTmRQaGMya29JYnNHbUN0WE5yUFlWV1dfRDJPMmFaWTNnMHR1QmdMRHFvSThvRHBLMnZzbmpaNDVoNjNNOUktZG0xMWlaeXZmcnl4dTVJdnAxQ2g2Ui14M0I0XzZHdTFINDNucUx5QQ?oc=5",
+          "source": "CnEVPost",
           "date": "2026-12-11"
         },
         {
-          "title": "BYD-Aktie: Wie tief kann es gehen!",
-          "url": "https://www.boerse-express.com/news/articles/byd-aktie-wie-tief-kann-es-gehen-970567",
-          "source": "Börse Express",
+          "title": "Short Sellers Recircle BYD as Profit Woes Show No End in Sight - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbFNNN29oaDNZTG9UbXE5eVU0VTJjY1pRejhOaVpaODhaT21hNjFVa2R4TXVXX3BQWXp5QzBmQ0twS3ZrVFJ5TS01eENJOGZianNOcS1xeG1fYzZMU1BrNzBEbF9rUm5XTFNxZGJLT0l4Z2NldFZZRkk1SF9mUVlPMVJYQmVpTGo3bHpIZWU3ZE9TQjlkSk1nRmFSX2xhLWg5MC1YcVMycXdyXy04eEhVcE9rRQ?oc=5",
+          "source": "Bloomberg",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "BYD deploys sodium-ion batteries on Qingdao Port AGV in commercialization push - CnEVPost",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUnk4UEx2SjF6WlNGUEUzY1ExX0NaRXhlV3ozOERadUMzbTgtaDJ0VlBoT0NzUUtUeTJYSlJiZXZYTFNrcVloa1c5VlhDV3BocWFrN3RCM0FjdTBMOW1tZ2pYWlJyS0NRSnc2V3hPYVFlejYtSHN1UGp2TVU0TlVSYlVDcHJoUS14VGc?oc=5",
+          "source": "CnEVPost",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Beyond Discovery Limited (BYD.AX) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByT08xbzBCRDNwTGZMRlF6UHJSdXBIaE5CUFBqZzQybkpWWTJYdHJHQ1luUmh2aDJsOXQ3ZDBNVTc3SUNIem1ycEVSYUYwWE4ySW9wNw?oc=5",
+          "source": "Yahoo Finance UK",
           "date": "2026-12-10"
         },
         {
-          "title": "Meilenstein für BYD: Über 4 Mio. Autos mit God's Eye-System",
-          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70354892-meilenstein-fuer-byd-ueber-4-mio-autos-mit-god-s-eye-system-046.htm",
-          "source": "IT-Times / FinanzNachrichten",
-          "date": "2026-12-10"
+          "title": "Chinese brands take aim at Australia's beloved 'ute' trucks - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSTBUMlExYWoxVDFMZ0lSQVpiRmwwNkJ5alc4Y0tTeFloelhkRmoxVGh6bUplc1hVc1VjWmFCSWFzZEV5RTNLb0Y1TXVRWmZnSzdkSEdQUnZtenlXWEtqTWpza0Z0ZGRqRkdTMzlpUkJSVUFGNDQ3MVBlT0xLWlNnd2N5ZmNDUnJwVTJmUGJacWZ2ZGxfWS1SRWZ1clFnTmtFcC1hRDRLa2RtVlNtcDNlcVo1UXh1bHplN3ZN?oc=5",
+          "source": "Reuters",
+          "date": "2026-12-09"
         },
         {
-          "title": "BYD-Aktie mit neuem 5-Jahres-Tief",
-          "url": "https://www.boerse.de/nachrichten/BYD-Aktie-mit-neuem-5-Jahres-Tief/38762363",
-          "source": "boerse.de",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "Die Kurskrise spitzt sich weiter zu: BYD-Aktie stürzt auf neues Mehrjahrestief ab!",
-          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70344903-die-kurskrise-spitzt-sich-weiter-zu-byd-aktie-stuerzt-auf-neues-mehrjahrestief-ab-012.htm",
-          "source": "FinanzNachrichten",
+          "title": "Automakers' November shares of China's NEV exports: BYD leads with 30.7%, Tesla falls to 5.7% - CnEVPost",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM3ZacjVtQldBOWJ5dnZFOU1nOWRRblRsS1VkUTFXSWFKbld1UnhwT1dORTZDQUxBWXY2c3RobmcxYXU1dzRiekdhZUtjbWJTanpvV1VFNnYyX3dDQjAzcmdOcC1tVzhTaGRaWlJLOVhaQUV3eDRIWnlIeElaQ2o4MEdRbw?oc=5",
+          "source": "CnEVPost",
           "date": "2026-12-09"
         }
       ]
@@ -277,7 +277,7 @@
       "name": "Thales SA",
       "symbol": "HO.PA",
       "mode": "auto",
-      "asOf": "2026-12-13",
+      "asOf": "2026-12-14",
       "summary": "Thales v pátek 11. 12. 2026 dál mírně rostl a uzavřel na 273,50 € (+0,55 %, Euronext, rozpětí 268,50–273,90 €, objem ~320 tis. kusů; Boursorama). Je to těsně pod ročním maximem 274,20 €. Novou firemní zprávu z pátku jsem nenašel – pokračuje růst posledních týdnů (měsíc ~+19 %), který Idéal Investisseur už 10. 12. připisoval dřívějším impulzům (Lumibird, zakázky pro námořnictvo) a označil RSI 81 za překoupenost. Konsenzus FactSet má cíl 285,70 €, jen ~4,5 % nad cenou.",
       "drivers": [
         "11. 12.: závěr 273,50 € (+0,55 %), otevření 269,30 €, max 273,90 €, předchozí závěr 272,00 € (Boursorama / Euronext)",
@@ -326,10 +326,22 @@
       ],
       "headlines": [
         {
+          "title": "Thales : “Our strength lies in our expertise both in AI models and the critical systems in which they operate” - www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPR1JOMUUxR2t6ZTAwdUFFb3FfMG1pODJrQ3hpNkZoQnJjWTNEV2pUbmp4NDJJY25nVlRVbnNHdVNRY3NRMHR6VnFzRkNwUFNfQjM3dzRCX3FrQzdjd1B1cjJoNTdJYnRGRGVOLTFHcHhLalREeUctaEswZHNqWG1OUzY1WC1hb3JTbDNSYmoyTGQzTUIwZmNXMnNVQTlnWENLbTN5UnZlTFlCVnBoQlM3eUtQMm1XTWU1Qnl0aXlpS3FzX0puTDEyWlkzM2xyTEt3VmNVdjdOTXUzQXlyV1pBTTJ6M1hKZFQ1dXY5LUtCZU11VXB6czNQUnlzeGNVSUtBQjRjbEV5S1lLXzVpTkdHOTg0ZFFfa3N6WDJtWm5UejFESXpQeGF1dEZBZ0p0eEROQjhDdjRxRGoxTFdubXQ5bU9rdWhhdw?oc=5",
+          "source": "www.marketscreener.com",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "THALES S.A. A (CSF0.HM) Q4 FY2025 earnings call transcript - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSzc0ak82YkFSY05iTVlUaWN0dHpzYk1IMGR0Um0waVNsb0JDbFJzeDdHeF9wQWFMNW1PMUpkQ2FDcmx4eGZxMDZ1c20xazJWNHdVbzdJSm9fd0t6NGVJZjZldFZkdTFndTlZQnk0UlFqSXl5Y213VnVRZ3BQWnBZcmZfNG5tWXlEOTdId0xUNGx6NlV3?oc=5",
+          "source": "Yahoo Finance",
+          "date": "2026-12-14"
+        },
+        {
           "title": "Thales S.A. (HO.PA) stock price, news, quote and history - Yahoo Finance UK",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4NkhFRGIyYTB2bnFNbFY4T19kUkNfX2hzN1JHbHBhcEwxU3RkU2lzcnJJZFotcnZIQi1oNVBsTFZhVVluV0dxcXZMNjZPYjY1TXhj?oc=5",
           "source": "Yahoo Finance UK",
-          "date": "2026-12-13"
+          "date": "2026-12-12"
         },
         {
           "title": "Military Autonomous Robot Market Forecast to Grow from $2.45 Billion (2026) to $4.51 Billion by 2030, Profiling General Dynamics, Northrop Grumman, BAE Systems, Thales & 21 Other Key Players",
@@ -360,26 +372,14 @@
           "url": "https://finance.yahoo.com/technology/articles/infrared-search-track-irst-systems-145500634.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "date": "2026-12-09"
-        },
-        {
-          "title": "Military Communications Market Forecast to Grow from $29.3 Billion (2025) to $47.7 Billion by 2032, Profiling BAE Systems, General Dynamics, L3Harris, Lockheed Martin, Thales & 12 Other Key Players",
-          "url": "https://finance.yahoo.com/technology/articles/military-communications-market-forecast-grow-145400881.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Remote Weapon Systems Market Forecast to Grow from $14.77 Billion (2026) to $20.4 Billion by 2030, Profiling BAE Systems, Leonardo, Thales, Rheinmetall & 19 Other Key Players",
-          "url": "https://finance.yahoo.com/technology/ai/articles/remote-weapon-systems-market-forecast-142500205.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "date": "2026-12-09"
         }
       ]
     },
     "RHM.DE": {
       "name": "Rheinmetall AG",
       "symbol": "RHM.DE",
-      "mode": "claude",
-      "asOf": "2026-12-13",
+      "mode": "auto",
+      "asOf": "2026-12-14",
       "summary": "Rheinmetall uzavřel pátek 11. 12. 2026 na XETRA na 811,00 € (proti čtvrtku 814,00 € mírně níž), za týden +1,35 % (z 800,20 €; ad-hoc-news). V sobotu 12. 12. firma oznámila objednávku Bundeswehru na 16 chráněných mobilních polních nemocnic (NATO Role 2B) v hodnotě vyšších stovek milionů eur s dodávkami 2029–2034 – podle Rheinmetallu největší zakázku v tomto oboru v historii firmy. V pátek ohlásil i zakázku na 155mm munici (nízké stovky mil. €), zaúčtovanou už ve Q3, takže výhled nemění. Nová doporučení analytiků z 11.–12. 12. jsem nenašel.",
       "drivers": [
         "12. 12.: Bundeswehr objednal 16 mobilních sanitních zařízení NATO Role 2B (každé 11 vozidel s kontejnery, nákladní vozy HX) – vyšší stovky mil. €, dodání 2029–2034, z rámcové smlouvy 2025 (ad-hoc-news)",
@@ -474,52 +474,52 @@
       ],
       "headlines": [
         {
-          "title": "Rheinmetall-Aktie: Bundeswehr bestellt 16 Sanitätssysteme",
-          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/rheinmetall-aktie-bundeswehr-bestellt-16-sanitaetssysteme/70667383",
-          "source": "ad-hoc-news",
+          "title": "Bundeswehr reactivates Army Air Defence Troops, Rheinmetall unveils new air defence vehicle - Janes Defence Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOd3BFQ0VnSzhER280Q1RUYTYtcE8wQzg1RnlRcGRRbTFLRTZIaVhXekF0MUk0NjNFWXhOenZlUXQ1VG5vUHlLXzA0a0tYSHZNUl9QeXpOVXpCM0s2cUdQUnZyaVBnQXhyN0RPME1FRFJkX043dUFNNzdHYlMxa0ZoZEY1OVk5QnptMkpTLUFPTExOcDFRZ2xNVy1VZDlaenBuM1oxbkpaTVNsenl2blh1dE5scE1XWDlhN0VrWmJWd3ZsZ0JjUkJBTjZueE8yNmpNWEY0SHMzUWVTSmswbzlOUUk2TV9sZFVrZW0zdGY2dUNTOFQ5cmc?oc=5",
+          "source": "Janes Defence Intelligence",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Rheinmetall AG (RHM.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kalp2ZzIxY2RuOFJ2SW45UlkwWDJyWU5aZ2JHZFFqUURnNXNPY3k1MUUyNHBPeGFpcWg5VEZvVmFHT3pRVnpOZ01SR0VHejluVG04Yg?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Directed Energy Weapons Market Forecast to Grow from $9.85 Billion (2026) to $20.51 Billion by 2031, Profiling Lockheed Martin, RTX, Rheinmetall & 14 Other Key Players",
+          "url": "https://finance.yahoo.com/technology/articles/directed-energy-weapons-market-forecast-155300020.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Rheinmetall AG (RHM.SG) stock price, news, quote and history - Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ia3dLUF9xTnoxVHRFQTBJMmtjajZOOG9vbEh1S0ZoVWFoMlJ4T3lyVldVdXN0bGV4QW9ZUzktMkVyYmJ3QV9NakpISlUweWVkRjF4SQ?oc=5",
+          "source": "Yahoo Finance Singapore",
           "date": "2026-12-12"
         },
         {
-          "title": "Rheinmetall-Aktie erhält internationalen Munitionsauftrag im Millionenbereich",
-          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/rheinmetall-aktie-erhaelt-internationalen-munitionsauftrag-im-millionenbereich/70665378",
-          "source": "ad-hoc-news",
+          "title": "Rheinmetall AG (RHM.NE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaRnhWT01TaEQwTDNqYVFWcGdYQjFuVUFjRXpRMVBpUU1Hb3ZEeW1WMnM1MGxLVEVXSkM2RWljeEh4QnlxNFZlcHl3TFJHanhSRG9GNg?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "Rheinmetall AG (RNMBY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxbzkzTDExckFpNHdJNktXTUZhdGRONzhQLXBOTEVvX1RmMGFpVVdFT1BVQTR4SmNvV2VPRkJoelJwWWhMWldoTzRNd1Rad3JqUWxn?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "Rheinmetall AG (RHM.DE) stock price, news, quote and history - Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EaTZLeF9PV0h0QnhtcWMta21Wai1oZXpCU0ZjWUVaY29ZMFM3RGswUmRTNzJvTUVIYU52a016WTV0TG9vSVEwY2tIM1BxbUlHNF9MWg?oc=5",
+          "source": "Yahoo Finance Singapore",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "Military Ground Robots Market Forecast to Grow from $4.44 Billion (2026) to $6.63 Billion by 2030, Profiling General Dynamics, Lockheed Martin, BAE Systems, Rheinmetall & 20 Other Key Players",
+          "url": "https://finance.yahoo.com/technology/articles/military-ground-robots-market-forecast-143400349.html?.tsrc=rss",
+          "source": "Yahoo Finance",
           "date": "2026-12-11"
-        },
-        {
-          "title": "Rheinmetall Aktie News: Rheinmetall am Freitagnachmittag mit Kurseinbussen",
-          "url": "https://www.finanzen.ch/nachrichten/aktien/rheinmetall-aktie-kursbewegung-11-12-2026-1035061928",
-          "source": "finanzen.ch",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "Rheinmetall-Aktie vorbörslich 804,40 Euro: 1,18 Prozent tiefer",
-          "url": "https://www.ad-hoc-news.de/boerse/news/vorboerse/rheinmetall-aktie-vorboerslich-804-40-euro-1-18-prozent-tiefer/70664845",
-          "source": "ad-hoc-news",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "Rheinmetall Aktie knackt die 800 Euro: Ein starker Nachmittag nach Putins Kaliningrad-Ansage",
-          "url": "https://aktiencheck.de/artikel/rheinmetall-aktie-dax-gewinner-des-tages-2026-12-10",
-          "source": "aktiencheck",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "Rheinmetall Aktie News: Rheinmetall am Donnerstagnachmittag in Grün",
-          "url": "https://www.finanzen.ch/nachrichten/aktien/rheinmetall-aktie-kursbewegung-10-12-2026-1035061928",
-          "source": "finanzen.ch",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "Rheinmetall-Aktie: Beginnt jetzt die Wende oder ist das nur ein Strohfeuer?",
-          "url": "https://www.boerse.de/nachrichten/Rheinmetall-Aktie-Beginnt-jetzt-die-Wende-oder-ist-das-nur-ein-Strohfeuer/38763949",
-          "source": "boerse.de",
-          "date": "2026-12-10"
-        },
-        {
-          "title": "Rheinmetall-Aktie: Auftrag für Militärlager in Litauen",
-          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/rheinmetall-aktie-auftrag-fuer-militaerlager-in-litauen/70660518",
-          "source": "ad-hoc-news",
-          "date": "2026-12-09"
         }
       ]
     }
