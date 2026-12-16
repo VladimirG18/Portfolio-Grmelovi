@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T04:12:18+00:00",
+  "updatedAt": "2026-12-16T01:17:30+00:00",
   "entries": {
     "BY6.DE": {
       "name": "BYD Company Limited",
       "symbol": "BY6.DE",
-      "mode": "claude",
-      "asOf": "2026-12-15",
+      "mode": "auto",
+      "asOf": "2026-12-16",
       "summary": "BYD v pondělí 14. 12. 2026 dál posílil: v Německu večer 7,00 € (+4,9 %, rozpětí 6,90–7,02 €; Börse Express), za týden ~+9 % po pětiletém minimu 6,30 € z 9. 12. V Hongkongu podle Börse Express akcie přidala ~5,5–5,8 %. Šlo o plošné oživení čínských automobilek: čínská ústřední ekonomická konference upřednostnila na rok 2027 posílení domácí poptávky a Kenny Ng (China Everbright Securities International, cituje Bloomberg) zmínil i vysokou daňovou refundaci pro Great Wall Motor. Zároveň ale podle S3 Partners (k 11. 12.) vzrostly krátké pozice na hongkongské akcie BYD za měsíc o 37 % na nejvyšší úroveň od června; za měsíc je titul stále ~−8 %, za rok ~−33 %.",
       "drivers": [
         "Oživení čínských automobilek po ústřední ekonomické konferenci – priorita domácí poptávky pro 2027 (Börse Express, 14. 12.)",
@@ -71,16 +71,16 @@
       ],
       "headlines": [
         {
-          "title": "BYD Aktie: Hat am Montag 5,5 % draufgepackt",
-          "url": "https://www.boerse-express.com/news/articles/byd-aktie-hat-am-montag-55-draufgepackt-971850",
-          "source": "Börse Express",
-          "date": "2026-12-14"
+          "title": "BYD challenges design rights to JLR's Defender in UK court - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZHNZd0FSUDY3cThjWG9sYndjNnJKSEFGa2UzeWJKamVVLXVhdVItZ0haM1UwNC1iNm44M19pc2RpeXp1QjhJYTlqMEVfdTFnX3B3LVpYZzh4MUUtVnVVcF9LLUszcHBlcFM0MnI1dC10RTR6em55NzJ0bkZwbk5wVmExdnVWRk9DUnc1U3FTd0ZKQnhmSDY5QVUwak54ZHhRSVdSNGQyUQ?oc=5",
+          "source": "Reuters",
+          "date": "2026-12-15"
         },
         {
-          "title": "BYD am Nachmittag auf grünem Terrain",
-          "url": "https://www.finanzen.ch/nachrichten/aktien/byd-aktie-kursbewegung-14-12-2026-1031803657",
-          "source": "finanzen.ch",
-          "date": "2026-12-14"
+          "title": "BYD teams up with local operator to bring 1,500 kW flash chargers to UK - CnEVPost",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jaDVJVFVlX0tQSWNZRVdzU29NVGZLV01VNzJ6dVVqc2FSamJfZzBTajBRMjM2d1ZHMkhRTzRvLXpjWEhZaHF0dDN4UWlWSGgyWnVzOWI0WkJ4SGFfXzFmaDFuZmsyTXVpTFM1WmE0ZGRtb0FCTnpNdW01aG4?oc=5",
+          "source": "CnEVPost",
+          "date": "2026-12-15"
         },
         {
           "title": "BYD’s Longtime California Bus Plant Threatened by China Car Ban - Bloomberg.com",
@@ -101,9 +101,9 @@
           "date": "2026-12-11"
         },
         {
-          "title": "Short Sellers Recircle BYD as Profit Woes Show No End in Sight - Bloomberg",
+          "title": "Short Sellers Recircle BYD as Profit Woes Show No End in Sight - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbFNNN29oaDNZTG9UbXE5eVU0VTJjY1pRejhOaVpaODhaT21hNjFVa2R4TXVXX3BQWXp5QzBmQ0twS3ZrVFJ5TS01eENJOGZianNOcS1xeG1fYzZMU1BrNzBEbF9rUm5XTFNxZGJLT0l4Z2NldFZZRkk1SF9mUVlPMVJYQmVpTGo3bHpIZWU3ZE9TQjlkSk1nRmFSX2xhLWg5MC1YcVMycXdyXy04eEhVcE9rRQ?oc=5",
-          "source": "Bloomberg",
+          "source": "Bloomberg.com",
           "date": "2026-12-11"
         },
         {
@@ -113,18 +113,18 @@
           "date": "2026-12-11"
         },
         {
-          "title": "Beyond Discovery Limited (BYD.AX) stock price, news, quote and history - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFByT08xbzBCRDNwTGZMRlF6UHJSdXBIaE5CUFBqZzQybkpWWTJYdHJHQ1luUmh2aDJsOXQ3ZDBNVTc3SUNIem1ycEVSYUYwWE4ySW9wNw?oc=5",
-          "source": "Yahoo Finance UK",
-          "date": "2026-12-10"
+          "title": "Chinese brands take aim at Australia's beloved 'ute' trucks - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSTBUMlExYWoxVDFMZ0lSQVpiRmwwNkJ5alc4Y0tTeFloelhkRmoxVGh6bUplc1hVc1VjWmFCSWFzZEV5RTNLb0Y1TXVRWmZnSzdkSEdQUnZtenlXWEtqTWpza0Z0ZGRqRkdTMzlpUkJSVUFGNDQ3MVBlT0xLWlNnd2N5ZmNDUnJwVTJmUGJacWZ2ZGxfWS1SRWZ1clFnTmtFcC1hRDRLa2RtVlNtcDNlcVo1UXh1bHplN3ZN?oc=5",
+          "source": "Reuters",
+          "date": "2026-12-09"
         }
       ]
     },
     "bitcoin": {
       "name": "Bitcoin",
       "symbol": "bitcoin",
-      "mode": "claude",
-      "asOf": "2026-12-15",
+      "mode": "auto",
+      "asOf": "2026-12-16",
       "summary": "Bitcoin po první kladné týdenní uzávěrce od října (13. 12. ~47 570 USD) v pondělí 14. 12. 2026 ztrácel: ráno kolem 47 300 USD (−2,3 % za 24 h, Coinbase; Cryptoticker), večer podle CoinDesku ~45 700 USD. Index strachu a chamtivosti je na 6 ze 100 (extrémní strach). Markus Thielen (10x Research) 14. 12. napsal, že nucené výprodeje ze začátku prosince podle něj skončily: dno 40 864 USD (5. 12.), pokles implikované volatility pod 70 % z rekordních ~150 % a návrat přítoků do amerických spotových ETF (~571 mil. USD za minulý týden podle SoSoValue, po šesti týdnech odlivů přes 6 mld. USD). Zároveň ale upozorňuje, že odraz jde na nízkých objemech. Tento týden trh čeká americké ceny výrobců (16. 12.) a rozhodnutí ECB (17. 12.).",
       "drivers": [
         "Návrat přítoků do amerických spotových BTC ETF (~571 mil. USD za týden; SoSoValue přes CoinDesk, 14. 12.)",
@@ -231,60 +231,60 @@
       ],
       "headlines": [
         {
-          "title": "BTC's forced selling is over, says analyst who called the crash from $126,000",
-          "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
-          "source": "CoinDesk",
-          "date": "2026-12-14"
+          "title": "Is Bitcoin Really Worth Less Than $1,000? Claude Responds to Michael Burry’s BTC Valuation Criticism - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONERpNXNueG5EOU96YTk3UXlkelFWb3pJRXRMVWJIQVk2RURCdmpELVlIeXFET2F5QndzZzhacHd0c2FJZVl0SUVJWjdWcmswU0Q2LW0ydUpfcmxhbzhmRjNRNlR0LWRtNDgxWVdnWGNKWVEtRVpoZDRQeXZSbmM5RklJVGJkMGJyNThOdzAwQVROSy1fZlNj?oc=5",
+          "source": "Yahoo Finance",
+          "date": "2026-12-15"
         },
         {
-          "title": "Crypto market December 14, 2026: Bitcoin at $47,300",
-          "url": "https://cryptoticker.io/en/crypto-market-december-14-2026/",
-          "source": "Cryptoticker",
-          "date": "2026-12-14"
+          "title": "Here’s what happened in crypto today",
+          "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "date": "2026-12-15"
         },
         {
-          "title": "Bitcoin Ends 9-Week Losing Streak, but Expert Says It's Too Early to Call a Bottom",
-          "url": "https://en.bloomingbit.io/feed/news/126503",
-          "source": "Bloomingbit (Cointelegraph)",
-          "date": "2026-12-13"
+          "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+          "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "date": "2026-12-15"
         },
         {
-          "title": "Bitcoin Crash Pauses as 9-Week Losing Streak Ends",
-          "url": "https://www.heygotrade.com/en/news/bitcoin-crash-nine-week-losing-streak-ends/",
-          "source": "Gotrade",
-          "date": "2026-12-14"
+          "title": "Bitcoin Falls Back Below $45,000 as Risk Appetite Falters - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQU8yVFNJUVpkeWRlZmhsWDNMZ2toUm5ITi1takt4SDMtZjQ2X0U5c29FUzNiQ2RPU29lOVJibWhicklGaEp2WHJLT0pUbzY4S1dXR1pjY1NUU1lvR0VqZExQZHk3OTBUbFJMZTF0Z0xTcXlRUTB3UUd4bEpGTUpzcjE5ak1iVnVwSENMNnhTcGtiNFlpVHZCTDNmYW1LeERGeVdSOVBuc3lxSHZaTmo1V053?oc=5",
+          "source": "Bloomberg",
+          "date": "2026-12-15"
         },
         {
-          "title": "Bitcoin Closed a Nine-Week Slide at $47,601. The Only Matching Case Kept Falling",
-          "url": "https://quantmirror.org/news/bitcoin-closed-a-nine-week-slide-at-47-601-the-only-matching-case-kept-f-46de56cc",
-          "source": "QuantMirror",
-          "date": "2026-12-13"
+          "title": "Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOanFJLXQ4bzFQcEZyUnVGam5SQ0YwQ2NtaUQ2YU55dGpOTmtMbjNwUkUyVlU2LXBaaVBQZlBuNjhPQWduSXlHd21NdGFUYnA5djlfbU4tNXI2dnNreWJQTGNSZlB5UGJNNDJybTQtZGhkY2VjWThrSUl2RVBYX3lqSnJYbEEydTUycVlZb2hMVk96VElvY05fY2p4Yw?oc=5",
+          "source": "Yahoo Finance",
+          "date": "2026-12-15"
         },
         {
-          "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-          "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
-          "source": "CoinDesk",
-          "date": "2026-12-12"
+          "title": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzFjTkdvZ2ItUW5mVUhqMk1qM0JRX3VlN3I5bi1MMTF2RjlKLTVUcVBnLXdyR1BnVzY3Yl9rUEtVelRweUNSTWc3eVpqUktsUWwzX0NsWHkxMUl0ZmRWVDh4WFhlMEVhY0VhTEJwdkJKRE1HMmhfVExwQUtZTjBQbEJDelN3ekZ5YVZtb2JmVGl6SVRMZ09lbGdkMHg2TFU4?oc=5",
+          "source": "WSJ",
+          "date": "2026-12-15"
         },
         {
-          "title": "Bitcoin price: nine losing weeks before the weekly close",
-          "url": "https://cryptoticker.io/en/bitcoin-nine-losing-weeks-weekly-close-47500/",
-          "source": "Cryptoticker",
-          "date": "2026-12-12"
+          "title": "Bitcoin's tumble could be 'a guide for most risk assets' as token hovers near $45,000 - Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZG1jdjhnLUpWeE9tTmY4WWJydTZITkxUVjg2NVhSNmgxUmxtRzdleWNrWmVyR3c0U2xiNHU0TV81YThtbnh5WDRJSWpHLXN6T3VWeE9WX2pHeGRNc2VaTmk0M3ZjTzJIbzY0emg2Y0RweUs4bTJtaGgwX0Z6MlRERVpoMnN3Tmx1TjFBSmZra3NROWZ0NGdlbG9walZETTJvMHB6MW5aeERBWnB3dTNkb1JVeGhKQzg5bHVmTk1QZ3pseW5FYm56SGN1WEVyWmc?oc=5",
+          "source": "Yahoo Finance Singapore",
+          "date": "2026-12-15"
         },
         {
-          "title": "Bitcoin is close to setting a record 10th straight weekly loss",
-          "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
-          "source": "CoinDesk",
-          "date": "2026-12-11"
+          "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+          "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "source": "Cointelegraph",
+          "date": "2026-12-15"
         }
       ]
     },
     "HO.PA": {
       "name": "Thales SA",
       "symbol": "HO.PA",
-      "mode": "claude",
-      "asOf": "2026-12-15",
+      "mode": "auto",
+      "asOf": "2026-12-16",
       "summary": "Thales v pondělí 14. 12. 2026 klesl o 1,57 % na 269,20 € (Euronext, rozpětí 267,20–274,20 €, objem ~393 tis. kusů) a skončil jako nejhorší titul CAC 40, zatímco index přidal 0,22 % (Idéal Investisseur, Boursorama). Konkrétní firemní zprávu jako důvod zdroje neuvádějí: oslabil celý letecký a obranný sektor (Safran −1,51 %, Airbus −0,27 %) a akcie podle Idéal Investisseur narazila na odpor v pásmu 273,50–274,20 € (roční maximum) po měsíčním růstu ~+18,5 % s RSI 74 (překoupenost). Za týden je titul stále ~+3,4 %.",
       "drivers": [
         "Silný růst za poslední měsíc (~+18,5 %) a odpor u ročního maxima 274,20 € (Idéal Investisseur, 14. 12.)",
@@ -338,10 +338,10 @@
       ],
       "headlines": [
         {
-          "title": "L'action Thales en queue du CAC 40, après un mois de hausse à +18,5 %",
-          "url": "https://www.ideal-investisseur.fr/actions-b/laction-thales-en-queue-du-cac-40-apres-un-mois-de-hausse-a-185/31624.html",
-          "source": "Idéal Investisseur",
-          "date": "2026-12-14"
+          "title": "France urges swift EU approval of Bromo satellite project - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOblptTlJDMm5HaEFSQklkNjFINUtyaHRDZ05qc3JWVzJTVkJ2X3BHaWhXWHM3Rm1qcFJJdm9XaWlZeWd0WUVlRzlVVzFWaDJoUEZiNXAwSm1pdXZwemV4YWY5UURxSXpmWkY0NUwyMDVFSGZYeno5WjZUeXVqV1NSQU1GSjVYdThITjBLUUk4cDhaUXd4SEdpclZhYjQ2bjZGeER1NnI5NXdFUUk?oc=5",
+          "source": "Reuters",
+          "date": "2026-12-15"
         },
         {
           "title": "Thales : “Our strength lies in our expertise both in AI models and the critical systems in which they operate” - www.marketscreener.com",
@@ -356,12 +356,6 @@
           "date": "2026-12-14"
         },
         {
-          "title": "Thales S.A. (HO.PA) stock price, news, quote and history - Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4NkhFRGIyYTB2bnFNbFY4T19kUkNfX2hzN1JHbHBhcEwxU3RkU2lzcnJJZFotcnZIQi1oNVBsTFZhVVluV0dxcXZMNjZPYjY1TXhj?oc=5",
-          "source": "Yahoo Finance UK",
-          "date": "2026-12-12"
-        },
-        {
           "title": "Military Autonomous Robot Market Forecast to Grow from $2.45 Billion (2026) to $4.51 Billion by 2030, Profiling General Dynamics, Northrop Grumman, BAE Systems, Thales & 21 Other Key Players",
           "url": "https://finance.yahoo.com/technology/ai/articles/military-autonomous-robot-market-forecast-143300886.html?.tsrc=rss",
           "source": "Yahoo Finance",
@@ -374,14 +368,20 @@
           "date": "2026-12-10"
         },
         {
-          "title": "Thales : \"We need to combine long-term systems expertise with technological agility\" - www.marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWU5tS29RazdSWGRlZ1B1Q3AyRUlObzRwb3VvbUUyQlRjSWpfNS1oSGFqbW9uZ2NDQkFtMUR1Njh3RTd0NmFKODhxRjFSRi1vMlRCS3hkMUZKLVlxcGdWRmd6UzJ6TjNFZ1lzZ3d0dHloYVJlZWpWb2dyOVpycEZKY3Fxb29jWUFwc2d1QnVmSFB4WXkxeXRPQy0yTDZNcVNIQUJpeEpmMnkwX184WnZPOVJKd2dMM2EzcDJwN2R0TFJ0SFVnZGp3dERQdk5ndw?oc=5",
-          "source": "www.marketscreener.com",
-          "date": "2026-12-10"
-        },
-        {
           "title": "Defense Tactical Radio Market Forecast to Grow from $14.3 Billion (2024) to $24.4 Billion by 2030, Profiling L3Harris, BAE Systems, Thales, Leonardo & 44 Other Key Players",
           "url": "https://finance.yahoo.com/technology/articles/defense-tactical-radio-market-forecast-145800267.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Infrared Search and Track (IRST) Systems - Capture the US$3.7B Revenue Surge to 2032 as Lockheed Martin, Leonardo, Thales and Elbit Systems Race for Share",
+          "url": "https://finance.yahoo.com/technology/articles/infrared-search-track-irst-systems-145500634.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Military Communications Market Forecast to Grow from $29.3 Billion (2025) to $47.7 Billion by 2032, Profiling BAE Systems, General Dynamics, L3Harris, Lockheed Martin, Thales & 12 Other Key Players",
+          "url": "https://finance.yahoo.com/technology/articles/military-communications-market-forecast-grow-145400881.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "date": "2026-12-09"
         }
@@ -390,8 +390,8 @@
     "RHM.DE": {
       "name": "Rheinmetall AG",
       "symbol": "RHM.DE",
-      "mode": "claude",
-      "asOf": "2026-12-15",
+      "mode": "auto",
+      "asOf": "2026-12-16",
       "summary": "Rheinmetall v pondělí 14. 12. 2026 po mírně silnějším otevření (810 €) oslaboval: na XETRA v 16:28 stál na 797,20 € (−1,7 %, denní minimum 792,50 €) a patřil k poraženým v DAXu (finanzen.ch). Konkrétní spouštěč poklesu zdroje neuvádějí. Ve stejný den slábly i další evropské obranné tituly (Thales −1,6 %, Safran −1,5 %; Idéal Investisseur). Na pozadí zůstávají zakázky Bundeswehru z prosince (polní nemocnice Role 2B ve vyšších stovkách milionů eur, cvičná munice 30 mm) a rumunská objednávka 66 vozidel Lynx; od začátku roku je akcie zhruba na polovině (aktiencheck, 8. 12.).",
       "drivers": [
         "Série zakázek Bundeswehru (4. a 7./12. 12.) – polní nemocnice NATO Role 2B a cvičná munice 30 mm (aktiencheck)",
@@ -497,33 +497,39 @@
       ],
       "headlines": [
         {
-          "title": "Rheinmetall am Montagnachmittag schwächer",
-          "url": "https://www.finanzen.ch/nachrichten/aktien/rheinmetall-aktie-kursbewegung-14-12-2026-1035061928",
-          "source": "finanzen.ch",
+          "title": "Directed Energy Weapons Market Forecast to Grow from $8.2 Billion (2024) to $20.4 Billion by 2030, Profiling Lockheed Martin, RTX, Rheinmetall & 39 Other Key Players",
+          "url": "https://finance.yahoo.com/technology/articles/directed-energy-weapons-market-forecast-202400047.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Rheinmetall AG (RHM.NE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaRnhWT01TaEQwTDNqYVFWcGdYQjFuVUFjRXpRMVBpUU1Hb3ZEeW1WMnM1MGxLVEVXSkM2RWljeEh4QnlxNFZlcHl3TFJHanhSRG9GNg?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Rheinmetall AG (RHM.HM) stock price, news, quote and history - Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56REVKaXV6ZVlzcTBUV0h0QzlUM0s4bjRLR3ZYWVZ4aXlZYTZNR054RDBFVXNWYTdPWTg4MGxFdkRJRDJhOHAwT0xhOE0zc2diUGJQMQ?oc=5",
+          "source": "Yahoo Finance Singapore",
           "date": "2026-12-14"
         },
         {
-          "title": "Rheinmetall fällt am Montagmittag",
-          "url": "https://www.finanzen.ch/nachrichten/aktien/rheinmetall-aktie-kursbewegung-14-12-2026-1035060931",
-          "source": "finanzen.ch",
+          "title": "Rheinmetall AG (RNMBY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxbzkzTDExckFpNHdJNktXTUZhdGRONzhQLXBOTEVvX1RmMGFpVVdFT1BVQTR4SmNvV2VPRkJoelJwWWhMWldoTzRNd1Rad3JqUWxn?oc=5",
+          "source": "Yahoo! Finance Canada",
           "date": "2026-12-14"
         },
         {
-          "title": "Rheinmetall Aktie Prognose 2027: Ziele bis 1.350 €",
-          "url": "https://aktiencheck.de/artikel/rheinmetall-aktie-prognose-2027",
-          "source": "aktiencheck",
+          "title": "Rheinmetall AG (RHM.DE) stock price, news, quote and history - Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EaTZLeF9PV0h0QnhtcWMta21Wai1oZXpCU0ZjWUVaY29ZMFM3RGswUmRTNzJvTUVIYU52a016WTV0TG9vSVEwY2tIM1BxbUlHNF9MWg?oc=5",
+          "source": "Yahoo Finance Singapore",
           "date": "2026-12-14"
         },
         {
           "title": "Bundeswehr reactivates Army Air Defence Troops, Rheinmetall unveils new air defence vehicle - Janes Defence Intelligence",
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOd3BFQ0VnSzhER280Q1RUYTYtcE8wQzg1RnlRcGRRbTFLRTZIaVhXekF0MUk0NjNFWXhOenZlUXQ1VG5vUHlLXzA0a0tYSHZNUl9QeXpOVXpCM0s2cUdQUnZyaVBnQXhyN0RPME1FRFJkX043dUFNNzdHYlMxa0ZoZEY1OVk5QnptMkpTLUFPTExOcDFRZ2xNVy1VZDlaenBuM1oxbkpaTVNsenl2blh1dE5scE1XWDlhN0VrWmJWd3ZsZ0JjUkJBTjZueE8yNmpNWEY0SHMzUWVTSmswbzlOUUk2TV9sZFVrZW0zdGY2dUNTOFQ5cmc?oc=5",
           "source": "Janes Defence Intelligence",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "Rheinmetall AG (RHM.DE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kalp2ZzIxY2RuOFJ2SW45UlkwWDJyWU5aZ2JHZFFqUURnNXNPY3k1MUUyNHBPeGFpcWg5VEZvVmFHT3pRVnpOZ01SR0VHejluVG04Yg?oc=5",
-          "source": "Yahoo! Finance Canada",
           "date": "2026-12-14"
         },
         {
@@ -536,12 +542,6 @@
           "title": "Rheinmetall AG (RHM.SG) stock price, news, quote and history - Yahoo Finance Singapore",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ia3dLUF9xTnoxVHRFQTBJMmtjajZOOG9vbEh1S0ZoVWFoMlJ4T3lyVldVdXN0bGV4QW9ZUzktMkVyYmJ3QV9NakpISlUweWVkRjF4SQ?oc=5",
           "source": "Yahoo Finance Singapore",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "Rheinmetall AG (RHM.NE) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaRnhWT01TaEQwTDNqYVFWcGdYQjFuVUFjRXpRMVBpUU1Hb3ZEeW1WMnM1MGxLVEVXSkM2RWljeEh4QnlxNFZlcHl3TFJHanhSRG9GNg?oc=5",
-          "source": "Yahoo! Finance Canada",
           "date": "2026-12-12"
         }
       ]
