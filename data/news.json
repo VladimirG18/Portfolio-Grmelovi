@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T04:11:57+00:00",
+  "updatedAt": "2026-12-20T10:53:21+00:00",
   "entries": {
     "BY6.DE": {
       "name": "BYD Company Limited",
       "symbol": "BY6.DE",
-      "mode": "claude",
-      "asOf": "2026-12-19",
+      "mode": "auto",
+      "asOf": "2026-12-20",
       "summary": "BYD v pátek 18. 12. 2026 v Německu dál mírně ztrácel: večer 6,58 € (−0,86 %; Börse Express), na Tradegate 6,53 €, přes den minimum ~6,48 € – blízko 52týdenního dna 6,26–6,30 €; za měsíc −10,6 %, za rok −36 %. Trh dál tíží americký zákon zakazující čínským automobilkám prodej i výrobu v USA do roku 2042 (čeká na podpis prezidenta) a podle sharedeals.de i ztráta podílu v Číně při malé přítomnosti v Evropě. Goldman Sachs podle Börse Express ponechala doporučení koupit s cílem 91 HKD, ale snížila odhady zisku 2026–2028 o 5–12 % (omezení EU pro plug-in hybridy, nižší vratky exportní daně v Číně).",
       "drivers": [
         "Americký zákaz čínských aut a propojené techniky do 2042 – schválen oběma komorami, čeká na podpis (Yahoo News, 17. 12.; sharedeals.de, 18. 12.)",
@@ -71,51 +71,51 @@
       ],
       "headlines": [
         {
-          "title": "BYD Aktie: Goldman zielt auf 91 HK-Dollar!",
-          "url": "https://www.boerse-express.com/news/articles/byd-aktie-goldman-zielt-auf-91-hk-dollar-973000",
-          "source": "Börse Express",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "BYD-Aktie: Die Wachstumsperspektiven sind weg",
-          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70423758-byd-aktie-die-wachstumsperspektiven-sind-weg-486.htm",
-          "source": "FinanzNachrichten / sharedeals.de",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "House, Senate pass 15-year Chinese car ban. Trump gets final say",
-          "url": "https://www.yahoo.com/news/politics/articles/house-senate-pass-15-chinese-170310687.html",
-          "source": "Yahoo News",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "BYD Aktie: US-Senat stimmt einstimmig für Marktsperre",
-          "url": "https://www.boerse-express.com/news/articles/byd-aktie-us-senat-stimmt-einstimmig-fuer-marktsperre-972699",
-          "source": "Börse Express",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "BYD's Blade Battery tech gets its first factory outside China, at a 130M USD Vietnamese plant",
-          "url": "https://carnewschina.com/2026/12/18/byds-blade-battery-tech-gets-its-first-factory-outside-china-at-a-130m-usd-vietnamese-plant/",
-          "source": "CarNewsChina",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "BYD takes Nürburgring production EV record back from Porsche in 6:50",
-          "url": "https://electrek.co/2026/12/17/byd-denza-z-nurburgring-production-ev-record-porsche/",
-          "source": "Electrek",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "BYD Warns UK Tariff Hikes Could Threaten Its $1.9 Billion Market",
-          "url": "https://finance.yahoo.com/economy/policy/articles/byd-warns-uk-tariff-hikes-134355258.html",
+          "title": "Boyd Gaming (BYD) Stock May Trade At A 49% Discount After Debt Refinance - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQl9NZnRUOVFRQWkxVFQ5VU5Oa1E4bjlPWWxIZHBPR2l2T3NlT3ptVmltbUhnSmZadEZQSUxmN1Y0Nmk3ajV4U1FZQnNNV0ZVWWtZcWZuTkdqd0hZei1fSVJtVVpHczFCVU12dXVzMlhSRnFidnZlY0hjUm8tUFRERVB5Y29RMXJsZUhZVU13blB0eGtX?oc=5",
           "source": "Yahoo Finance",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "BYD to launch Denza Z electric supercar in China at end of December after Nürburgring record - CnEVPost",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fSHJLb3NSVjlKd2Nxa2lLUm9uYzU4QVZRUlI0R3FNc1FNbk1TNUdDY3U0Vm5LRTk1dmFVeXpQQ1VsaFMxcWhVb0dBUXpGdnpjUlpXbTluVlNrY0xVS1BrZXUtemtpemkyVEUyYndvZWo2RENkUzRn?oc=5",
+          "source": "CnEVPost",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "‘No, I Doubled the Position’: Charlie Munger’s Epic Response After Elon Musk Tried to Talk Him Out of BYD - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVVpKdWE0MnZoVnR3eFBoLUZwRVRLS1l3THdQSXJBUnJwZS00YWQtZEl1dWNjTnNwNkgydDdnd2xlN3dtbFBsUTdIMEw1VDE3UHh5UWlhNzBGYktRYlB4cEZWVWdaWjRqRHpoY2lrNzdUcnFCYjNxeU9Ra2VaRmVZNzBrZE0wUTcxalhhMEpjNjFacmNtaFRQVlR0NUlXSUk4?oc=5",
+          "source": "Yahoo Finance",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Jaguar Land Rover Goes to Court to Block BYD’s Ti7 in Australia - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZk9FV3FqejVMQ0tlazRIVEdhVGtaaVg1V2pQdTd2NHZtdHF4NTUyd0xyc0dTdmN4UHowd1lna2JTamg1aWw4VDJzT1VnUzVLT2ZYVlFneHhVd3o2aXBPS0U4alVBWnRNQ2kxR0xEckpEdTRyRlpOWFZZMjVyQW80ZnVhT3lVQlRzZzVJQVBPOG1VbVk0UmkyN2ZtcU11alJTMjZja1dGSlI2QTIyS3N3QmM3NGQ?oc=5",
+          "source": "Bloomberg",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "BYD's first overseas tech-partnership battery plant begins operations in Vietnam - CnEVPost",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQemdmWEFMS3ZPQlBaWG9EQUlWSU9ldjFvV1NHSHBPWldpSnc5NTdLSWpvWjZTYUFRODcyaFVBOXUzb2JxNGZaWFAwU0ItVVd6eVNfLWV1SWpjOXlVaXIzaTJzcjlmemttMU1IQXE0c3ZWem5aaDNYWWlpeUhhUzlLbUZTZ2EtTGxvYWxVUnZBY1dscm8?oc=5",
+          "source": "CnEVPost",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Toyota Turns to China for Lessons in Building Cars Faster and Cheaper - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeF9PeTdobVBPZFd5TU5jT1Y5U2t4c1NKeXRhV2Y3N2VNTXRlay1EaEJPNFlrT0E3MERHeGEweHFCVUdxbjgyTW1CanVhTmJvNnptTWJrNEpXRHROcldNQV9SbmEzQTRxZXZOQV9OMlpqalJzRTJJTzFkdDVCUlNEc0JTQzJnVlpyTEYxbTlOYWRtR2FsNU1CaDlSaw?oc=5",
+          "source": "Bloomberg",
           "date": "2026-12-17"
         },
         {
-          "title": "Land Rover sues BYD to block rollout of Defender rival in Australia",
-          "url": "https://www.afr.com/companies/transport/land-rover-sues-byd-to-block-rollout-of-defender-rival-in-australia-20261218-p61nb7",
-          "source": "AFR",
+          "title": "Watch BYD Can’t Catch Toyota Without America - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa0wyTUZLZzNZd2NiMXhPQjJwamFYT1FTWGk2TldDOTFUbHQya1YtbzM3dW91X1JXb0RKWHNiM25SUUx1c25uWXFENjZ2cy1kWVVZdm5obHdvdlNmWGZaTnZMUU1Fa2NSNmYtX3cxMU83OVNsQ2tNdllvT1ZOWVlhaDRETHhWWXZzaVNhUEZSNXpjNVpyUWVybUQyNjV1dWZtMi04?oc=5",
+          "source": "Bloomberg",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "BYD and Kim Long Motor open $130m battery plant in Vietnam - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQjJpVlBxbUxiTnp2NUMtVmZmR3FLQy1qd3JjNGk2WE5hWXlmMmN3QmhLdzRvMFRCZXpHSW9rWldqT0tROWdBWjhIZzBKbFhmcFVUM1pjMTZ3S0JUWGRwTGdoZWUzWjFRVlpra0liZGxVVk9oV3BOWDRramk4dDJIaldCb1FXeDg?oc=5",
+          "source": "Yahoo Finance",
           "date": "2026-12-17"
         }
       ]
@@ -254,8 +254,8 @@
     "HO.PA": {
       "name": "Thales SA",
       "symbol": "HO.PA",
-      "mode": "claude",
-      "asOf": "2026-12-19",
+      "mode": "auto",
+      "asOf": "2026-12-20",
       "summary": "Thales se v pátek 18. 12. 2026 po dvou dnech poklesu odrazil: uzavřel na 268,70 € (+1,51 %) při slabém objemu (~0,4× medián 20 sezení), v pozitivně naladěném Paříži (CAC 40 ~+0,9 %). Vlastní důvod pohybu zdroj neuvádí. Za měsíc je akcie +18,25 %, za týden −1,36 %; RSI 68 se blíží překoupenosti a odpor zůstává na 273,50 € (Idéal Investisseur). Z posledních dní: radary GM200 MM/C pro Nizozemsko a Belgii a simulátor pro protiminové drony Royal Navy (17. 12.).",
       "drivers": [
         "Odraz s trhem – CAC 40 ~+0,9 %, objem podprůměrný (Idéal Investisseur, 18. 12.)",
@@ -313,52 +313,52 @@
       ],
       "headlines": [
         {
-          "title": "L'action Thales rebondit de 1,5 % après deux séances de repli, à +18,5 % sur un mois",
-          "url": "https://www.ideal-investisseur.fr/actions-b/laction-thales-rebondit-de-15-apres-deux-seances-de-repli-a-185-sur-un-mois/32090.html",
-          "source": "Idéal Investisseur",
+          "title": "Europe Public Infrastructure Safety Market Forecast to Grow from $1.35 Billion (2025) to $9.18 Billion by 2035, Profiling Siemens, Thales, Honeywell & 6 Other Key Players",
+          "url": "https://finance.yahoo.com/technology/articles/europe-public-infrastructure-safety-market-214400731.html?.tsrc=rss",
+          "source": "Yahoo Finance",
           "date": "2026-12-18"
         },
         {
-          "title": "Thales remporte un nouveau contrat de radars de défense aérienne aux Pays-Bas et en Belgique",
-          "url": "https://www.ideal-investisseur.fr/actions-b/thales-remporte-un-nouveau-contrat-de-radars-de-defense-aerienne-aux-pays-bas-et-en-belgique/31871.html",
-          "source": "Idéal Investisseur",
+          "title": "3 French Defense Stocks With Export Backlogs Worth Watching",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-french-defense-stocks-export-110921719.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Global Integrated Air and Missile Defense Market Report 2026 | Secure Share of $28.54 Billion by 2030 Against RTX, Lockheed Martin, Northrop Grumman and Thales",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/global-integrated-air-missile-defense-150200004.html?.tsrc=rss",
+          "source": "Yahoo Finance",
           "date": "2026-12-17"
         },
         {
-          "title": "Thales delivers MMCM training simulator to Royal Navy",
-          "url": "https://www.navaltoday.com/2026/12/17/thales-delivers-mmcm-training-simulator-to-royal-navy",
-          "source": "Naval Today",
+          "title": "Anti Sniper Detection System for Defense - Global Market Report 2026 | Capture Growth to $1.63B by 2030 | Track RTX, Lockheed Martin, BAE Systems, Thales, and Acoem",
+          "url": "https://finance.yahoo.com/technology/articles/anti-sniper-detection-system-defense-145900400.html?.tsrc=rss",
+          "source": "Yahoo Finance",
           "date": "2026-12-17"
         },
         {
-          "title": "L'UE débloque 1 MdEUR pour la R&D dans la défense",
-          "url": "https://www.zonebourse.com/actualite-bourse/l-ue-debloque-1-mdeur-pour-la-r-d-dans-la-defense-ce7850dcd18ff624",
-          "source": "Zonebourse",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Thales-Aktie: Neuer Radarvertrag mit den Niederlanden umfasst Belgien",
-          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/thales-aktie-neuer-radarvertrag-mit-den-niederlanden-umfasst-belgien/70682161",
-          "source": "ad-hoc-news",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "L'action Thales cède 2 % et ramène son gain sur une semaine à presque rien",
-          "url": "https://www.ideal-investisseur.fr/actions-b/laction-thales-cede-2-et-ramene-son-gain-sur-une-semaine-a-presque-rien/31841.html",
-          "source": "Idéal Investisseur",
+          "title": "High Frequency Military Communications Market Forecast to Grow from $2.3 Billion (2024) to $3.4 Billion by 2030, Profiling L3Harris, Thales, Collins Aerospace & 41 Other Key Players",
+          "url": "https://finance.yahoo.com/markets/articles/high-frequency-military-communications-market-203900088.html?.tsrc=rss",
+          "source": "Yahoo Finance",
           "date": "2026-12-16"
         },
         {
-          "title": "Thales shares rebound and return to their €273.5 resistance",
-          "url": "https://www.ideal-investisseur.fr/en/stock-news/thales-shares-rebound-and-return-to-their-eur273-5-resistance/31699.html",
-          "source": "Idéal Investisseur",
-          "date": "2026-12-15"
+          "title": "Land Based C4ISR - Global Strategic Business Report 2026: Secure Share of a $54.1 Billion Market by 2032 Against BAE Systems, L3Harris, Lockheed Martin and Thales",
+          "url": "https://finance.yahoo.com/technology/articles/land-based-c4isr-global-strategic-144600467.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "date": "2026-12-16"
         },
         {
-          "title": "Thales décroche un contrat pour moderniser la surveillance aérienne grecque",
-          "url": "https://www.boursorama.com/bourse/actualites/thales-decroche-un-contrat-pour-moderniser-la-surveillance-aerienne-grecque-6c6dbe94cabb53f6c9f95947733db029",
-          "source": "Zonebourse / Boursorama",
-          "date": "2026-12-15"
+          "title": "Google Strengthens European Cloud Presence With German Deal",
+          "url": "https://finance.yahoo.com/technology/articles/google-strengthens-european-cloud-presence-135153145.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Thales S.A. (HO.PA) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4teHFJdUplUGFyd290amdCVFB3NjRNQmxVYVd1OFo4WlpYVFJlZGVtYjA4eWJESnd0WkRPQTl1Skl2NGhIeDNQZXBEOURsejlGcVQwVG9XeWlYOTQ?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "date": "2026-12-11"
         }
       ]
     },
