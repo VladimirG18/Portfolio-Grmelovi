@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T04:12:44+00:00",
+  "updatedAt": "2026-12-20T04:11:57+00:00",
   "entries": {
     "BY6.DE": {
       "name": "BYD Company Limited",
@@ -124,16 +124,44 @@
       "name": "Bitcoin",
       "symbol": "bitcoin",
       "mode": "claude",
-      "asOf": "2026-12-19",
-      "summary": "Bitcoin v pátek 18. 12. 2026 část čtvrtečního odrazu vrátil: ráno se obchodoval kolem 44 400–44 700 USD (Fortune 6:30 ET 44 442 USD, −2,6 % za 24 h), krátce spadl pod 44 000 USD a odpoledne se vrátil nad 45 000 USD (Cointelegraph 16:26 UTC 45 167 USD). Bank of Japan podle očekávání zvýšila sazbu o 0,25 b. b. na 1,5 % (nejvýš od 1995, hlasování 7:2) a naznačila další zvyšování; přímou souvislost s prodeji bitcoinu (yen carry trade) zdroje nepotvrzují. Spotové ETF měly šestý den odlivů v řadě (17. 12. −89,4 mil. USD, za 6 dní ~1,15 mld. USD; SoSoValue). Za měsíc je bitcoin zhruba o třetinu níž.",
+      "asOf": "2026-12-20",
+      "summary": "Bitcoin v sobotu 19. 12. 2026 vyskočil o víc než 6 % za 24 h nad 47 000 USD (CoinDesk); Investing.com uvádí ráno 47 082 USD (+5 %). Podle CoinDesku šlo hlavně o krytí krátkých pozic: zlikvidováno ~171,6 mil. USD shortů na BTC a ~141,8 mil. USD na ETH (CoinGlass), přičemž otevřené pozice v BTC klesly. Spotové BTC ETF v pátek 18. 12. po šesti dnech odlivů přijaly malých +12,6 mil. USD (SoSoValue), týden přesto skončil odlivem ~902 mil. USD a letos je to −7,55 mld. USD. Sentiment zůstává v „extrémním strachu“ (Fear & Greed 7denní průměr na 10letém minimu, cituje CryptoPotato) a analytici se přou, zda jde o úlevový odraz, nebo obrat.",
       "drivers": [
-        "Bank of Japan +0,25 b. b. na 1,5 %, další zvyšování podle vývoje (Cointelegraph, crypto.news, 18. 12.)",
-        "Šestý den odlivů ze spotových BTC ETF: 17. 12. −89,4 mil. USD, za 6 dní ~1,15 mld. USD (Bloomingbit/SoSoValue, Cointelegraph)",
-        "Likvidace pák >224 mil. USD za 24 h (Cointelegraph, 18. 12.)",
-        "Vysoké výnosy US dluhopisů (10 let ~4,98 %) a pevnější dolar (Rio Times, 18. 12.)",
-        "Čtvrteční odraz nad 46 000 USD tažený likvidacemi shortů (The Block, 17. 12.)"
+        "Krytí shortů: likvidace ~313 mil. USD (BTC 171,6 mil., ETH 141,8 mil.; CoinDesk/CoinGlass, 19. 12.)",
+        "Konec šestidenní série odlivů z BTC ETF: 18. 12. +12,6 mil. USD (SoSoValue, CoinDesk)",
+        "Týdenní odliv z ETF přesto ~902 mil. USD, letos −7,55 mld. USD (Cointelegraph přes cryptonews.net)",
+        "Široký růst krypta: ETH +8,5 %, CoinDesk 20 +6,6 % (CoinDesk, 19. 12.)",
+        "Bank of Japan +0,25 b. b. na 1,5 % (Cointelegraph, 18. 12.)"
       ],
       "outlook": [
+        {
+          "source": "Aksel Kibar, CMT (cituje CoinDesk)",
+          "view": "„velmi možný“ odraz k 55 000–60 000 USD jako retest prolomené podpory",
+          "target": "55 000 – 60 000 USD",
+          "date": "2026-12-19",
+          "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+        },
+        {
+          "source": "Glassnode (cituje CoinDesk)",
+          "view": "páka je vůči velikosti trhu vysoká, pohyby oběma směry tak budou nejspíš zesílené",
+          "target": "",
+          "date": "2026-12-18",
+          "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+        },
+        {
+          "source": "Ted Pillows (cituje CryptoPotato)",
+          "view": "další překážka 48 000 USD; čistý průraz by otevřel pásmo 51 000–52 000 USD",
+          "target": "51 000 – 52 000 USD",
+          "date": "2026-12-19",
+          "url": "https://cryptopotato.com/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in"
+        },
+        {
+          "source": "Ali Martinez (cituje CryptoPotato)",
+          "view": "vidí důvody, proč už může být dno, ale varuje před týdny až měsíci konsolidace kolem 40 000 USD",
+          "target": "~40 000 USD (konsolidace)",
+          "date": "2026-12-19",
+          "url": "https://cryptopotato.com/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in"
+        },
         {
           "source": "Joel Kruger, LMAX Group (cituje The Block)",
           "view": "možné dvojité dno; potvrzení nad ~51 000 USD by podle něj otevřelo cestu přes 60 000 USD, klíčová hladina úterní maximum ~46 100 USD",
@@ -161,47 +189,42 @@
           "target": "",
           "date": "2026-12-16",
           "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge"
-        },
-        {
-          "source": "Markus Thielen, 10x Research (cituje CoinDesk)",
-          "view": "Nucené výprodeje skončily, dno 40 864 USD platí, dokud BTC drží nad touto úrovní; průraz pod ni by pohled zneplatnil",
-          "target": "podpora 40 864 USD",
-          "date": "2026-12-14",
-          "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000"
-        },
-        {
-          "source": "Ryan McMillin, Merkle Tree Capital (cituje Bloomingbit/Cointelegraph)",
-          "view": "na dno je brzy; prodejní tlak jen dočasně polevil, riziko propadu jako v roce 2022 považuje za omezené; další vývoj podle něj závisí na spotové poptávce a přítocích do ETF, odraz z krytí shortů nemusí vydržet",
-          "target": "",
-          "date": "2026-12-13",
-          "url": "https://en.bloomingbit.io/feed/news/126503"
-        },
-        {
-          "source": "QCP Capital (cituje CoinDesk)",
-          "view": "klíčové úrovně 45 000 a 50 000 USD; první odraz „kupuje čas“, ale neřeší zpřísňování Fedu ani bezpečnostní debatu; poptávka po putech 45 000 USD před expirací 25. 12.",
-          "target": "45 000 – 50 000 USD (pásmo)",
-          "date": "2026-12-12",
-          "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
-        },
-        {
-          "source": "Bitunix (cituje CoinDesk)",
-          "view": "zotavení zůstává zranitelné; udržitelný růst vyžaduje návrat nad odpor a lepší spotovou poptávku",
-          "target": "",
-          "date": "2026-12-12",
-          "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
         }
       ],
       "risks": [
-        "Pokračující odliv z ETF – šest dní v řadě (Cointelegraph, 18. 12.)",
+        "Odraz tažený likvidacemi shortů, ne spotovou poptávkou (CoinDesk, 19. 12.)",
+        "Vysoká páka – pohyby mohou být zesílené i směrem dolů (Glassnode, cituje CoinDesk)",
+        "Dolarový index na 21měsíčním maximu jako hlavní protivítr (Santiment, cituje CryptoPotato)",
+        "Týdenní odliv z ETF ~902 mil. USD i přes páteční příliv (SoSoValue)",
         "Zpřísňování měnové politiky (BoJ, ECB) a vysoké výnosy dluhopisů (Cointelegraph, Rio Times, 18. 12.)",
         "Pokračující odliv z ETF – držba fondů nejníž od května 2025 (Bitcoin.com News/CryptoQuant, 17. 12.)",
-        "Odraz tažený likvidacemi shortů, ne spotovou poptávkou (The Block, 17. 12.)",
-        "Těžaři prodávají zásoby (CleanSpark, CoinDesk 17. 12.)",
-        "Průraz pod 43 000 USD – blízko podpory 40 864 USD, pod kterou by podle 10x Research neplatil scénář dna (CoinDesk, 14.–16. 12.)",
-        "Silný dolar a jestřábí Fed (CoinDesk, 16. 12.)",
-        "Konec ztrátové série nemusí znamenat dno – v roce 2022 po obdobné sérii cena během dvou týdnů klesla o dalších ~40 % (Bloomingbit, 13. 12.)"
+        "Odraz tažený likvidacemi shortů, ne spotovou poptávkou (The Block, 17. 12.)"
       ],
       "headlines": [
+        {
+          "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts",
+          "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+          "source": "CoinDesk",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Is Bitcoin's Jump to $47K a Relief Bounce or Something Bigger? Analysts Weigh In",
+          "url": "https://cryptopotato.com/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in",
+          "source": "CryptoPotato",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Bitcoin trades above $47k as custody risks reshape crypto market",
+          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-47k-as-custody-risks-reshape-crypto-market-5096248",
+          "source": "Investing.com",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Spot Bitcoin ETFs log $7.55 billion in net outflows in 2026",
+          "url": "https://cryptonews.net/news/bitcoin/33924378/",
+          "source": "cryptonews.net (Cointelegraph)",
+          "date": "2026-12-19"
+        },
         {
           "title": "Bitcoin Rebounds Above $45K as Bank of Japan Raises Rates",
           "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high",
@@ -224,30 +247,6 @@
           "title": "U.S. Spot Bitcoin ETFs See $89.35 Million in Net Outflows",
           "url": "https://en.bloomingbit.io/feed/news/126863",
           "source": "Bloomingbit",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher",
-          "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
-          "source": "CoinDesk",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
-          "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
-          "source": "The Block",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears",
-          "url": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
-          "source": "The Block",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Bitcoin ETF Outflows Hit $1.06B as Holdings Sink to 19-Month Low",
-          "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etf-outflows-hit-1-06b-holdings-sink-19-month-low/",
-          "source": "Bitcoin.com News",
           "date": "2026-12-17"
         }
       ]
@@ -367,14 +366,17 @@
       "name": "Rheinmetall AG",
       "symbol": "RHM.DE",
       "mode": "claude",
-      "asOf": "2026-12-19",
-      "summary": "Rheinmetall v pátek 18. 12. 2026 dál oslaboval: na XETRA uzavřel na 776,40 € (−1,38 %), od pondělí asi −7 % a od začátku roku zhruba −50 % (aktiencheck). Ani nová zakázka nepomohla: Bundeswehr 17. 12. podepsal se společným podnikem Rheinmetallu a Diehl Defence (GIWS) rámcovou smlouvu na chytrou dělostřeleckou munici SMArt155 s možnou hodnotou v „vyšších jednotkách miliard €“; pevná je zatím jen první odvolávka za vyšší stovky milionů €, z toho na Rheinmetall připadají středně vysoké stovky milionů (ad-hoc-news). Podle aktiencheck trh čeká hlavně na to, jak rychle se zakázky (portfolio ~78 mld. €) promění v tržby a zisk – rámcová smlouva je strop, ne pevná objednávka.",
+      "asOf": "2026-12-20",
+      "summary": "Rheinmetall v pátek 18. 12. 2026 dál oslaboval: na XETRA uzavřel na 776,40 € (−1,38 %), od pondělí asi −7 % a od začátku roku zhruba −50 % (aktiencheck). Ani nová zakázka nepomohla: Bundeswehr 17. 12. podepsal se společným podnikem Rheinmetallu a Diehl Defence (GIWS) rámcovou smlouvu na chytrou dělostřeleckou munici SMArt155 s možnou hodnotou v „vyšších jednotkách miliard €“; pevná je zatím jen první odvolávka za vyšší stovky milionů €, z toho na Rheinmetall připadají středně vysoké stovky milionů (ad-hoc-news). Podle aktiencheck trh čeká hlavně na to, jak rychle se zakázky (portfolio ~78 mld. €) promění v tržby a zisk – rámcová smlouva je strop, ne pevná objednávka. Přehled týdne (ad-hoc-news, 19. 12.) přidává dohody s Alstomem o závodu v Kasselu (~450 zaměstnanců má přejít k Rheinmetallu) a záměr (LOI) s Port Tampa Bay na loděnici pro fregaty GMF140 na Floridě – americká objednávka ale zatím potvrzená není.",
       "drivers": [
         "SMArt155: rámcová smlouva Bundeswehru s GIWS (Rheinmetall + Diehl), možná hodnota ve vyšších jednotkách mld. €; první odvolávka ve vyšších stovkách mil. € (ad-hoc-news, aktiencheck, 18. 12.)",
         "Množství, termíny dodávek ani délka smlouvy nezveřejněny (aktiencheck, 18. 12.)",
         "Skepse trhu k převodu zakázek (~78 mld. €) na tržby po letošních sníženích výhledu (aktiencheck, 18. 12.)",
         "Odvolávka munice 155 mm za >1 mld. € z 17. 12. (RTTNews)",
-        "Rozpočtový výbor Bundestagu schválil obranné projekty za ~20 mld. € (Militarnyi, 17. 12.)"
+        "Rozpočtový výbor Bundestagu schválil obranné projekty za ~20 mld. € (Militarnyi, 17. 12.)",
+        "Kassel: dohody s Alstomem, ~450 zaměstnanců má přejít k Rheinmetallu (ad-hoc-news, 19. 12.)",
+        "Florida: LOI s Port Tampa Bay na loděnici pro fregaty GMF140, podmíněno rozhodnutím vlády USA (ad-hoc-news, 19. 12.)",
+        "Skyranger 35 pro mezinárodního zákazníka za vyšší desítky mil. € (ad-hoc-news, 19. 12.)"
       ],
       "outlook": [
         {
@@ -446,6 +448,12 @@
       ],
       "headlines": [
         {
+          "title": "Rheinmetall's Busy Week: A Kassel Handover, a Florida Shipyard MOU and a Stack of Bundeswehr Call-Offs",
+          "url": "https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/rheinmetall-s-busy-week-a-kassel-handover-a-florida-shipyard-mou-and-a-stack-of-bundeswehr-call-offs/70689603",
+          "source": "ad-hoc-news",
+          "date": "2026-12-19"
+        },
+        {
           "title": "Rheinmetall-Aktie: Bund vergibt Milliarden-Rahmenvertrag für SMArt155",
           "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/rheinmetall-aktie-bund-vergibt-milliarden-rahmenvertrag-fuer-smart155/70686764",
           "source": "ad-hoc-news",
@@ -486,12 +494,6 @@
           "url": "https://militarnyi.com/en/news/germany-allocates-20-billion-to-defense/",
           "source": "Militarnyi",
           "date": "2026-12-17"
-        },
-        {
-          "title": "Warum fällt die Rheinmetall-Aktie heute? Rüstungswerte geben Vortagesplus ab",
-          "url": "https://aktiencheck.de/artikel/warum-faellt-rheinmetall-aktie-heute-16-dezember-2026",
-          "source": "aktiencheck",
-          "date": "2026-12-16"
         }
       ]
     }
