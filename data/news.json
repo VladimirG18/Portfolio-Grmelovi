@@ -1,14 +1,15 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T10:53:21+00:00",
+  "updatedAt": "2026-12-21T04:12:02+00:00",
   "entries": {
     "BY6.DE": {
       "name": "BYD Company Limited",
       "symbol": "BY6.DE",
-      "mode": "auto",
-      "asOf": "2026-12-20",
-      "summary": "BYD v pátek 18. 12. 2026 v Německu dál mírně ztrácel: večer 6,58 € (−0,86 %; Börse Express), na Tradegate 6,53 €, přes den minimum ~6,48 € – blízko 52týdenního dna 6,26–6,30 €; za měsíc −10,6 %, za rok −36 %. Trh dál tíží americký zákon zakazující čínským automobilkám prodej i výrobu v USA do roku 2042 (čeká na podpis prezidenta) a podle sharedeals.de i ztráta podílu v Číně při malé přítomnosti v Evropě. Goldman Sachs podle Börse Express ponechala doporučení koupit s cílem 91 HKD, ale snížila odhady zisku 2026–2028 o 5–12 % (omezení EU pro plug-in hybridy, nižší vratky exportní daně v Číně).",
+      "mode": "claude",
+      "asOf": "2026-12-21",
+      "summary": "BYD v pátek 18. 12. 2026 v Německu dál mírně ztrácel: večer 6,58 € (−0,86 %; Börse Express), na Tradegate 6,53 €, přes den minimum ~6,48 € – blízko 52týdenního dna 6,26–6,30 €; za měsíc −10,6 %, za rok −36 %. Trh dál tíží americký zákon zakazující čínským automobilkám prodej i výrobu v USA do roku 2042 (čeká na podpis prezidenta) a podle sharedeals.de i ztráta podílu v Číně při malé přítomnosti v Evropě. Goldman Sachs podle Börse Express ponechala doporučení koupit s cílem 91 HKD, ale snížila odhady zisku 2026–2028 o 5–12 % (omezení EU pro plug-in hybridy, nižší vratky exportní daně v Číně). Americký zákon (Connected Vehicle Security Act) prošel Senátem jednomyslně a Sněmovnou 405:7; senátor Moreno čeká podpis prezidenta „možná už v pondělí“ 21. 12., Bílý dům to nepotvrdil (CNBC, 17. 12.). Za víkend nové zprávy k firmě nevyšly.",
       "drivers": [
+        "Connected Vehicle Security Act: Sněmovna 405:7, Senát jednomyslně; zákaz aut z Číny aj. nejméně do 2042, podpis možná 21. 12. (CNBC, 17. 12.)",
         "Americký zákaz čínských aut a propojené techniky do 2042 – schválen oběma komorami, čeká na podpis (Yahoo News, 17. 12.; sharedeals.de, 18. 12.)",
         "Goldman Sachs: koupit, cíl 91 HKD, odhady zisku 2026–2028 −5 až −12 % (Börse Express, 18. 12.)",
         "Ztráta tržního podílu v Číně při rostoucí konkurenci (sharedeals.de přes FinanzNachrichten, 18. 12.)",
@@ -71,6 +72,12 @@
       ],
       "headlines": [
         {
+          "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+          "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+          "source": "CNBC",
+          "date": "2026-12-17"
+        },
+        {
           "title": "Boyd Gaming (BYD) Stock May Trade At A 49% Discount After Debt Refinance - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQl9NZnRUOVFRQWkxVFQ5VU5Oa1E4bjlPWWxIZHBPR2l2T3NlT3ptVmltbUhnSmZadEZQSUxmN1Y0Nmk3ajV4U1FZQnNNV0ZVWWtZcWZuTkdqd0hZei1fSVJtVVpHczFCVU12dXVzMlhSRnFidnZlY0hjUm8tUFRERVB5Y29RMXJsZUhZVU13blB0eGtX?oc=5",
           "source": "Yahoo Finance",
@@ -111,12 +118,6 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa0wyTUZLZzNZd2NiMXhPQjJwamFYT1FTWGk2TldDOTFUbHQya1YtbzM3dW91X1JXb0RKWHNiM25SUUx1c25uWXFENjZ2cy1kWVVZdm5obHdvdlNmWGZaTnZMUU1Fa2NSNmYtX3cxMU83OVNsQ2tNdllvT1ZOWVlhaDRETHhWWXZzaVNhUEZSNXpjNVpyUWVybUQyNjV1dWZtMi04?oc=5",
           "source": "Bloomberg",
           "date": "2026-12-17"
-        },
-        {
-          "title": "BYD and Kim Long Motor open $130m battery plant in Vietnam - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQjJpVlBxbUxiTnp2NUMtVmZmR3FLQy1qd3JjNGk2WE5hWXlmMmN3QmhLdzRvMFRCZXpHSW9rWldqT0tROWdBWjhIZzBKbFhmcFVUM1pjMTZ3S0JUWGRwTGdoZWUzWjFRVlpra0liZGxVVk9oV3BOWDRramk4dDJIaldCb1FXeDg?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-12-17"
         }
       ]
     },
@@ -124,14 +125,15 @@
       "name": "Bitcoin",
       "symbol": "bitcoin",
       "mode": "claude",
-      "asOf": "2026-12-20",
-      "summary": "Bitcoin v sobotu 19. 12. 2026 vyskočil o víc než 6 % za 24 h nad 47 000 USD (CoinDesk); Investing.com uvádí ráno 47 082 USD (+5 %). Podle CoinDesku šlo hlavně o krytí krátkých pozic: zlikvidováno ~171,6 mil. USD shortů na BTC a ~141,8 mil. USD na ETH (CoinGlass), přičemž otevřené pozice v BTC klesly. Spotové BTC ETF v pátek 18. 12. po šesti dnech odlivů přijaly malých +12,6 mil. USD (SoSoValue), týden přesto skončil odlivem ~902 mil. USD a letos je to −7,55 mld. USD. Sentiment zůstává v „extrémním strachu“ (Fear & Greed 7denní průměr na 10letém minimu, cituje CryptoPotato) a analytici se přou, zda jde o úlevový odraz, nebo obrat.",
+      "asOf": "2026-12-21",
+      "summary": "Bitcoin o víkendu většinu sobotního skoku udržel, ale na nový růst nenavázal: v neděli 20. 12. 2026 se podle crypto.news obchodoval kolem 46 236 USD (−1,6 % za 24 h) poté, co přes víkend vystoupal až k ~47 500 USD; za týden je mírně v minusu. Pokles se podle crypto.news časově sešel s debatou o kryptografické bezpečnosti bitcoinu po matematickém článku OpenAI z 19. 12. – sám článek ale podle zdroje žádnou metodu prolomení klíčů bitcoinu neukazuje – a s pokračujícími odlivy z amerických spotových ETF (−902,4 mil. USD za týden do 18. 12.). Pozornost se teď stáčí k vánoční expiraci opcí 25. 12. za ~12 mld. USD (Bitcoin.com News).",
       "drivers": [
-        "Krytí shortů: likvidace ~313 mil. USD (BTC 171,6 mil., ETH 141,8 mil.; CoinDesk/CoinGlass, 19. 12.)",
-        "Konec šestidenní série odlivů z BTC ETF: 18. 12. +12,6 mil. USD (SoSoValue, CoinDesk)",
-        "Týdenní odliv z ETF přesto ~902 mil. USD, letos −7,55 mld. USD (Cointelegraph přes cryptonews.net)",
-        "Široký růst krypta: ETH +8,5 %, CoinDesk 20 +6,6 % (CoinDesk, 19. 12.)",
-        "Bank of Japan +0,25 b. b. na 1,5 % (Cointelegraph, 18. 12.)"
+        "Víkend: maximum ~47 500 USD, v neděli zpět ~46 200 USD (crypto.news, 20. 12.)",
+        "Debata o bezpečnosti kryptografie po článku OpenAI z 19. 12.; zdroj uvádí, že článek neukazuje způsob, jak získat soukromé klíče (crypto.news, 20. 12.)",
+        "BitGo: prémie za opční ochranu proti poklesu nad úrovněmi z doby krachu FTX; podle BitGo samotné ceny opcí příčinu neprokazují (cituje crypto.news, 20. 12.)",
+        "Odliv ze spotových BTC ETF −902,4 mil. USD za týden do 18. 12. (crypto.news; SoSoValue přes CoinDesk)",
+        "Expirace opcí 25. 12. ~12 mld. USD (Deribit ~10 mld.), největší otevřené pozice put 40 000 USD a call 80 000 USD (Bitcoin.com News/Coinglass, 20. 12.)",
+        "Sobotní skok nad 47 000 USD tahalo krytí shortů – likvidace ~171,6 mil. USD na BTC (CoinDesk/CoinGlass, 19. 12.)"
       ],
       "outlook": [
         {
@@ -192,15 +194,26 @@
         }
       ],
       "risks": [
+        "Vánoční expirace opcí (~12 mld. USD) může zvýšit kolísání; max pain 56–62 tis. USD zdroj výslovně nepovažuje za předpověď (Bitcoin.com News, 20. 12.)",
+        "Pokračující odlivy z ETF (crypto.news, 20. 12.)",
+        "Vysoká páka vůči velikosti trhu – pohyby oběma směry mohou být zesílené (Glassnode přes CoinDesk, 18. 12.)",
         "Odraz tažený likvidacemi shortů, ne spotovou poptávkou (CoinDesk, 19. 12.)",
         "Vysoká páka – pohyby mohou být zesílené i směrem dolů (Glassnode, cituje CoinDesk)",
-        "Dolarový index na 21měsíčním maximu jako hlavní protivítr (Santiment, cituje CryptoPotato)",
-        "Týdenní odliv z ETF ~902 mil. USD i přes páteční příliv (SoSoValue)",
-        "Zpřísňování měnové politiky (BoJ, ECB) a vysoké výnosy dluhopisů (Cointelegraph, Rio Times, 18. 12.)",
-        "Pokračující odliv z ETF – držba fondů nejníž od května 2025 (Bitcoin.com News/CryptoQuant, 17. 12.)",
-        "Odraz tažený likvidacemi shortů, ne spotovou poptávkou (The Block, 17. 12.)"
+        "Dolarový index na 21měsíčním maximu jako hlavní protivítr (Santiment, cituje CryptoPotato)"
       ],
       "headlines": [
+        {
+          "title": "Bitcoin price slides alongside Ethereum and XRP amid renewed AI security fears",
+          "url": "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/",
+          "source": "crypto.news",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "Bitcoin Derivatives Traders Face a $12 Billion Christmas Reckoning",
+          "url": "https://news.bitcoin.com/market-updates/bitcoin-derivatives-traders-face-a-12-billion-christmas-reckoning",
+          "source": "Bitcoin.com News",
+          "date": "2026-12-20"
+        },
         {
           "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts",
           "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
@@ -236,18 +249,6 @@
           "url": "https://crypto.news/bank-of-japan-raises-rates-to-1-5-as-bitcoin-slips-below-45000/",
           "source": "crypto.news",
           "date": "2026-12-18"
-        },
-        {
-          "title": "Current price of Bitcoin for Dec. 18, 2026",
-          "url": "https://fortune.com/article/price-of-bitcoin-12-18-2026/",
-          "source": "Fortune",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "U.S. Spot Bitcoin ETFs See $89.35 Million in Net Outflows",
-          "url": "https://en.bloomingbit.io/feed/news/126863",
-          "source": "Bloomingbit",
-          "date": "2026-12-17"
         }
       ]
     },
