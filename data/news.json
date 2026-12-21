@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T04:12:02+00:00",
+  "updatedAt": "2026-12-21T13:05:56+00:00",
   "entries": {
     "BY6.DE": {
       "name": "BYD Company Limited",
@@ -256,7 +256,7 @@
       "name": "Thales SA",
       "symbol": "HO.PA",
       "mode": "auto",
-      "asOf": "2026-12-20",
+      "asOf": "2026-12-21",
       "summary": "Thales se v pátek 18. 12. 2026 po dvou dnech poklesu odrazil: uzavřel na 268,70 € (+1,51 %) při slabém objemu (~0,4× medián 20 sezení), v pozitivně naladěném Paříži (CAC 40 ~+0,9 %). Vlastní důvod pohybu zdroj neuvádí. Za měsíc je akcie +18,25 %, za týden −1,36 %; RSI 68 se blíží překoupenosti a odpor zůstává na 273,50 € (Idéal Investisseur). Z posledních dní: radary GM200 MM/C pro Nizozemsko a Belgii a simulátor pro protiminové drony Royal Navy (17. 12.).",
       "drivers": [
         "Odraz s trhem – CAC 40 ~+0,9 %, objem podprůměrný (Idéal Investisseur, 18. 12.)",
@@ -314,9 +314,21 @@
       ],
       "headlines": [
         {
+          "title": "Defense: Denmark boosts SAMP/T orders, benefiting Thales and MBDA - marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFoxSDVyOHVjOGZ5b1FsZkRGbS1XUEUyVnV6NHN6emxvUFBmVl83VlVZRWZ1U21PaU1yYVdVaDJEMUJoS2ZILThCZzE3RzJkY3RTQk9rdDhaSlR0cGRIV3A0SDZXX2xkVHZMLWY4RGpJNUJpUFVHZTdCUXlOSnExa3NfNVVmOUpJT3JuR081RDJRdTEtTGJoaFE4OXpRS2ZVdndoVWs3N2t3M0JMaGQ5b2U0eWRHV0U?oc=5",
+          "source": "marketscreener.com",
+          "date": "2026-12-21"
+        },
+        {
           "title": "Europe Public Infrastructure Safety Market Forecast to Grow from $1.35 Billion (2025) to $9.18 Billion by 2035, Profiling Siemens, Thales, Honeywell & 6 Other Key Players",
           "url": "https://finance.yahoo.com/technology/articles/europe-public-infrastructure-safety-market-214400731.html?.tsrc=rss",
           "source": "Yahoo Finance",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Netherlands orders additional Thales' GM200 MM/C radar systems with Belgium - Janes Defence Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVUhFTDVhNzVaYlRHbFJqODZja1Q5dEhJWEtuc1c0M0k5NGNhZU04YWVmTWp6WDB2NjN0Nk5ZZU5xUzBkQUNtZVZpMHpMcnhlS05OUXE0djQ0MGlad3FHekFNb29pQ0hJVkx1YmFVM0VWcDFVRzRMRmZoTEV5QzRGRTlOVDBabTlVeEpxOFNwSjItWHJFZUVEYlU3cHZZUmVOaFh3dWJxSk5XajJpU3dubFJuYkhtb1RqQlhPN2V2SXFLcTl6Mi1raUVJUDFIaUhvVEx2WEczUFFPbE1z?oc=5",
+          "source": "Janes Defence Intelligence",
           "date": "2026-12-18"
         },
         {
@@ -348,26 +360,14 @@
           "url": "https://finance.yahoo.com/technology/articles/land-based-c4isr-global-strategic-144600467.html?.tsrc=rss",
           "source": "Yahoo Finance",
           "date": "2026-12-16"
-        },
-        {
-          "title": "Google Strengthens European Cloud Presence With German Deal",
-          "url": "https://finance.yahoo.com/technology/articles/google-strengthens-european-cloud-presence-135153145.html?.tsrc=rss",
-          "source": "Yahoo Finance",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Thales S.A. (HO.PA) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4teHFJdUplUGFyd290amdCVFB3NjRNQmxVYVd1OFo4WlpYVFJlZGVtYjA4eWJESnd0WkRPQTl1Skl2NGhIeDNQZXBEOURsejlGcVQwVG9XeWlYOTQ?oc=5",
-          "source": "Yahoo! Finance Canada",
-          "date": "2026-12-11"
         }
       ]
     },
     "RHM.DE": {
       "name": "Rheinmetall AG",
       "symbol": "RHM.DE",
-      "mode": "claude",
-      "asOf": "2026-12-20",
+      "mode": "auto",
+      "asOf": "2026-12-21",
       "summary": "Rheinmetall v pátek 18. 12. 2026 dál oslaboval: na XETRA uzavřel na 776,40 € (−1,38 %), od pondělí asi −7 % a od začátku roku zhruba −50 % (aktiencheck). Ani nová zakázka nepomohla: Bundeswehr 17. 12. podepsal se společným podnikem Rheinmetallu a Diehl Defence (GIWS) rámcovou smlouvu na chytrou dělostřeleckou munici SMArt155 s možnou hodnotou v „vyšších jednotkách miliard €“; pevná je zatím jen první odvolávka za vyšší stovky milionů €, z toho na Rheinmetall připadají středně vysoké stovky milionů (ad-hoc-news). Podle aktiencheck trh čeká hlavně na to, jak rychle se zakázky (portfolio ~78 mld. €) promění v tržby a zisk – rámcová smlouva je strop, ne pevná objednávka. Přehled týdne (ad-hoc-news, 19. 12.) přidává dohody s Alstomem o závodu v Kasselu (~450 zaměstnanců má přejít k Rheinmetallu) a záměr (LOI) s Port Tampa Bay na loděnici pro fregaty GMF140 na Floridě – americká objednávka ale zatím potvrzená není.",
       "drivers": [
         "SMArt155: rámcová smlouva Bundeswehru s GIWS (Rheinmetall + Diehl), možná hodnota ve vyšších jednotkách mld. €; první odvolávka ve vyšších stovkách mil. € (ad-hoc-news, aktiencheck, 18. 12.)",
@@ -449,52 +449,52 @@
       ],
       "headlines": [
         {
-          "title": "Rheinmetall's Busy Week: A Kassel Handover, a Florida Shipyard MOU and a Stack of Bundeswehr Call-Offs",
-          "url": "https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/rheinmetall-s-busy-week-a-kassel-handover-a-florida-shipyard-mou-and-a-stack-of-bundeswehr-call-offs/70689603",
-          "source": "ad-hoc-news",
-          "date": "2026-12-19"
+          "title": "Rheinmetall Names New CFO - marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkJFTk9wS29GS3AzN19IME5oTm9zSlByTUFIRTlpMVNNOFItZXdIUWVHYjl0cHB4aHZkd3YyU2dWcGNwZjFpTlRwRThUSEd0XzBzRXdlYXZBUUFWZ19UYVBhbzM3MEt6VUEtZHdITGROX3h6c09PcmF2NDE4SXFGeGJZTVM?oc=5",
+          "source": "marketscreener.com",
+          "date": "2026-12-21"
         },
         {
-          "title": "Rheinmetall-Aktie: Bund vergibt Milliarden-Rahmenvertrag für SMArt155",
-          "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/rheinmetall-aktie-bund-vergibt-milliarden-rahmenvertrag-fuer-smart155/70686764",
-          "source": "ad-hoc-news",
-          "date": "2026-12-18"
+          "title": "3 European Defense Stocks Retail Investors Are Watching For Backlog Driven Growth",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-european-defense-stocks-retail-110659249.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "date": "2026-12-21"
         },
         {
-          "title": "Rheinmetall und Diehl: Milliarden-Rahmenvertrag für Munition – leitet er die Wende ein?",
-          "url": "https://aktiencheck.de/artikel/rheinmetall-und-diehl-milliarden-rahmenvertrag-fuer-munition-leitet-er-die",
-          "source": "aktiencheck",
-          "date": "2026-12-18"
+          "title": "Rheinmetall hires new CFO - marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQk5JX3pwdWRmYkV0cVNNdEpQTlp0elFZdk80ZGFFN1lmaWFXNkdOU0ZKLUNWVUlfWFB2MU14d3ZkamZ4Y0RhT1U2UlVYN0xMRnNlaDB4c3BIY2dFb1lKWW5ERnVPTGZxX1lrN0NDVl9tYWZQQ0RCUzNadjdoNldQUTZrSTg?oc=5",
+          "source": "marketscreener.com",
+          "date": "2026-12-21"
         },
         {
-          "title": "Rheinmetall Secures Over €1 Bln Artillery Ammunition Order From Bundeswehr",
-          "url": "https://www.rttnews.com/3724115/rheinmetall-secures-over-1-bln-artillery-ammunition-order-from-bundeswehr.aspx",
-          "source": "RTTNews",
-          "date": "2026-12-17"
+          "title": "Rheinmetall to Get New CFO - www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSVJxOFo0UDdVcGpzNGR3TnBuYmE4Si1DWE5YX0U4TmkyNG5zMDNBd0xWeDlGOHlDZDV2dXNXVmxkeVIxaktwc3JMbjhDbkZlc2R2Z29Bcko1ZTVWa0pTaTU2R0JNSHl4MERGMm45YXQ3NUFTdnloNkkyTG4zRVVlY2t3cHY3QQ?oc=5",
+          "source": "www.marketscreener.com",
+          "date": "2026-12-21"
         },
         {
-          "title": "Rheinmetall erhält Bundeswehr-Abruf für 155-mm-Artilleriemunition über mehr als eine Milliarde Euro",
-          "url": "https://de.marketscreener.com/boerse-nachrichten/rheinmetall-erhaelt-bundeswehr-abruf-fuer-155-mm-artilleriemunition-ueber-mehr-als-eine-milliarde-euro-ce7850ddd88bff22",
-          "source": "MarketScreener",
-          "date": "2026-12-17"
+          "title": "Rheinmetall CFO to leave earlier, successor comes from TK Elevator - www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbVVFYmVQUHVWVXpxM05pZDIzSEduZ1N0T01KQml4QVIxYmxSN2FFd0hDVjRoeG5vRFBjT1hBc1l0eXVWc09NcmZqMGhpTmx3Mng0WFlhYzhGczJOT1NrZ28zUnlYNGhUdnMwQ2ZsUllVZzFMZ3JpYVJTaDF6UU1HeDh5OFFrcktTY2hmSDVzSk9QVmZ4dU9UMkd0dWhaSzN6ZWRCNUhjU2dmdEFfeGZWcTZ0UlJraVpHaUE?oc=5",
+          "source": "www.marketscreener.com",
+          "date": "2026-12-21"
         },
         {
-          "title": "Rheinmetall-Aktie: Was für Prognosen!",
-          "url": "https://www.finanztrends.de/news/rheinmetall-aktie-was-fuer-prognosen/",
-          "source": "finanztrends",
-          "date": "2026-12-17"
+          "title": "Rheinmetall Names Philipp Mueller as Next Finance Chief - marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUVZJbXBtVzl4Yk96RHVhYS1aSncwZ2pJR05HUDU1a1dWcE5FTDFHUTlqajA1NmdyWUMyRmVyWjF2Vi1wQTBXNlZkU1FELTNQM1ZVQjNyZXlya2lpa3BHVzhoU0N2ZnhlQ1FQcF9TeUJuMS1hR1pRaEFYU2Y5czNLYWI3UU5wNWY2cWNKUS11UmpPaUl1ZGNhRzMzY2NweFdVTVBWZnFsMUxuSGY4?oc=5",
+          "source": "marketscreener.com",
+          "date": "2026-12-21"
         },
         {
-          "title": "Dutch Shipbuilder Damen Files €1.9 Billion Lawsuit Against Germany Over F126 Frigates",
-          "url": "https://www.marineinsight.com/damen-lawsuit-germany-f126-frigate/",
-          "source": "Marine Insight",
-          "date": "2026-12-17"
+          "title": "Rheinmetall: CFO Neumann will not renew contract, Philipp E. Müller named successor - marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbFNqVEo1SGxDQ2l3RkVzcmIycUVyTFhJU1RKRTZBU0otXzllcU1MUFpQaEZ2Z1RhZW5TVkRQa0Z0M05DUDMyVzFsNVdXTUtJVld3ejNTa1JkMFVubTVPdmFjX01sRmsxb2h6Rzh1ZnNIUXBiRnRMVEZrZThZaEV5Vi0yVkdfcmtvMXNLUVlaNkFHVlFhRktTazRpVzR0d2pJX2Q3Z19JQ2FHN2VxdUJVb21JcTRMSHhaYjlTc3Z5Q2Fic042b0VwcWMtZlR0QQ?oc=5",
+          "source": "marketscreener.com",
+          "date": "2026-12-21"
         },
         {
-          "title": "Germany Allocates Over €20 Billion to 15 Defense Projects, Including Leopard 2 Tanks",
-          "url": "https://militarnyi.com/en/news/germany-allocates-20-billion-to-defense/",
-          "source": "Militarnyi",
-          "date": "2026-12-17"
+          "title": "Rheinmetall says CFO Klaus Neumann will not renew his contract for personal reasons, with a handover no later than July 1, 2027 - marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQXzZfVkZSdHdYYmNFYVdFZG1jSnBxMW1aOE56TTBSVXhia2FuLUhHb2JuRFFaaTdOOTY3YXJhTlFHaFZGanBzUEl5SUI1UmZCaHp5WG9GVWxnUE00VXBBU2hVSDNTNlVma3E2ZXR0TUx1eEdBRE5LSzdRcHgyLWdqNzB4STVDZFBzRmNZZjZHd0F6YkVFYTRvWG1UQl9hOVBUUlZDLXJrSTcxUHBlQmNoYUJEcW1KcDI0UHg2bWZCUGZTbVdrVC0wdWtXSDZnbUc3NERHY3djTVhkZUs4ZnJ6alg5bWJBYnM?oc=5",
+          "source": "marketscreener.com",
+          "date": "2026-12-21"
         }
       ]
     }
