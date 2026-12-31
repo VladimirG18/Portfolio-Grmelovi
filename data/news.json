@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T04:13:49+00:00",
+  "updatedAt": "2026-12-31T04:13:37+00:00",
   "entries": {
     "BY6.DE": {
       "name": "BYD Company Limited",
       "symbol": "BY6.DE",
       "mode": "claude",
-      "asOf": "2026-12-30",
-      "summary": "BYD ve středu 30. 12. 2026 v Hongkongu dopoledne místního času rostl o 4,4 % na 58,15 HKD; v úterý ve Frankfurtu skončil na 6,86 € (+3,7 %; Yahoo Finance). Růst přišel poté, co Čína 29. 12. oznámila dotace na elektromobily a plug-in hybridy pro rok 2027, nově i pro kupce bez starého auta; rostly i další čínské automobilky. Podle Deutsche Bank patří BYD ke třem značkám, kterým to pomůže nejvíc. Domácí trh ale zůstává slabý.",
+      "asOf": "2026-12-31",
+      "summary": "BYD ve středu 30. 12. 2026 v Hongkongu zavřel na 59,25 HKD (+6,4 %) a ve čtvrtek dopoledne přidal další asi 1 % na 59,85 HKD; ve Frankfurtu skončil rok na 7,01 € (+2,3 %; Yahoo Finance). Růst táhnou čínské dotace na elektromobily a plug-in hybridy pro rok 2027, nově i bez odevzdání starého auta. Morgan Stanley ale varuje, že může být krátkodobý, protože leden bude slabý. Úřady zároveň u BYD a dalších firem kontrolovaly, zda včas platí dodavatelům.",
       "drivers": [
         "Čína 2027: nově dotace 6 % z ceny (nejvýš 13 000 RMB) i na přímý nákup elektromobilu či plug-in hybridu; při sešrotování starého auta zůstává až 20 000 RMB, při výměně až 15 000 RMB. Benzinová auta z programu vypadla (CnEVPost, 29. 12.)",
+        "Kontrola plateb: ministerstvo průmyslu a úřad pro dohled nad trhem prověřily na místě BYD, Seres, SAIC a dva výrobce baterií; výsledky nezveřejnily. BYD v červnu 2025 slíbil platit do 60 dnů, údaje za rok 2026 musí odevzdat do 31. 1. 2027 (CnEVPost, 30. 12.)",
+        "USA: zákaz čínských aut schválil Kongres 17. 12. (Sněmovna 405:7), k 30. 12. stále čekal na podpis prezidenta (Fortune, 30. 12.)",
         "Pickupy jsou v dotacích poprvé; BYD na tom má podle Deutsche Bank vydělat víc než Geely a GWM (CnEVPost, 30. 12.)",
-        "Denza Z: elektrický supersport je v Číně v prodeji od 539 900 RMB, o 140 100 RMB levněji, než zněla předprodejní cena (CnEVPost, 29. 12.)",
-        "USA: manažerka BYD Stella Li v pořadu 60 Minutes řekla, že by Amerika měla BYD pozvat, aby tam auta vyráběl (CBS, 27. 12.). Zákaz čínských aut Kongres schválil (Sněmovna 405:7, 17. 12.); podpis prezidenta se ani 28. 12. nepodařilo doložit",
         "Szeged: výroba má začít v roce 2027, podle místních úřadů chybí povolení i ke zkušebnímu provozu; baterie, motory a elektronika budou zpočátku z Číny. BYD zvažuje další dva závody v Evropě, jeden ve Francii (Bloomberg přes ad-hoc-news, 29. 12.)",
         "Horizon Robotics: BYD upíše 113,4 mil. nových akcií za ~390 mil. HKD, s opčními listy až ~780 mil. HKD; podmínkou je souhlas akcionářů Horizonu. Obě firmy podepsaly i pětiletou rámcovou spolupráci (CnEVPost, 27. 12.)",
         "Rychlonabíjení: 3 000 stanic pokrývá skoro polovinu dálničních odpočívadel, do konce roku 2027 mají být pokryta téměř všechna; celá síť měla k 25. 12. 31 894 nabíjecích konektorů ve 356 městech (CnEVPost, 26. 12.)",
@@ -23,6 +23,20 @@
         "Vývoz: letos podle odhadu ~1,9 mil. aut, o 600 000 víc, než se čekalo na začátku roku (Börse Express, 26. 12.)"
       ],
       "outlook": [
+        {
+          "source": "Morgan Stanley (cituje aktiencheck)",
+          "view": "BYD řadí k možným vítězům dotací a v roce 2027 čeká v Číně prodej 12,5 mil. elektrifikovaných aut (+13 %). Leden ale podle nich bude slabý a růst automobilek může být krátkodobý; cílovou cenu článek neuvádí",
+          "target": "",
+          "date": "2026-12-30",
+          "url": "https://aktiencheck.de/artikel/byd-aktie-morgan-stanley-warnt-vor-januar-flaute"
+        },
+        {
+          "source": "CLSA (cituje aktiencheck)",
+          "view": "high conviction outperform; dotace mají zvýšit podíl elektrifikovaných aut, celkový trh ale nemusí růst stejně rychle",
+          "target": "73 HKD",
+          "date": "2026-12-30",
+          "url": "https://aktiencheck.de/artikel/byd-aktie-clsa-nennt-kursziel-73-hongkong-dollar"
+        },
         {
           "source": "Deutsche Bank – Wang Bin (cituje CnEVPost)",
           "view": "z dotací 2027 nejvíc vytěží Xpeng, po něm Leapmotor a BYD. Domácí prodej aut v Číně přesto čeká o 3 % nižší, zahraniční o 22 % vyšší; cílovou cenu článek neuvádí",
@@ -81,7 +95,8 @@
         }
       ],
       "risks": [
-        "Čínský trh: maloobchodní prodej elektrifikovaných aut má v prosinci klesnout o 7,3 %, dvanáctý měsíc v řadě; za celý rok 2026 o 11,2 % (odhad CPCA přes CnEVPost, 29. 12.)",
+        "Čínský trh: maloobchodní prodej elektrifikovaných aut byl 1.–27. 12. o 6 % nižší než před rokem, všech osobních aut o 17 % nižší (CPCA přes CnEVPost, 30. 12.); za celý prosinec CPCA čeká u elektrifikovaných −7,3 %",
+        "Rozpočet dotací na rok 2027 zatím není znám; Morgan Stanley připouští, že se výplaty mohou během roku dočasně zastavit (aktiencheck, 30. 12.)",
         "Dotace: podrobné podmínky zatím chybějí a skutečný dopad na nich závisí (CPCA přes CnEVPost, 29. 12.)",
         "Horizon Robotics: většina ustanovení rámcové spolupráce je nezávazná a konkrétní projekty zatím smluvně potvrzené nejsou (ad-hoc-news, 28. 12.)",
         "Jízda ve městě u God's Eye C: roční záruka odpovědnosti za nehody platí jen pro dražší verze A a B, ne pro C (CnEVPost, 27. 12.)",
@@ -94,6 +109,24 @@
         "Gijón: ~255 aut shořelo, ~70 dalších je poškozených; BYD vyslal na místo delegaci (ad-hoc-news, 23. 12.)"
       ],
       "headlines": [
+        {
+          "title": "China's MIIT inspects supplier payment practices at BYD, Seres, SAIC, Sunwoda, and CALB",
+          "url": "https://cnevpost.com/2026/12/30/china-miit-inspects-supplier-payment-byd-seres-saic-sunwoda-calb/",
+          "source": "CnEVPost",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "BYD Aktie: Morgan Stanley warnt vor Januar-Flaute",
+          "url": "https://aktiencheck.de/artikel/byd-aktie-morgan-stanley-warnt-vor-januar-flaute",
+          "source": "aktiencheck",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "China NEV retail sales fall 6% year-on-year in December 1-27, penetration at 69.5%",
+          "url": "https://cnevpost.com/2026/12/30/china-nev-retail-dec-1-27-2026/",
+          "source": "CnEVPost",
+          "date": "2026-12-30"
+        },
         {
           "title": "Deutsche Bank names Xpeng top beneficiary of China's 2027 NEV subsidy policy, followed by Leapmotor and BYD",
           "url": "https://cnevpost.com/2026/12/30/db-names-xpeng-top-beneficiary-china-2027-nev-subsidy-policy/",
@@ -123,24 +156,6 @@
           "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/byd-s-horizon-robotics-bet-real-money-optional-technology-and-a-subsidy-tailwind/70709779",
           "source": "ad-hoc-news",
           "date": "2026-12-29"
-        },
-        {
-          "title": "BYD Denza Z hits Chinese market after setting Nürburgring production EV lap record",
-          "url": "https://cnevpost.com/2026/12/29/byd-denza-z-hits-chinese-market/",
-          "source": "CnEVPost",
-          "date": "2026-12-29"
-        },
-        {
-          "title": "BYD's Free City-Assist Rollout Is Not the Number Jefferies Is Watching",
-          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/byd-s-free-city-assist-rollout-is-not-the-number-jefferies-is-watching/70705151",
-          "source": "ad-hoc-news",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "Schwache Autowerte: Auch BYD gibt nach",
-          "url": "https://www.wallstreet-online.de/nachricht/21893685-ruecksetzer-schwache-autowerte-byd",
-          "source": "wallstreet-online",
-          "date": "2026-12-28"
         }
       ]
     },
@@ -148,34 +163,36 @@
       "name": "Bitcoin",
       "symbol": "bitcoin",
       "mode": "claude",
-      "asOf": "2026-12-30",
-      "summary": "Bitcoin stál 30. 12. 2026 ve 4:11 UTC asi 47 700 USD (−3 % za 24 h; CoinGecko). V úterý vystoupal na 49 258 USD, zisk ale neudržel. Jednu jasnou příčinu zdroje neuvádějí; zmiňují růst výnosů amerických dluhopisů, nejistotu po úderech na Kubu a čekání na zápis z prosincového zasedání Fedu, který vyjde dnes. Do ETF naopak tři obchodní dny po sobě peníze přitékaly.",
+      "asOf": "2026-12-31",
+      "summary": "Bitcoin v noci na 31. 12. 2026 vyskočil přes 50 000 USD a ve 4:12 UTC stál asi 51 200 USD (+7 % za 24 h; CoinGecko); maximum 51 657 USD je nejvýš za téměř čtyři týdny. Růst přišel krátce poté, co se vývojáři sblížili na podobě ochrany před kvantovými počítači (návrh Waystone). Příčinná souvislost je pravděpodobná, ale nedoložená. Pohyb zesílilo nucené uzavírání sázek na pokles. Zápis Fedu přitom vyzněl přísně.",
       "drivers": [
+        "Waystone: vývojář Matt Corallo 30. 12. oznámil, že návrh nově dovolí používat i dosavadní křivku secp256k1 samostatně; tím se sblížil s konkurenčním návrhem Hashstone. Datum aktivace není (Bitcoin Magazine, Trending Topics, 30.–31. 12.)",
+        "Likvidace: za 24 hodin zanikly páky za 424,8 mil. USD, z toho 82,4 % byly sázky na pokles (CoinGlass přes Cointelegraph, 31. 12.)",
+        "Fed: podle zápisu z 8.–9. 12. čekají téměř všichni členové další zvyšování sazeb, dva zvažovali rovnou 0,5 bodu. Trh dává 85 % zvýšení o 0,25 bodu 27. 1.; inflace PCE byla v listopadu 3,8 % (Cointelegraph, 30. 12.)",
+        "Spotové BTC ETF: v úterý 29. 12. odliv 12,6 mil. USD ukončil tři dny přílivů (SoSoValue přes TokenPost); růst ceny tedy fondy nevysvětlují",
+        "Nálada: index Fear & Greed stoupl 31. 12. z 10 na 19 ze 100, stále extrémní strach (Alternative.me)",
+        "Slabá síť: 27. 12. bylo aktivních ~580 600 adres, o 10,4 % méně než před týdnem a nejméně od roku 2020 (Glassnode přes Börse Express, 31. 12.)",
         "Výnos desetiletých dluhopisů USA vystoupal 29. 12. až na 5,103 %, nejvýš od 4. 12. (Cointelegraph, 29. 12.)",
-        "Spotové BTC ETF: v pondělí 28. 12. příliv 147,9 mil. USD, za tři obchodní dny 449,4 mil. USD (SoSoValue přes Cointelegraph, 29. 12.)",
         "Odliv kapitálu: realizovaná kapitalizace klesla za měsíc o 6,6 %, nejrychleji nejméně od roku 2020, i když se cena od dna 5. 12. (~40 800 USD) zvedla až o 25 % (Glassnode přes Cointelegraph, 29. 12.)",
         "Strategy za čtyři týdny přikoupila 2 500 BTC za 116 mil. USD, na odkup prioritních akcií ale dala 1,17 mld. USD; bitcoinů na akcii ubylo 5 % (Cointelegraph, 29. 12.)",
         "Kuba: USA provedly úder na tamní drony a rakety, Trump pohrozil dalšími, pokud Kuba odpoví; oslabily i americké akcie (Cointelegraph, 28. 12.)",
         "Mt. Gox: 34 358 BTC (~1,67 mld. USD) přesunuto na nové adresy; nemusí to znamenat výplatu věřitelům (Arkham přes Cointelegraph, 28. 12.)",
-        "Fed: trh dává 85% pravděpodobnost dalšímu zvýšení o 0,25 bodu 27. 1.; sazby jsou po prosinci na 4–4,25 % (CME FedWatch přes Cointelegraph, 28. 12.)",
-        "Nálada: index Fear & Greed 30. 12. na 10 ze 100, extrémní strach (Alternative.me)",
-        "Coinbase potvrdila ztrátu 87,5 mil. USD z útoku o Vánocích, asi 1 % své hotovosti; šlo o chybu při ověřování vkladů v síti Solana (Cointelegraph, 30. 12.)",
-        "Inflace PCE v USA za listopad 3,8 % po 3,9 % v říjnu (Cointelegraph, 25. 12.)"
+        "Coinbase potvrdila ztrátu 87,5 mil. USD z útoku o Vánocích, asi 1 % své hotovosti; šlo o chybu při ověřování vkladů v síti Solana (Cointelegraph, 30. 12.)"
       ],
       "outlook": [
+        {
+          "source": "Glassnode (cituje Cointelegraph)",
+          "view": "prodejní příkazy leží mezi 50 000 a 52 000 USD a musí se nejdřív vykoupit; kvůli slabému svátečnímu obchodování doporučuje opatrnost. Psáno před nočním růstem",
+          "target": "50 000 – 52 000 USD (odpor)",
+          "date": "2026-12-30",
+          "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play"
+        },
         {
           "source": "K33 Research (cituje TokenPost)",
           "view": "dno z 5. 12. (40 811 USD) považuje za pravděpodobné minimum cyklu a začátkem roku 2027 čeká návrat nad 200týdenní průměr; další otřesy by mohly výprodej obnovit",
           "target": "",
           "date": "2026-12-29",
           "url": "https://www.tokenpost.com/news/investing/83765"
-        },
-        {
-          "source": "Trader Exitpump (cituje Cointelegraph)",
-          "view": "cena se neudržela nad 30denním váženým průměrem 48 470 USD, což může otevřít cestu níž",
-          "target": "45 000 USD",
-          "date": "2026-12-29",
-          "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb"
         },
         {
           "source": "James Butterfill, CoinShares (cituje Cointelegraph)",
@@ -185,32 +202,11 @@
           "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day"
         },
         {
-          "source": "Andrew Kamsky, Coinjuice (pro CryptoQuant, cituje Cointelegraph)",
-          "view": "podmínkou je denní závěr nad 50 600 USD; nejbližší podpora kolem 46 000 USD",
-          "target": "~60 500 USD",
-          "date": "2026-12-28",
-          "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week"
-        },
-        {
           "source": "Robin Brooks, ekonom (cituje Cointelegraph)",
           "view": "čeká zvýšení sazeb Fedu v lednu, březnu a naposledy v červnu; silný dolar by riziková aktiva držel „rozkolísaná“",
           "target": "",
           "date": "2026-12-27",
           "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week"
-        },
-        {
-          "source": "Glassnode (cituje Cointelegraph)",
-          "view": "objemy jsou nízké, ale na svátky obvyklé a v lednu většinou rostou; rozhodne, zda kupující po návratu objemů vydrží",
-          "target": "",
-          "date": "2026-12-28",
-          "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam"
-        },
-        {
-          "source": "Joao Wedson, Alphractal (cituje Cointelegraph)",
-          "view": "za klíčovou úroveň pro oživení považuje průměrnou nákupní cenu trhu",
-          "target": "~49 490 USD (klíčová úroveň)",
-          "date": "2026-12-28",
-          "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam"
         },
         {
           "source": "Mike McGlone, Bloomberg Intelligence (cituje Bitcoin.com News)",
@@ -277,27 +273,45 @@
         }
       ],
       "risks": [
-        "Kuba: případná odveta a další údery by mohly znovu srazit riziková aktiva (Cointelegraph, 28. 12.)",
+        "Růst nemusí vydržet: táhl ho hlavně termínový trh (Glassnode přes Börse Express, 31. 12.) a ani vánoční výstup nad 50 000 USD neměl dlouhé trvání (Trending Topics, 31. 12.)",
+        "Kvantová hrozba trvá: americké úřady 30. 12. vyjmenovaly rizikové šifry; bitcoinová křivka spadá do méně naléhavé skupiny. Návrh Waystone ještě čeká posouzení a širší shoda (Trending Topics, 31. 12.)",
+        "Dva členové Fedu připouštějí i větší zvýšení než o 0,25 bodu, pokud inflace přesvědčivě neklesne (Cointelegraph, 30. 12.)",
+        "ETF míří k prvnímu ročnímu odlivu od svého vzniku: ~7,4 mld. USD (SoSoValue přes Cointelegraph, 29. 12.); konečný údaj za 30. 12. zatím nebyl k dispozici",
         "Čína slíbila na čipový zákon „rozhodná protiopatření“ (Yahoo Finance, 25.–27. 12.)",
-        "Zápis z prosincového zasedání Fedu vyjde dnes, 30. 12.; přísnější tón by mohl tlačit výnosy dál nahoru (Cointelegraph, 29. 12.)",
-        "Hranice 50 000 USD nevydržela; za znak silnějšího oživení považuje NewsBTC až dva denní závěry po sobě nad ní (Startup Fortune, 26. 12.)",
         "Slabé obchodování kolem svátků zesiluje pohyby ceny oběma směry; kupci z řad fondů mohou podle CryptoTickeru v některé dny chybět až do 4. 1. (27. 12.)",
-        "ETF jsou za prosinec v odlivu 1,55 mld. USD a za celý rok ~7,4 mld. USD, míří tak k prvnímu ročnímu odlivu od svého vzniku (SoSoValue přes Cointelegraph, 29. 12.); údaj za 29. 12. se nepodařilo ověřit",
         "Růst sazeb: Goldman Sachs čeká v lednu poslední zvýšení cyklu, UBS zvýšení v lednu i v březnu (Crypto Guru, 23. 12.)",
         "Čína navrhla rozšířit zákaz těžby i na výrobu, prodej a skladování těžebních strojů; připomínky do 21. 1. 2027 (crypto.news, návrh z 22. 12.)"
       ],
       "headlines": [
         {
-          "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-          "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
+          "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+          "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
           "source": "Cointelegraph",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Waystone: Bitcoin Jumps to $51,000 After Compromise on Encryption",
+          "url": "https://www.trendingtopics.eu/waystone-bitcoin-51000-dollars-encryption/",
+          "source": "Trending Topics",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Bitcoin: Terminhändler gaben den Ton an",
+          "url": "https://www.boerse-express.com/news/articles/bitcoin-terminhaendler-gaben-den-ton-an-975222",
+          "source": "Börse Express",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
+          "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+          "source": "Bitcoin Magazine",
           "date": "2026-12-30"
         },
         {
-          "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-          "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb",
+          "title": "Fed officials float larger rate hikes as inflation progress stalls",
+          "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls",
           "source": "Cointelegraph",
-          "date": "2026-12-29"
+          "date": "2026-12-30"
         },
         {
           "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
@@ -312,28 +326,10 @@
           "date": "2026-12-29"
         },
         {
-          "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-          "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5",
-          "source": "Cointelegraph",
-          "date": "2026-12-29"
-        },
-        {
           "title": "K33 Expects Bitcoin to Regain 200-Week Average Early in 2027",
           "url": "https://www.tokenpost.com/news/investing/83765",
           "source": "TokenPost",
           "date": "2026-12-29"
-        },
-        {
-          "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-          "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks",
-          "source": "Cointelegraph",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-          "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week",
-          "source": "Cointelegraph",
-          "date": "2026-12-28"
         }
       ]
     },
@@ -341,16 +337,17 @@
       "name": "Thales SA",
       "symbol": "HO.PA",
       "mode": "claude",
-      "asOf": "2026-12-30",
-      "summary": "Thales v úterý 29. 12. 2026 zavřel na 286,90 € (+0,24 %; Euronext) a během dne dosáhl nového maxima 288,50 €. Za měsíc přidal asi 20 %. Nová zpráva dne je vypuštění prvních šesti italských radarových družic IRIDE, zdroje s ní ale růst přímo nespojují. Akcie už je na průměrném cíli analytiků.",
+      "asOf": "2026-12-31",
+      "summary": "Thales ve středu 30. 12. 2026 zavřel na 288,10 € (+0,42 %; Euronext), těsně pod úterním rekordem 288,50 €. Nově je známá zakázka Evropské komise za 25 mil. € na zkoušku kvantového šifrování z družice; na velikost firmy je malá a zdroje s ní růst kurzu nespojují. Akcie už je mírně nad průměrným cílem analytiků.",
       "drivers": [
+        "Kvantové šifrování: konsorcium vedené španělskou Thales Alenia Space získalo od Evropské komise 25 mil. € na 42měsíční zkoušku na mikrodružici, s možností dalších až 12,5 mil. €; smlouva je ze 17. 12. (The Quantum Insider, 30. 12.)",
+        "Cloud v Německu: dceřiná S3NS přebírá provoz tří datacenter u Berlína na technologii Google; zatím ho zkoušejí vybraní zákazníci, plný start má být v 1. čtvrtletí 2027 (EuropaWire, 22. 12.; IT Brief, 30. 12.)",
         "Družice: Thales Alenia Space (67 % Thales, 33 % Leonardo) vypustila 28. 12. prvních šest radarových družic IRIDE pro Itálii; celkem jich dodá třináct (ad-hoc-news podle tiskové zprávy, 29. 12.)",
         "Kvantová hrozba: Thales čeká, že firmy budou obnovovat šifrovací moduly; zařízení Luna 8 uvedl v srpnu, jeho prodeje nezveřejnil (Bloomberg přes Upside24, 28. 12.)",
         "Kybernetická bezpečnost: za leden–září 1,05 mld. € tržeb, růst 2,5 % proti 8,1 % celé skupiny; růst o 10 % by tržby skupiny zvedl jen o 0,6 % (Upside24, 28. 12.)",
         "SFO a PNF ukončily společné vyšetřování čtyř entit Thalesu bez stíhání (Zonebourse/Boursorama, 23. 12.)",
         "Dánsko: další systémy SAMP/T včetně raket, ~8 mld. DKK (~1,07 mld. €) na 2026–2035 – částka za celý program, podíl Thalesu zdroj neuvádí (AOF/Boursorama, 21. 12.)",
         "Peru: letectvo vybralo radar GM400 Alpha, hodnota nezveřejněna (Zonebourse/Boursorama, 21. 12.)",
-        "Řecko: zakázka na modernizaci sledování vzdušného prostoru (Zonebourse/Boursorama, 15. 12.)",
         "Radary protivzdušné obrany pro Nizozemsko a Belgii (Idéal Investisseur; zakázka ze 17. 12.)",
         "Akvizice: Exail (134 € za akcii, hodnota ~3,9 mld. € s dluhem) má být uzavřena nejpozději ve 3. čtvrtletí 2027, podíl 51,6 % v Lumibirdu do konce června 2027 (Upside24, 20. 12.)",
         "Tržby za 3. čtvrtletí 5 473 mil. € (+9,7 %), cíle na rok 2026 potvrzeny; celoroční výsledky vyjdou 2. 3. 2027 (Idéal Investisseur, 23. 12.)"
@@ -358,17 +355,17 @@
       "outlook": [
         {
           "source": "Konsenzus analytiků (FactSet, Boursorama)",
-          "view": "cíl na 3 měsíce, 0,03 % pod závěrem 29. 12.",
+          "view": "cíl na 3 měsíce, 0,45 % pod závěrem 30. 12.",
           "target": "286,80 €",
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "url": "https://www.boursorama.com/cours/1rPHO/"
         },
         {
           "source": "Medián analytiků (Idéal Investisseur)",
-          "view": "prakticky na závěru 29. 12.; jednotlivé cíle článek neuvádí",
+          "view": "11 analytiků, rozpětí cílů 250–320 €, medián je mírně pod závěrem 30. 12.; z 8 posledních názorů jsou 3 pozitivní a 5 neutrálních",
           "target": "287 €",
-          "date": "2026-12-28",
-          "url": "https://www.ideal-investisseur.fr/actions-b/laction-thales-franchit-sa-resistance-des-2832-et-domine-le-cac-40/32489.html"
+          "date": "2026-12-30",
+          "url": "https://www.ideal-investisseur.fr/avis-analystes-consensus/thales/FR0000121329.html"
         },
         {
           "source": "AlphaValue (cituje AOF/Boursorama)",
@@ -386,12 +383,24 @@
         }
       ],
       "risks": [
-        "Cena je nad cílem Morgan Stanley (280 €) a na průměru trhu, prostor podle analytiků je tedy malý",
+        "Cena je nad cílem Morgan Stanley (280 €) i nad průměrným cílem trhu (286,80 €), prostor podle analytiků je tedy malý",
         "RSI 78 – překoupená zóna, kurz je 7 % nad 20denním průměrem (Idéal Investisseur, 29. 12.)",
         "Jiná francouzská vyšetřování zůstávají podle France Épargne otevřená, např. Gemalto a prodeje do Ázerbájdžánu (France Épargne, 23. 12.)",
         "Akvizice Exail i Lumibird ještě potřebují schválení úřadů (Upside24, 20. 12.)"
       ],
       "headlines": [
+        {
+          "title": "European Commission Awards €25 Million Contract to Test Quantum Key Distribution in Space",
+          "url": "https://thequantuminsider.com/2026/12/30/european-commission-awards-e25-million-contract-to-test-quantum-key-distribution-in-space/",
+          "source": "The Quantum Insider",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Google hands German cloud control to Thales in S3NS shift",
+          "url": "https://itbrief.co.uk/story/google-hands-german-cloud-control-to-thales-in-s3ns-shift",
+          "source": "IT Brief",
+          "date": "2026-12-30"
+        },
         {
           "title": "Thales stock: First six IRIDE radar satellites reach orbit",
           "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/thales-stock-first-six-iride-radar-satellites-reach-orbit/70708762",
@@ -427,18 +436,6 @@
           "url": "https://www.boursorama.com/bourse/actualites/le-pnf-abandonne-son-enquete-sur-thales-le-titre-progresse-45b1822e254a6cd7873cf480b0106934",
           "source": "Zonebourse / Boursorama",
           "date": "2026-12-23"
-        },
-        {
-          "title": "L'action Thales inscrit un sommet inédit à 283,90 € et prend 27 % en un mois",
-          "url": "https://www.ideal-investisseur.fr/actions-b/laction-thales-inscrit-un-sommet-inedit-a-28390-et-prend-27-en-un-mois/32365.html",
-          "source": "Idéal Investisseur",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Thales : enquête pour corruption close à Londres et Paris",
-          "url": "https://www.france-epargne.fr/news/thales-londres-et-paris-closent-leur-enquete-pour-corruption-sur-un-contrat-indonesien",
-          "source": "France Épargne",
-          "date": "2026-12-23"
         }
       ]
     },
@@ -446,14 +443,15 @@
       "name": "Rheinmetall AG",
       "symbol": "RHM.DE",
       "mode": "claude",
-      "asOf": "2026-12-30",
-      "summary": "Rheinmetall v úterý 29. 12. 2026 zavřel na 861,90 € (+1,33 %), po maximu 877 € část zisku odevzdal. Za tři obchodní dny přidal přes 8 %, od začátku roku je stále −44,8 %. Firma novou zprávu nevydala; aktiencheck růst spojuje s poptávkou po obranných akciích po americkém úderu na Kubu. Poprvé zavřel nad 50denním průměrem, ten ale sám rychle klesá. Hlavní otázkou zůstává hotovost ve 4. čtvrtletí.",
+      "asOf": "2026-12-31",
+      "summary": "Rheinmetall zakončil rok 2026 ve středu 30. 12. na 863,00 € (+0,13 %), během dne kolísal mezi 850,50 a 869,20 €. Za rok ztratil asi 45 % a byl nejslabší akcií indexu DAX. Firma novou zprávu nevydala. Na Ukrajině mělo ve středu ve 22:01 začít 48hodinové příměří a po telefonátu Trumpa s Putinem má v lednu pokračovat jednání. Xetra otevře až v pondělí 4. 1., takže vše ze svátků se do kurzu promítne najednou.",
       "drivers": [
-        "Rusko: Putin prohlásil, že je připraven obnovit vztahy s Evropou, Lavrov s nynějšími evropskými elitami perspektivu nevidí; žádná jednání domluvená nejsou (aktiencheck, 29. 12.)",
+        "Ukrajina: podle Trumpa Putin souhlasil se dvěma krátkými příměřími (31. 12.–2. 1. a 6.–8. 1.); trvalé Kreml odmítá a společná písemná dohoda doložená není (aktiencheck, 30. 12.)",
+        "Trump a Putin telefonovali 30. 12.; podle Kremlu se má v lednu znovu jednat ve Spojených arabských emirátech, Washington ani Kyjev to do odpoledne nepotvrdily. Po 16 dřívějších termínech hovorů Rheinmetall v 10 případech rostl (aktiencheck, 30. 12.)",
+        "Kurz zůstal nad 50denním průměrem (~844 €), k 200dennímu mu chybí asi 22 % (aktiencheck a Börse Express, 30. 12.)",
+        "Kassel: smlouva s Alstomem z 18. 12. – Rheinmetall si pronajme areál lokomotivky, převezme asi 450 lidí a do 1. 2. 2028 tam rozšíří výrobu (wnoz.de, finanzen.net)",
         "USA: záměr postavit na Floridě loděnici pro fregaty GMF 140 (memorandum z 18. 12.) závisí na zakázce amerického námořnictva, která zatím není; turecká loděnice Desan předložila konkurenční návrh (ES&T, 29. 12.)",
         "Německo letos do 3. 12. schválilo vývoz zbraní za rekordních 20,71 mld. €, dosavadní maximum bylo 13,4 mld. € (2024); nejvíc na Ukrajinu, 6,23 mld. € (AWP/finanzen.ch, 28. 12.). Rheinmetall má v zahraničí ~59 % tržeb",
-        "Závěr je asi 13 € nad 50denním průměrem (~848 €). Ten klesá, protože z výpočtu vypadávají vysoké říjnové kurzy, takže signál říká méně o síle akcie (aktiencheck, 29. 12.)",
-        "Ukrajina: další krátké příměří má začít na Silvestra; Zelenskyj před ním čeká masivní ruský úder (ORF, 27. 12.)",
         "Rozbor 11 „mírových šoků“ od února 2025: Rheinmetall při nich ztratil průměrně 7,1 %, koš tří zbrojních akcií se v 10 případech vrátil na původní úroveň (aktiencheck, 25. 12.)",
         "Munice SMArt155: rámcová smlouva s Bundeswehrem ze 17. 12. může mít hodnotu v horních jednotkách miliard €; z první objednávky připadá na Rheinmetall střední třímístná částka v mil. € (Defence Industry Europe, 18. 12.)",
         "Ke splnění výhledu 2026 chybí ve 4. čtvrtletí ~4,8 mld. € tržeb, ~1,1 mld. € provozního zisku a nejméně 1,7 mld. € hotovosti; výsledky vyjdou 11. 3. 2027 (aktiencheck, 26. 12.)",
@@ -464,11 +462,11 @@
       ],
       "outlook": [
         {
-          "source": "Průměr 22 analytiků (Börse Express)",
-          "view": "konsenzus zveřejněný u článku z 27. 12.; asi o 33 % nad závěrem z 29. 12.",
+          "source": "Průměr 22 analytiků (aktiencheck, Börse Express)",
+          "view": "21 doporučení koupit, 6 držet, žádné prodat; rozpětí cílů 880–1 735 €, průměr je asi o 33 % nad závěrem z 30. 12.",
           "target": "1 146,91 €",
-          "date": "2026-12-27",
-          "url": "https://www.boerse-express.com/news/articles/rheinmetall-aktie-das-ist-die-grosse-prognose-974603"
+          "date": "2026-12-30",
+          "url": "https://aktiencheck.de/artikel/rheinmetall-aktie-prognose-konsens-kursziel-1147-euro-feuerpause-30-12-2026"
         },
         {
           "source": "Průměr 11 analytiků (aktiencheck)",
@@ -482,7 +480,7 @@
           "view": "držet; riziko vidí v plnění zakázek a těžko předvídatelné poptávce",
           "target": "900 €",
           "date": "2026-12-16",
-          "url": "https://aktiencheck.de/artikel/warum-steigt-rheinmetall-aktie-heute-29-dezember-2026"
+          "url": "https://aktiencheck.de/artikel/warum-faellt-rheinmetall-aktie-heute-30-dezember-2026"
         },
         {
           "source": "Morgan Stanley (cituje Börse Express)",
@@ -495,15 +493,15 @@
           "source": "Deutsche Bank – Christoph Laskawi (cituje aktiencheck)",
           "view": "koupit; kurz podle něj neodráží budoucí růst. Cíl snížen koncem listopadu z 1 650 €",
           "target": "1 350 €",
-          "date": "2026-12-08",
-          "url": "https://aktiencheck.de/artikel/warum-steigt-rheinmetall-aktie-heute-29-dezember-2026"
+          "date": "2026-11-30",
+          "url": "https://aktiencheck.de/artikel/warum-faellt-rheinmetall-aktie-heute-30-dezember-2026"
         },
         {
           "source": "J.P. Morgan – David Perry (cituje aktiencheck)",
           "view": "neutral; dává přednost zbrojařům s lépe předvídatelným byznysem",
           "target": "930 €",
           "date": "2026-12-08",
-          "url": "https://aktiencheck.de/artikel/warum-steigt-rheinmetall-aktie-heute-29-dezember-2026"
+          "url": "https://aktiencheck.de/artikel/warum-faellt-rheinmetall-aktie-heute-30-dezember-2026"
         },
         {
           "source": "Börse Express (technická analýza)",
@@ -514,7 +512,7 @@
         }
       ],
       "risks": [
-        "Obrat trendu zatím potvrzený není: jeden závěr nad 50denním průměrem nestačí a na konci roku se obchoduje málo, takže kurzem hnou i menší pokyny. Xetra dnes zavírá už ve 14:00 (aktiencheck, 29. 12.)",
+        "Svátky bez obchodování: Xetra otevře až 4. 1. 2027 a zprávy o příměří i jeho porušení se do kurzu promítnou skokem, oběma směry (aktiencheck, 30. 12.)",
         "Skutečný mír může zbrojní akcie stlačit; přímý obchod s Ukrajinou odpovídá hrubě 12–15 % letošních tržeb (aktiencheck, 25. 12.)",
         "Hotovost: zásoby vzrostly o 2,1 mld. € a z čisté hotovosti 369 mil. € je čistý dluh 2,9 mld. €; posun dodávek přes konec roku by nechal cash flow 2026 v minusu (aktiencheck, 26. 12.)",
         "JPMorgan označil poslední snížení výhledu za páté varování ohledně zisku nebo tržeb za jedenáct měsíců (Cash.Online, 27. 12.)",
@@ -528,14 +526,32 @@
       ],
       "headlines": [
         {
-          "title": "Rheinmetall Aktie schließt über der 50-Tage-Linie",
-          "url": "https://aktiencheck.de/artikel/warum-steigt-rheinmetall-aktie-heute-29-dezember-2026",
+          "title": "Ukraine-Waffenruhe zum Jahreswechsel: Rheinmetall Aktie ohne Xetra-Handel – was folgt am 4. Januar?",
+          "url": "https://aktiencheck.de/artikel/ukraine-waffenruhe-zum-jahreswechsel-rheinmetall-aktie-ohne-xetra-handel-was",
           "source": "aktiencheck",
-          "date": "2026-12-29"
+          "date": "2026-12-30"
         },
         {
-          "title": "Putin-Angebot an Europa: Rheinmetall Aktie im Friedenssignal-Test",
-          "url": "https://aktiencheck.de/artikel/putin-angebot-an-europa-rheinmetall-aktie-ruestungsaktien-dax",
+          "title": "Trump-Putin-Telefonat: Rheinmetall stieg in 10 von 16 Fällen",
+          "url": "https://aktiencheck.de/artikel/trump-putin-telefonat-gefangenenaustausch-ruestungsaktien",
+          "source": "aktiencheck",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Rheinmetall-Aktie: Eilig-Mitteilung!",
+          "url": "https://www.boerse-express.com/news/articles/rheinmetall-aktie-eilig-mitteilung-975163",
+          "source": "Börse Express",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Rheinmetall Aktie: Bei 877 Euro ging Käufern die Luft aus",
+          "url": "https://aktiencheck.de/artikel/warum-faellt-rheinmetall-aktie-heute-30-dezember-2026",
+          "source": "aktiencheck",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Rheinmetall Aktie schließt über der 50-Tage-Linie",
+          "url": "https://aktiencheck.de/artikel/warum-steigt-rheinmetall-aktie-heute-29-dezember-2026",
           "source": "aktiencheck",
           "date": "2026-12-29"
         },
@@ -546,27 +562,9 @@
           "date": "2026-12-29"
         },
         {
-          "title": "Rheinmetall Aktie News: Rheinmetall am Dienstagnachmittag fester",
-          "url": "https://www.finanzen.ch/nachrichten/aktien/rheinmetall-aktie-kursbewegung-29-12-2026-1035061928",
-          "source": "finanzen.ch",
-          "date": "2026-12-29"
-        },
-        {
-          "title": "Rheinmetall Aktie DAX Gewinner: Plus von 3,2 Prozent ohne Firmenmeldung",
-          "url": "https://aktiencheck.de/artikel/rheinmetall-aktie-dax-gewinner-plus-von-32-prozent-ohne-firmenmeldung-gelingt",
-          "source": "aktiencheck",
-          "date": "2026-12-28"
-        },
-        {
           "title": "Aktien von Rheinmetall und TKMS höher: Rüstungsexporte erreichen neuen Rekordwert",
           "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-von-rheinmetall-und-tkms-hoeher-ruestungsexporte-erreichen-neuen-rekordwert-1036853692",
           "source": "AWP / finanzen.ch",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "Achiziția Șantierului Naval Damen Mangalia de către Rheinmetall și MSC a trecut de o etapă",
-          "url": "https://www.digi24.ro/stiri/achizitia-santierului-naval-damen-mangalia-de-catre-rheinmetall-si-msc-intra-in-linie-dreapta-avizul-consiliului-concurentei-4097003",
-          "source": "Digi24",
           "date": "2026-12-28"
         },
         {
